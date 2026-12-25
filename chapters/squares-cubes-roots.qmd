@@ -8,6 +8,8 @@ As you know the tables up to 10 you know the squares of all single digit numbers
 
 Take a two-digit number 24. This is two tens and four ones i.e. 2x10+4. The area is shown visually below as the area of the square with each side 2x10+4. The tens multiply each other to give 100s(4). The ones multiply each other to give the ones 16 the ones of course also bundle to give 10s. Then there is the product of the ones and tens that give 10s both in the right and the bottom which is 2x4=8 tens each⇒16 tens or 160.
 
+![](../images/squares-cubes-roots/code-square-of-24-area-and-shortcut.png){width="67%"}
+
 ![](../images/squares-cubes-roots/square-of-24-area-and-shortcut.png){width="87%"}
 
 The sort-cut is the following.
@@ -26,7 +28,9 @@ We will later explore how this method works when we encounter algebra. We will t
 
 **twoDigitSquareMethod** is a snap function in the numbers library for you to practice and see if your result is correct.
 
-![](../images/squares-cubes-roots/code-square-shortcut-88.png){width="56%"} ![](../images/squares-cubes-roots/square-shortcut-88.png){width="26%"}
+![](../images/squares-cubes-roots/code-square-shortcut-88.png){width="56%"}
+
+![](../images/squares-cubes-roots/square-shortcut-88.png){width="30%"}
 
 You can of course make a project out of it that lets people practice with squares and if they get it incorrect you can show the result.
 
@@ -138,6 +142,8 @@ As you substitute you may also get multiples of a base triple as well e.g. 3, 4,
 
 These triples are often used in questions where round numbers are expected.
 
+:::
+
 ## Cubes
 
 The cube of a number is the **volume of a cube** (shape) with the given number **as a side**. Cube of 8 is then the volume of a cube with a side of 8 i.e. 8x8x8=512. It is useful to remember the cubes of the single digit numbers to be used when working with the cubes of 3 digit numbers.
@@ -164,7 +170,9 @@ An pattern to notice that we will also use later is that $2^{3}$has ones place 8
 | $9^{3}$                           | 729                              |
 +-----------------------------------+----------------------------------+
 
-![](../images/squares-cubes-roots/cube-shortcut-32-and-46.png){width="53%"}
+![](../images/squares-cubes-roots/code-cube-shortcut-32-and-46.png){width="59%"}
+
+![](../images/squares-cubes-roots/cube-shortcut-32-and-46.png){width="80%"}
 
 The cube of a two digit number is similar to the square of a two digit number in terms of writing the numbers in a grid.
 
@@ -178,13 +186,17 @@ The third row is 72 multiplied by the tens digit 4 and shifted by two digits.
 
 The columns are added up to give the result.
 
-We will later explore how this method works when we encounter algebra. However, we can get a visual glimpse of the method below with $23^{3}$. The 2 tens cube creates the 8 thousand, the 3 ones creates 9 ones, there are three of the 20x3x3=180, or 3x180=540, similarly there are three of 20x20x3=1200, or 3x1200=3600.
+We will later explore how this method works when we encounter algebra. However, we can get a visual glimpse of the method below with $23^{3}$. The 2 tens cube creates the 8 thousand, the 3 ones creates 27 ones, there are three of the 20x3x3=180, or 3x180=540, similarly there are three of 20x20x3=1200, or 3x1200=3600.
 
-![](../images/squares-cubes-roots/cube-of-23-blocks-and-shortcut.png){width="71%"}
+![](../images/squares-cubes-roots/code-cube-of-23-blocks-and-shortcut.png){width="57%"}
+
+![](../images/squares-cubes-roots/cube-of-23-blocks-and-shortcut.png){width="75%"}
 
 **twoDigitCubeMethod** is a snap function in the numbers library for you to practice and see if your result is correct.
 
-![](../images/squares-cubes-roots/code-cube-shortcut-46.png){width="56%"} ![](../images/squares-cubes-roots/cube-shortcut-46.png){width="21%"}
+![](../images/squares-cubes-roots/code-cube-shortcut-46.png){width="57%"}
+
+![](../images/squares-cubes-roots/cube-shortcut-46.png){width="30%"}
 
 You can of course make a project out of it that lets people practice with cubes and if they get it incorrect you can show the result.
 
@@ -237,5 +249,3 @@ Step 3: Find the ones of the square root that gives the ones of the cube. In thi
 In this way we can quickly find the cube roots of numbers \< 1,000,000.
 
 Cubes and cube roots are used in many regular shapes for volumes like cubes and spheres.
-
-:::

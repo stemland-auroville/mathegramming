@@ -1,0 +1,1 @@
+<script app="Snap! 12.4, https://snap.berkeley.edu" version="2"><block s="clear"></block><custom-block s="write math %s size %n width %n at %l"><l>\sh*{23^3}</l><l>30</l><l/><block s="reportNewList"><list><l>-150</l><l>100</l></list></block></custom-block></script>

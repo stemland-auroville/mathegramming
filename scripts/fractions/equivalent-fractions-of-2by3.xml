@@ -1,0 +1,1 @@
+<script app="Snap! 12.4, https://snap.berkeley.edu" version="2"><block s="clear"></block><block s="gotoXY"><l>-195</l><l>20</l></block><custom-block s="draw equivalent fractions %s how many %n unit pieces %b radius %n gap %n"><l>2/3</l><l>6</l><block s="reportBoolean"><l><bool>true</bool></l></block><l>35</l><l>78</l></custom-block></script>

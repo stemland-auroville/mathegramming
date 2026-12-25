@@ -1,0 +1,1 @@
+<script app="Snap! 12.4, https://snap.berkeley.edu" version="2"><block s="clear"></block><custom-block s="write math %s size %n width %n at %l"><l>\sh{88^2}</l><l>30</l><l/><block s="reportNewList"><list><l>-60</l><l>80</l></list></block></custom-block></script>
