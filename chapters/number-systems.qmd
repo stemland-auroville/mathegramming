@@ -4,15 +4,29 @@
 
 The decimal number system is unique among all number systems that existed in the world. This has made calculations very efficient. See the table below:
 
-![](../images/number-systems/table-ancient-number-systems.png){width="100%"}
+| Number system | Type | Multiplication | Fractions |
+|:--------------|:-----------|:--------------------------|:--------------------|
+| Ancient India | Positional | Algorithmic, efficient | Today's system |
+| Ancient Greece | Additive | Look up table, laborious | Inconsistent |
+| Ancient Rome | Additive | Look up table, laborious | Quantized |
+| Ancient Egypt | Additive | Look up table, laborious | Unit fractions only |
+| Ancient China | Additive | Intuitive, time consuming | Today's system |
 
 The positional system i.e. place value system is algorithmic and efficient in computation. Most adults even in India are made to believe that the contribution of India to the world of mathematics is Zero and continues to stay Zero (meaning not much), this was in part because of formal mathematics. In fact, as the table above lists one of the major contributions of India was efficient arithmetic. Pretty much all we learn in primary school is Indian mathematics.
 
 What does a *positional system* mean. It's the place value system you know. It means that a number four hundred and thirty two is written as 432 where 4 represents number of hundreds, 3 number of tens and 2 number of ones. See picture below, wherever you gather 10 of any one kind they bundle together to form the next digit.
 
-![](../images/number-systems/place-value-blocks-432.png){width="66%"}
+![](../images/number-systems/code-place-value-blocks-432.png){width="65%"}
 
-Here is a [link](https://polypad.amplify.com/p/GmvBeARPgd67Q) to a simple polypad playground to put numbers of your own.
+![](../images/number-systems/place-value-blocks-432.png){width="45%"}
+
+The next example shows the bundling. When we add 395 and 37, 10 ones bundle into 1 ten, and then 10 tens bundle into 1 hundred. The result is 432.
+
+![](../images/number-systems/code-bundle-tens-395-plus-37.png){width="79%"}
+
+![](../images/number-systems/bundle-tens-395-plus-37.mp4){width="70%"}
+
+Use the block show dienes in Snap! to put in numbers of your own.
 
 Just the symbols 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 can be used to describe any number. A number like 7864=7\*1000+8\*100+6\*10+4. This makes is really easy to represent large numbers simply by addition additional digits. This makes computations extremely easy. Numbers as large as 1 followed by 51 zeros are also mentioned in ancient texts.
 
@@ -44,12 +58,16 @@ Using the rules (and symbols above) how will we write 49?
 
 We can't write one less than 50 or IL as this is not one of the 6 subtraction combinations allowed. Instead we need to use 40+9 i.e. XL+IX or XLIX. This makes writing these numbers unique.
 
+![](../images/number-systems/code-roman-numeral-of-49.png){width="67%"}
+
+![](../images/number-systems/roman-numeral-of-49.png){width="36%"}
+
 In the additive number system you need to take care of the cancellations and keep track of the conversion into higher states.
 
 say 6 with 9 VI+IX cancel the I and add XV.
 
 Take 333+444=777. CCCXXXIII+CDXLIV would have to cancel one C cancel, cancel one X and cancel one I and to give DCCLXXVII. If you find this confusing and hard, don't worry so did the Romans, in fact most of this needed an abacus of sorts so they knew when the symbols will need to change.
 
-Practically with the rules and symbols above writing a number more than 3999 would also not be possible. Though extensions of the roman numbers with scaling by 1000 was done later. The largest number was the Mariad (10,000) and there were no numbers beyond. The fear of large numbers came due to such superstitions.
+Practically with the rules and symbols above writing a number more than 3999 would also not be possible. Though extensions of the roman numbers with scaling by 1000 was done later. The largest number was the Myriad (10,000) and there were no numbers beyond. The fear of large numbers came due to such superstitions.
 
 The west became aware of the decimal number system in the 9th century, but it did not become mainstream for five more centuries. The zero (shunya) was rejected and called cypher a secret code. Discuss, why do we continue to learn the roman number system which is so inefficient and superstitious?

@@ -11,7 +11,3 @@ Projects and links given in the book, by chapter.
 - Visual programming environment -- Snap! from Berkeley.: [Open in Snap!](https://snap.berkeley.edu/)
 - Visual programming environment -- Snap! from Berkeley.: [Open the link](https://snap4arduino.rocks/)
 - Visual programming environment -- Snap! from Berkeley.: [Open the link](https://www.auraauro.com/learn-snap/)
-
-## Number systems {.unnumbered}
-
-- Decimal Number System: [Open in Polypad](https://polypad.amplify.com/p/GmvBeARPgd67Q)
