@@ -20,13 +20,13 @@ Let's take an example to understand how the history of Mathematics is philosophi
 
 Why then is this theorem given the name Pythagoras theorem (recently in NIOS books called *Baudhayana-Pythagoras theorem*)? Visual proofs also existed before Pythagoras. Presumably, he did more than state the theorem, he must have given a better proof.
 
-Here is one visual proof from India shown figure above and here is a polypad [link](http://polypad.org/k4t6UvVOuqL0gg) for you to play with it (normal mathematics allows for others to question it engage with it and play with it). When you put the squares $a^{2}$ and $b^{2}$ next to each other you can cut out two right angled triangles with sides *a*, *b*, and hypotenuse *c* from them and rearrange these two triangles as shown in the figure to get the light yellow triangle which is $c^{2}$. This shows that $a^{2} + b^{2} = c^{2}$.
+Here is one visual proof from India. Play with it using the show Yuktibhasha proof block in Snap!: change *a* and *b* and run the script again (normal mathematics allows others to question it, engage with it and play with it). When you put the squares $a^{2}$ and $b^{2}$ next to each other you can cut out two right angled triangles with sides *a*, *b*, and hypotenuse *c* from them and rearrange these two triangles as shown in the figure to get the tilted square which is $c^{2}$. This shows that $a^{2} + b^{2} = c^{2}$.
 
-<https://snap.berkeley.edu/snap/snap.html#present:Username=sanjeevranganathan&ProjectName=YuktiBhasha>
+![](../images/what-when-why-how/code-visual-proof-baudhayana-pythagoras.png){width="77%"}
 
-![](../images/what-when-why-how/visual-proof-baudhayana-pythagoras.png){width="63%"}
+![](../images/what-when-why-how/visual-proof-baudhayana-pythagoras.mp4){width="70%"}
 
-This is called a visual proof i.e. proof you can see. Since you can see it, it is not unreal and hence is not considered formal maths. You can change the lengths of $a$ and $b$ in the project see that the rule still holds not only for specific sides picked in the beginning, but in general. This allows you to generalize the concept as well. To come up with such an elegant and visual proof also used logic, unlike the claim that normal math does not use logic.
+This is called a visual proof i.e. proof you can see. Since you can see it, it is not unreal and hence is not considered formal maths. You can change the lengths of $a$ and $b$ in the script and see that the rule still holds not only for specific sides picked in the beginning, but in general. This allows you to generalize the concept as well. To come up with such an elegant and visual proof also used logic, unlike the claim that normal math does not use logic.
 
 **Generalization** is important in maths. It allows you to see a few examples and be able to apply it to a situation you had not encountered yet. In the visualization example of the *Baudhayana-Pythagoras theorem* you can create or imagine how the $a^{2}$ and $b^{2}$ images may change as you change the lengths of *a* and *b.* At some point you also see if *b\>a* then the roles of *a* and *b* are flipped.
 

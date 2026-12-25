@@ -2,10 +2,6 @@
 
 Projects and links given in the book, by chapter.
 
-## What, when, why, how {.unnumbered}
-
-- What is wrong with the mathematics (maths) taught in school?: [Open in Polypad](http://polypad.org/k4t6UvVOuqL0gg)
-
 ## Snap! and modules {.unnumbered}
 
 - Visual programming environment -- Snap! from Berkeley.: [Open in Snap!](https://snap.berkeley.edu/)
