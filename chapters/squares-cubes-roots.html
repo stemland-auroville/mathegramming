@@ -320,8 +320,8 @@ window.Quarto = {
 <h2 data-number="5.1" class="anchored" data-anchor-id="squares"><span class="header-section-number">5.1</span> Squares</h2>
 <p>The square of a number is the <strong>area of a square</strong> (shape) with the given number <strong>as a side</strong>. Square of 8 is then the area of a square with a side of 8 i.e.&nbsp;8x8=64.</p>
 <p>As you know the tables up to 10 you know the squares of all single digit numbers. We will take this knowledge and explore a technique to get the squares of all two digit numbers.</p>
-<p>Take a two-digit number 24. This is two tens and four ones i.e.&nbsp;2x10+4. The area is shown visually below as the area of the square with each side 2x10+4. The tens multiply each other to give 100s(4). The ones multiply each other to give the ones 16 the ones of course also bundle to give 10s. Then there is the product of the ones and tens that give 10s both in the right and the bottom which is 2x4=8 tens each⇒16 tens or 160. Here scan the QR for the <a href="https://polypad.amplify.com/p/Jdm9xeKZoBCSDg">project</a>. <span><a href="https://polypad.amplify.com/p/Jdm9xeKZoBCSDg">Open in Polypad</a></span></p>
-<p><img src="../images/squares-cubes-roots/squares-cubes-roots-02.png" class="img-fluid" style="width:87.0%"></p>
+<p>Take a two-digit number 24. This is two tens and four ones i.e.&nbsp;2x10+4. The area is shown visually below as the area of the square with each side 2x10+4. The tens multiply each other to give 100s(4). The ones multiply each other to give the ones 16 the ones of course also bundle to give 10s. Then there is the product of the ones and tens that give 10s both in the right and the bottom which is 2x4=8 tens each⇒16 tens or 160.</p>
+<p><img src="../images/squares-cubes-roots/square-of-24-area-and-shortcut.png" class="img-fluid" style="width:87.0%"></p>
 <p>The sort-cut is the following.</p>
 <ul>
 <li><p>Draw a line between the tens and ones</p></li>
@@ -332,7 +332,7 @@ window.Quarto = {
 <p>We will later explore how this method works when we encounter algebra. We will then also extend this method to handle three digit number squares!</p>
 <p><strong>expression</strong> is a snap function that modifies the write function to include a power by preceding it with a ‘^’.</p>
 <p><strong>twoDigitSquareMethod</strong> is a snap function in the numbers library for you to practice and see if your result is correct.</p>
-<p><img src="../images/squares-cubes-roots/squares-cubes-roots-03.png" class="img-fluid" style="width:56.0%"> <img src="../images/squares-cubes-roots/squares-cubes-roots-04.png" class="img-fluid" style="width:26.0%"></p>
+<p><img src="../images/squares-cubes-roots/code-square-shortcut-88.png" class="img-fluid" style="width:56.0%"> <img src="../images/squares-cubes-roots/square-shortcut-88.png" class="img-fluid" style="width:26.0%"></p>
 <p>You can of course make a project out of it that lets people practice with squares and if they get it incorrect you can show the result.</p>
 </section>
 <section id="squareroot-of-perfect-squares" class="level2" data-number="5.2">
@@ -441,7 +441,7 @@ window.Quarto = {
 <p>where a, b, and c are positive integers. Here, c is the <em>hypotenuse</em> (<em>karna</em>) or the longest side of the triangle, while a (<em>bhuja</em>) and b (<em>koti</em>) are the other two sides of the right-angled triangle. The triples are represented as (a,b,c).</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../images/squares-cubes-roots/squares-cubes-roots-05.png" class="img-fluid figure-img" style="width:37.0%"></p>
+<p><img src="../images/squares-cubes-roots/bhuja-koti-karna-squares.png" class="img-fluid figure-img" style="width:37.0%"></p>
 <figcaption>A screenshot of a cell phone AI-generated content may be incorrect.</figcaption>
 </figure>
 </div>
@@ -449,7 +449,7 @@ window.Quarto = {
 <p>Bhaskara II provided a method to generate all such natural number triples for bhuja (base), koti (height), and karna (hypotenuse).</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../images/squares-cubes-roots/squares-cubes-roots-06.png" class="img-fluid figure-img" style="width:77.0%"></p>
+<p><img src="../images/squares-cubes-roots/sanskrit-verse-bhuja-koti-karna.png" class="img-fluid figure-img" style="width:77.0%"></p>
 <figcaption>A close up of a text AI-generated content may be incorrect.</figcaption>
 </figure>
 </div>
@@ -594,18 +594,17 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
-<p><img src="../images/squares-cubes-roots/squares-cubes-roots-07.png" class="img-fluid" style="width:53.0%"></p>
+<p><img src="../images/squares-cubes-roots/cube-shortcut-32-and-46.png" class="img-fluid" style="width:53.0%"></p>
 <p>The cube of a two digit number is similar to the square of a two digit number in terms of writing the numbers in a grid.</p>
 <p>The first row is the tens digit are cubed to give the thousands and the ones digit is cubed to occupy three digits.</p>
 <p>Next the tens and ones is multiplied and tripled. Take the example of 46→4x6x3=72.</p>
 <p>The second row is 72 multiplied by the ones digit 6 and shifted by one digit.</p>
 <p>The third row is 72 multiplied by the tens digit 4 and shifted by two digits.</p>
 <p>The columns are added up to give the result.</p>
-<p>We will later explore how this method works when we encounter algebra. However, we can get a visual glimpse of the method below with <span class="math inline">\(23^{3}\)</span>. The 2 tens cube creates the 8 thousand, the 3 ones creates 9 ones, there are three of the 20x3x3=180, or 3x180=540, similarly there are three of 20x20x3=1200, or 3x1200=3600. You can scan and explore the same as a <a href="https://polypad.amplify.com/p/iWZWyvYHoXBn0w">project</a>.</p>
-<p><span><a href="https://polypad.amplify.com/p/iWZWyvYHoXBn0w">Open in Polypad</a></span></p>
-<p><img src="../images/squares-cubes-roots/squares-cubes-roots-09.png" class="img-fluid" style="width:71.0%"></p>
+<p>We will later explore how this method works when we encounter algebra. However, we can get a visual glimpse of the method below with <span class="math inline">\(23^{3}\)</span>. The 2 tens cube creates the 8 thousand, the 3 ones creates 9 ones, there are three of the 20x3x3=180, or 3x180=540, similarly there are three of 20x20x3=1200, or 3x1200=3600.</p>
+<p><img src="../images/squares-cubes-roots/cube-of-23-blocks-and-shortcut.png" class="img-fluid" style="width:71.0%"></p>
 <p><strong>twoDigitCubeMethod</strong> is a snap function in the numbers library for you to practice and see if your result is correct.</p>
-<p><img src="../images/squares-cubes-roots/squares-cubes-roots-10.png" class="img-fluid" style="width:56.0%"> <img src="../images/squares-cubes-roots/squares-cubes-roots-11.png" class="img-fluid" style="width:21.0%"></p>
+<p><img src="../images/squares-cubes-roots/code-cube-shortcut-46.png" class="img-fluid" style="width:56.0%"> <img src="../images/squares-cubes-roots/cube-shortcut-46.png" class="img-fluid" style="width:21.0%"></p>
 <p>You can of course make a project out of it that lets people practice with cubes and if they get it incorrect you can show the result.</p>
 </section>
 <section id="cube-root-of-perfect-cubes" class="level2" data-number="5.4">
