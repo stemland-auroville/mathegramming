@@ -334,6 +334,7 @@ window.Quarto = {
 <p>The rule for divisibility <strong>by 5</strong> is that the <strong>units place (ones place) of the number is 0,5</strong>.</p>
 <p>The rule for divisibility <strong>by 10</strong> is that the <strong>units place (ones place) of the number is 0</strong>.</p>
 <p>Why? One way to look at the rule is the when we write down the tables we see this pattern repeatedly.</p>
+<p><img src="../images/divisibility-lcm-gcd/code-divisibility-by-2-tiles.png" class="img-fluid" style="width:69.0%"></p>
 <p><img src="../images/divisibility-lcm-gcd/divisibility-by-2-tiles.png" class="img-fluid" style="width:56.0%"></p>
 <p>Why?</p>
 <p>A more logical way to look at it is that a 10 is divisible by 2 and 5.</p>
@@ -344,7 +345,9 @@ window.Quarto = {
 <section id="divisibility-rule-for-3-9" class="level3" data-number="8.1.2">
 <h3 data-number="8.1.2" class="anchored" data-anchor-id="divisibility-rule-for-3-9"><span class="header-section-number">8.1.2</span> Divisibility Rule for 3, 9</h3>
 <p>The rule for divisibility <strong>by 3</strong> is that the <strong>sum of the digits of the number is divisible by 3</strong>.</p>
-<p>The rule for divisibility <strong>by 9</strong> is that the <strong>sum of the digits of the number is divisible by 9</strong>.<img src="../images/divisibility-lcm-gcd/divisibility-by-3-and-9-remainder-1.png" class="img-fluid" style="width:64.0%"></p>
+<p>The rule for divisibility <strong>by 9</strong> is that the <strong>sum of the digits of the number is divisible by 9</strong>.</p>
+<p><img src="../images/divisibility-lcm-gcd/code-divisibility-by-3-and-9-remainder-1.png" class="img-fluid" style="width:69.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-by-3-and-9-remainder-1.png" class="img-fluid" style="width:56.0%"></p>
 <p>Why?</p>
 <p>When we divide each 10 by 3 or 9 we get a remainder of 1.</p>
 <p>As 10x10=100, 9x10 will be divisible by 3 or 9. Dividing the remaining 10 again gives a remainder of 1. Each 100 will also have a remainder of 1.</p>
@@ -421,7 +424,9 @@ window.Quarto = {
 <p>100s and its multiples are divisible by 4 hence the higher significant digits need not be considered.</p>
 <p>When a 10 is divided it leaves a remainder of 2.</p>
 <p>Even 10s are divisible by 4 and only the ones need to be divisible.</p>
-<p>Odd 10s leave 2 so it needs ones to add 2, 6 more to be divisible by 4.<img src="../images/divisibility-lcm-gcd/divisibility-by-4-tiles.png" class="img-fluid" style="width:54.0%"></p>
+<p>Odd 10s leave 2 so it needs ones to add 2, 6 more to be divisible by 4.</p>
+<p><img src="../images/divisibility-lcm-gcd/code-divisibility-by-4-tiles.png" class="img-fluid" style="width:69.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-by-4-tiles.png" class="img-fluid" style="width:60.0%"></p>
 <p>In 12, 16, 32, 36 all the tens are odd, so it leaves a remainder 2, when that is added to the ones 2 and 6, it is divisible by 4.<br>
 12 = 10+2 = 8+2+2 = 8+4<br>
 16 = 10+6 = 8+2+6 = 8+8<br>
@@ -441,16 +446,19 @@ Can you derive all the numbers that are divisible by 4 from 1 to 200?</p>
 <p>134 → Odd=4+1=5, Even=3, Odd-Even=5-3=2 not divisible</p>
 <p>143 → Odd=3+1=4, Even=4, Odd-Even=4-4=0 divisible</p>
 <p>5423 → Odd=4+3=7, Even=2+5=7, Odd-Even=7-7=0 divisible</p>
-<p><img src="../images/divisibility-lcm-gcd/divisibility-by-11-tiles-remainders.png" class="img-fluid" style="width:53.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/code-divisibility-by-11-tiles-remainders.png" class="img-fluid" style="width:70.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-by-11-tiles-remainders.png" class="img-fluid" style="width:82.0%"></p>
 <p>Why?</p>
 <p>The units/ones cannot be divided by 11. Each ones gives a remainder of 1.</p>
 <p>The tens are one short (less) to be divisible by 11. Adding a zero pair of +1-1, uses 1 and leaves a remainder of -1. Each Ten leaves a remainder of -1.</p>
 <p>10 tens is a 100. These 10 tens accumulate -1 become -10 and they need another -1 to be divisible by 11. Adding a zero +1/-1 using -1 leaves a remainder of 1. Each hundred leaves a remainder of 1. In case of a 100, it is easy to see that 99 is divisible by 11 so 100 divided by 11 leaves a remainder of 1. The reason review it as an accumulation of tens is to see step-by-step that each <strong>next digit will switch between a remainder of 1 and -1</strong>. Let us see how this looks like when you combine 10 tens.</p>
-<p><img src="../images/divisibility-lcm-gcd/divisibility-by-11-thousand-block.png" class="img-fluid" style="width:44.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/code-divisibility-by-11-thousand-block.png" class="img-fluid" style="width:71.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-by-11-thousand-block.png" class="img-fluid" style="width:79.0%"></p>
 <p>When 10 hundreds combine to give a thousand, then each thousand will leave a remainder of -1. Lets review this visually as a combination of 10 hundreds. Hence each hundred as a reminder of +1, in all 10 hundreds gives remainder of 10x1=+10. To be divisible by 11 we need another +1, adding a zero pair +1-1, it implies each thousand like each ten gives a remainder of -1. This is shown in the figure above.</p>
 <p>This shows that each <strong>ones give 1 remainder</strong>, each <strong>tens give -1 remainder</strong>, each <strong>hundred gives +1 remainder</strong>, and each <strong>thousand gives -1 remainder</strong> and so on.</p>
 <p>Lets take an example. 123 → Odd digits=1+3=4, Even digit=2, Odd-Even=4-2=2, so not divisible.</p>
-<p><img src="../images/divisibility-lcm-gcd/divisibility-by-11-number-123.png" class="img-fluid" style="width:72.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/code-divisibility-by-11-number-123.png" class="img-fluid" style="width:70.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-by-11-number-123.png" class="img-fluid" style="width:76.0%"></p>
 <p>As you can see in the project image a hundred has +1 (not divisible) tens has -1 not divisible, ones has +1 not divisible.</p>
 </section>
 <section id="divisibility-rule-for-7" class="level3" data-number="8.1.6">
@@ -465,13 +473,16 @@ Take <strong>82</strong>7→<strong>82</strong>-2x7 = 82-14 = 68 is not divisibl
 <p>What happens when you get 4 digits? You need to do this recursively.</p>
 <p>Take <strong>349</strong>6→<strong>349</strong>-2x6 = 349-12 = 337 ⇒ 33-2x7= 33-14= 19 is not divisible by 7.</p>
 <p>Take <strong>574</strong>3→<strong>574</strong>-2x 3= 574-6 = <strong>56</strong>8→<strong>56</strong>-16= 40 ⇒ 5743 is not divisible by 7.<br>
-Take <strong>532</strong>7→<strong>532</strong>-2x7= <strong>523</strong>-14 = <strong>51</strong>8→<strong>51</strong>-16= 35 ⇒ 5327 is divisible by 7.<br>
+Take <strong>532</strong>7→<strong>532</strong>-2x7= <strong>532</strong>-14 = <strong>51</strong>8→<strong>51</strong>-16= 35 ⇒ 5327 is divisible by 7.<br>
 Take 4725→472-2x5= 472-10= 462→46-2x4= 46-4 ⇒ 42 is divisible by 7.</p>
 <p>Why does this work?</p>
 <p>This rule is a little more involved to demonstrate. Let’s look at this visually for the number 475</p>
-<p><img src="../images/divisibility-lcm-gcd/divisibility-by-7-number-475.png" class="img-fluid" style="width:100.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/code-divisibility-by-7-number-475-split.png" class="img-fluid" style="width:69.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-by-7-number-475-split.png" class="img-fluid" style="width:88.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/code-divisibility-by-7-number-475.png" class="img-fluid" style="width:69.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-by-7-number-475.png" class="img-fluid" style="width:83.0%"></p>
 <p>We can see the if we take rows of 7 to be divisible by 7. Out of 10 - 3 rows are left for the 10’s, 100’s, etc. For ones, I need to add 6 rows of zeros i.e.&nbsp;six rows of 1 and -1.</p>
-<p>The violets are divisible by 7 by design and so is the 5x7.</p>
+<p>The light rows are divisible by 7 by design and so is the 5x7.</p>
 <p>What is left 3x47-6x5 needs to be divisible by 7. 3 is not divisible by 7 so the length needs to be divisible by 7.</p>
 <p>Reorganizing -6x5=-3x(-2x5) implies that this length is 47-2x5 needs to be divisible by 7. As 37 is not divisible by 7 ⇒ 475 is not divisible by 7. You can play with this <a href="https://polypad.amplify.com/p/wb3KfRKHLELWcQ">project</a> here.</p>
 <p>You can generalize this algebraically. Represent a number <em>n =</em> 10<em>y+x</em>.</p>
@@ -504,9 +515,12 @@ In 3(28), 28 is a multiple of 7, hence, 364 is divisible by 7.</p>
 <section id="addition-and-subtraction-lcm-and-gcd" class="level2" data-number="8.2">
 <h2 data-number="8.2" class="anchored" data-anchor-id="addition-and-subtraction-lcm-and-gcd"><span class="header-section-number">8.2</span> Addition and Subtraction: LCM and GCD</h2>
 <p>For addition and subtraction of fractions we need the fractions to be the same size. When the denominators are co-prime i.e.&nbsp;have no factors common the smallest such denominator is the product of the two. This is the common cross-multiplication (big X small x) technique many children use.</p>
-<p><img src="../images/divisibility-lcm-gcd/add-2by5-plus-1by3-cross-multiply.png" class="img-fluid" style="width:82.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/code-add-2by5-plus-1by3-cross-multiply.png" class="img-fluid" style="width:59.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/add-2by5-plus-1by3-cross-multiply.png" class="img-fluid" style="width:78.0%"></p>
 <p>However, quite often there are common factors and knowing the smallest denominator allows numbers to stay small and allows easier calculations. The lowest common multiple (LCM) refers to the smallest (lowest) number that both numbers (common) have in their tables (multiple). The largest factor that was common is termed as the greatest common divisor (GCD).</p>
-<p>Explore polypad for the prime factor circles take numbers 12 and 18.<img src="../images/divisibility-lcm-gcd/factor-circles-lcm-gcd-12-and-18.png" class="img-fluid" style="width:50.0%"></p>
+<p>Explore polypad for the prime factor circles take numbers 12 and 18.</p>
+<p><img src="../images/divisibility-lcm-gcd/code-factor-circles-lcm-gcd-12-and-18.png" class="img-fluid" style="width:79.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/factor-circles-lcm-gcd-12-and-18.png" class="img-fluid" style="width:85.0%"></p>
 <p>Here we can see that 6 is the GCD and the prime factors being left behind are 2 and 3.</p>
 <p>The LCM includes all the factors and a shorter way to think about it is to multiply 12 with the factor that was missed which is 3 OR to multiply 18 with the factor that was missed 2.</p>
 <p>As all other factors are common the two results will always be the same. [This can be a check to see if we made a mistake.]</p>
@@ -516,7 +530,8 @@ In 3(28), 28 is a multiple of 7, hence, 364 is divisible by 7.</p>
 <p>We can see here that in the right side we have done the same calculation and the LCM is 12x3=36. In addition we have written the corresponding numerators 5 and 7 on top of 12 and 18. We can now do a cross multiplication with the unique factors 3, 2 respectively.</p>
 <p>Hence, the Big X and small x shifts to the factorization part with smaller numbers.</p>
 <p>You can play with polypad to visualize these. It allows for splitting fractions till they are the same size. You can also switch off “unit fractions” to display the net fractions. You can merge fractions when the denominator is the same and then again turn off “unit fractions” to see the sum.</p>
-<p><img src="../images/divisibility-lcm-gcd/add-unlike-fractions-circles-steps.png" class="img-fluid" style="width:100.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/code-add-unlike-fractions-circles-steps.png" class="img-fluid" style="width:78.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/add-unlike-fractions-circles-steps.png" class="img-fluid" style="width:92.0%"></p>
 <p>Though in the examples we have used natural numbers. In the numerator we add integer number of pieces that we get.</p>
 <p><span class="math inline">\(\frac{- 4}{7} + \frac{2}{5}\)</span>, <span class="math inline">\(\frac{7}{12} + \frac{- 3}{8}\)</span>, <span class="math inline">\(\frac{- 5}{6} + \frac{9}{15}\)</span>, <span class="math inline">\(\frac{5}{9} + \frac{- 8}{24}\)</span></p>
 <p>Similarly, in subtraction too you need to subtract the pieces of the same size. So we need to get the same denominators as we did in addition. Further, we need to do an integer subtraction with the numbers we get.</p>
@@ -535,9 +550,11 @@ In 3(28), 28 is a multiple of 7, hence, 364 is divisible by 7.</p>
 <p>As we have seen before factorization is a process of showing a composite number as area into a rectangle length and breath. The GCD of two numbers is the common factor and can form a common length in which the numbers form the area linked with the length. Further, the LCM is the smallest volume cuboid created with the surface area of the two rectangles.</p>
 <p>Take the example of the two numbers 18 and 12. The GCD 6 conveys the common height and 18 and 12 signify the two areas shown of the cuboid. The LCM of 36 is the smallest volume with these two surface areas on two ides.</p>
 <p>If instead of height 6 only was the common height was 3 then the two sides would double from 3 and 2 to be 6 and 4 and the volume would become 3x6x4 =36x2.</p>
-<p><img src="../images/divisibility-lcm-gcd/lcm-cuboid-12-and-18.png" class="img-fluid" style="width:100.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/code-lcm-cuboid-12-and-18.png" class="img-fluid" style="width:73.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/lcm-cuboid-12-and-18.png" class="img-fluid" style="width:86.0%"></p>
 <p>Let’s take another example of two numbers 24, 36 representing the area of the two side surfaces and the different possible combinations based on the common heights.</p>
-<p><img src="../images/divisibility-lcm-gcd/factor-circles-24-and-36.png" class="img-fluid" style="width:77.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/code-factor-circles-24-and-36.png" class="img-fluid" style="width:81.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/factor-circles-24-and-36.png" class="img-fluid" style="width:63.0%"></p>
 <p><img src="../images/divisibility-lcm-gcd/table-lcm-cuboid-volume-24-and-36.png" class="img-fluid" style="width:63.0%"></p>
 <p>If we took the common height=2 (1/6 of the optimal)</p>
 <p>then the breath=12 (6x larger than optimal breath) and length=18 (6x larger than optimal length)</p>

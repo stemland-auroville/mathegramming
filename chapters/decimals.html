@@ -339,8 +339,9 @@ window.Quarto = {
 <h2 data-number="9.1" class="anchored" data-anchor-id="right-extending-the-place-value-system"><span class="header-section-number">9.1</span> Right extending the place-value system</h2>
 <p>We have seen the Indian (Arabic) number system has place value and how it allowed for efficient computation across the world. Each of the digits say the ones takes values 0, 1,...9 and then bundles 10 to increment the next digit. Each digit to the left is 10 times bigger than the one to its right. This place-value system had ones, we bundled 10 of ones to get tens, bundled 10 of tens to get hundreds, bundled 10 of hundreds to get thousands as we moved further left.</p>
 <p>It is time to <strong>extend the place-value system</strong> to the right by dividing by 10 each time to get smaller numbers.</p>
-<p><img src="../images/decimals/place-value-hundreds-to-tenths.png" class="img-fluid" style="width:100.0%"></p>
-<p>We see in the figure the familiar ones, tens and hundreds. Each place value is 10 times the previous place value as we go left alternating between a square, a strip 1/10 the size of the square, and again a square 1/10 of the strip and of 1/100 the previous square.</p>
+<p><img src="../images/decimals/code-place-value-hundreds-to-tenths.png" class="img-fluid" style="width:66.0%"></p>
+<p><img src="../images/decimals/place-value-hundreds-to-tenths.png" class="img-fluid" style="width:60.0%"></p>
+<p>We see in the figure the familiar tens and ones. They are followed by a tenth, which is <span class="math inline">\(\frac{1}{10}\)</span> of a one, and a hundredth, which is <span class="math inline">\(\frac{1}{10}\)</span> of a tenth. Each place value is 10 times the previous place value as we go left alternating between a square, a strip 1/10 the size of the square, and again a square 1/10 of the strip and of 1/100 the previous square.</p>
 <p>If we extend the logic further we can see the next digit to the right of ones will be a strip <span class="math inline">\(\frac{1}{10}\)</span> of a one called a <strong>tenth.</strong> A tenth is 1 piece out of ten pieces or divided by 10. As squares and strips repeat in order to identify which digit is ones place, a decimal point is placed to the right of the ones. After the decimal point the fractional part begins.</p>
 <p>Hence, a tenth is written as 0.1 (zero as there are no ones) and represents fraction <span class="math inline">\(\frac{1}{10}\)</span>. Similar to decimal addition 0.1+0.1 = 0.2 two tenth or <span class="math inline">\(\frac{2}{10}\)</span>, adding another 0.1 gives 0.3 or three tenth. What will happen when we add 0.9+0.1 we get ten tenths i.e.&nbsp;<span class="math inline">\(\frac{10}{10}\)</span> which is 1.</p>
 <p>Please note, 0.9+0.1<span class="math inline">\(\neq\)</span><!-- -->0.10 as it would imply that 9 tenth+1 tenth is only 1 tenth with no hundredth (same as 0.1). The addition follows the same process we used with regular decimal numbers where we bundle 10 of one digit and spill over into the next digit i.e.&nbsp;0.9+0.1=1.0. We have seen this as 10 strips become a larger square and 10 squares become a larger strip.</p>
@@ -352,18 +353,21 @@ window.Quarto = {
 <section id="visualization-for-decimals" class="level2" data-number="9.2">
 <h2 data-number="9.2" class="anchored" data-anchor-id="visualization-for-decimals"><span class="header-section-number">9.2</span> Visualization for decimals</h2>
 <p>For most of you decimals are not actually new and you have also seen it as part of your scale. Each 1 cm has 10 pieces (if 1 mm). Hence, any number between the cm can be measured in tenths as the number of smaller pieces. We can see a couple of examples below of the length of lines as 3.6 and 5.2.</p>
-<p><img src="../images/decimals/ruler-lengths-3pt6-and-5pt2.png" class="img-fluid" style="width:100.0%"></p>
+<p><img src="../images/decimals/code-ruler-lengths-3pt6-and-5pt2.png" class="img-fluid" style="width:80.0%"></p>
+<p><img src="../images/decimals/ruler-lengths-3pt6-and-5pt2.png" class="img-fluid" style="width:69.0%"></p>
 <p>Use polypad to draw and measure your own lines.</p>
 <p>Next you may be familiar with graph sheets. Graph sheets are great to see the solid squares as wholes or ones. Each whole is divided vertically and horizontally into 10 pieces giving a 100 small squares within one whole square. Of course, in a graph sheet the solid line are 1 cm apart and the thin lines are <span class="math inline">\(\frac{1}{10}\)</span> cm (1 mm) apart.</p>
-<p><img src="../images/decimals/graph-paper-tenths-and-hundredths.png" class="img-fluid" style="width:100.0%"></p>
-<p>The brown shapes each indicate 0.1 diving 1 by 10 horizontally, vertically or covering 10 small (0.01) squares. The blue shape covers two full squares as well as three vertical 0.1 giving 2.3. The green shape has 1 full square 5 vertical 0.1 and 4 small or 0.01 squares giving 1.54. You can create your own shapes and play with up to two digits using area with a virtual graph sheet with the same link given above.</p>
-<p>The addition of two decimal numbers (with two decimal digits) is then just a matter of counting all the squares covered by the two shapes together. As already mentioned, 10x0.01=0.01 and 10x0.1=1. See if you can make your own projects to add numbers.</p>
+<p><img src="../images/decimals/code-graph-paper-tenths-and-hundredths.png" class="img-fluid" style="width:80.0%"></p>
+<p><img src="../images/decimals/graph-paper-tenths-and-hundredths.png" class="img-fluid" style="width:40.0%"></p>
+<p>The first graph paper shows 0.1, one vertical strip when a whole is divided by 10. A horizontal strip, or any 10 small (0.01) squares, would also be 0.1. The second shows 2.3, which covers two full squares as well as three vertical 0.1. The third shows 1.54, which has 1 full square, 5 vertical 0.1 and 4 small or 0.01 squares. You can create your own shapes and play with up to two digits using area with a virtual graph sheet with the same link given above.</p>
+<p>The addition of two decimal numbers (with two decimal digits) is then just a matter of counting all the squares covered by the two shapes together. As already mentioned, 10x0.01=0.1 and 10x0.1=1. See if you can make your own projects to add numbers.</p>
 <p>For showing decimal numbers on the number line every next digit needs to divide the smallest division so far into 10 more parts. See the image below for number 2.547.</p>
-<p>The function that we have used is in the number library (project) called show3decdigits which takes as an input a number with 3 digits after the decimal point. In the example shown we look at 2.547.</p>
-<p><img src="../images/decimals/zoom-number-line-2pt547.png" class="img-fluid" style="width:33.0%"><img src="../images/decimals/code-zoom-number-line-2pt547.png" class="img-fluid" style="width:46.0%"></p>
+<p>The function that we have used is in the number library (project) called show decimal, used here as zoom3digits, which takes as an input a number with 3 digits after the decimal point. In the example shown we look at 2.547.</p>
+<p><img src="../images/decimals/code-zoom-number-line-2pt547.png" class="img-fluid" style="width:78.0%"></p>
+<p><img src="../images/decimals/zoom-number-line-2pt547.png" class="img-fluid" style="width:57.0%"></p>
 <p>For 2.5, split length between 2 and 3 in 10 pieces, 2.5 is at the fifth division.</p>
 <p>For 2.54, zoom in and split the length between 2.5 and 2.6 in 10 pieces, 2.54 is at the fourth division.</p>
-<p>For 2.547, zoom in and split the length between 2.54 and 2.55 in 10 pieces, 2.457 is the seventh division.</p>
+<p>For 2.547, zoom in and split the length between 2.54 and 2.55 in 10 pieces, 2.547 is the seventh division.</p>
 <p>The snap! Project is also available <a href="https://snap.berkeley.edu/snap/snap.html#present:Username=sanjeevranganathan&amp;ProjectName=shownumber_v9">here</a>. An equivalent polypad project is also available at this <a href="http://polypad.org/yo7gHYLDOiCkGQ">Link</a>. Play with the snap project and get an hang of the different decimal numbers.</p>
 </section>
 <section id="leading-and-trailing-zeros-with-decimal-point" class="level2" data-number="9.3">
@@ -394,7 +398,8 @@ window.Quarto = {
 <p>As already shown in the visual example addition in decimal number follows the same pattern as regular decimal numbers. The important thing is the line up the decimal point so it determines the appropriate place-value of the digits. After this addition is carried out as usual. If the number of digits after decimal point of one number is longer than the other then appropriate number of trailing zeros can be added. As shown in the section before this does not change the number. The regular addition and bundling to “carry” to the next digit proceeds as usual.</p>
 <p>3.4 + 2.32 → 3.40 + 2.32 = 5.72</p>
 <p>4.03 + 3.1 → 4.03 + 3.10 = 7.13</p>
-<p><img src="../images/decimals/add-3pt4-plus-2pt32-tiles.png" class="img-fluid" style="width:76.0%"></p>
+<p><img src="../images/decimals/code-add-3pt4-plus-2pt32-tiles.png" class="img-fluid" style="width:75.0%"></p>
+<p><video src="../images/decimals/add-3pt4-plus-2pt32-tiles.mp4" class="img-fluid" style="width:70.0%" controls=""><a href="../images/decimals/add-3pt4-plus-2pt32-tiles.mp4">Video</a></video></p>
 <p>You can add trailing zeros if the number of digits are not the same.</p>
 </section>
 <section id="subtraction-of-numbers-with-decimal-point" class="level2" data-number="9.5">
@@ -402,7 +407,10 @@ window.Quarto = {
 <p>Subtraction in decimal number follows the same pattern as regular decimal numbers. The important thing is the line up the decimal point so it determines the appropriate place-value of the digits. After this subtraction is carried out as usual. If the number of digits after decimal point of one number is longer than the other then appropriate number of trailing zeros can be added. As shown in the section before this does not change the number. The regular subtraction and unbundling or “borrow” from the digit to the left also proceeds as usual.</p>
 <p>3.4 - 2.32 → 3.40 - 2.32 = 1.08</p>
 <p>4.03 - 3.1 → 4.03 - 3.10 = 0.93</p>
-<p><img src="../images/decimals/subtract-3pt40-minus-2pt32-tiles.png" class="img-fluid" style="width:49.0%"> <img src="../images/decimals/subtract-4pt03-minus-3pt10-tiles.png" class="img-fluid" style="width:48.0%"></p>
+<p><img src="../images/decimals/code-subtract-3pt40-minus-2pt32-tiles.png" class="img-fluid" style="width:75.0%"></p>
+<p><video src="../images/decimals/subtract-3pt40-minus-2pt32-tiles.mp4" class="img-fluid" style="width:70.0%" controls=""><a href="../images/decimals/subtract-3pt40-minus-2pt32-tiles.mp4">Video</a></video></p>
+<p><img src="../images/decimals/code-subtract-4pt03-minus-3pt10-tiles.png" class="img-fluid" style="width:75.0%"></p>
+<p><video src="../images/decimals/subtract-4pt03-minus-3pt10-tiles.mp4" class="img-fluid" style="width:70.0%" controls=""><a href="../images/decimals/subtract-4pt03-minus-3pt10-tiles.mp4">Video</a></video></p>
 <p>If decimal subtraction do not have the same number of digits add trailing zeros.</p>
 </section>
 <section id="conversion-of-fixed-decimal-digits-into-fractions" class="level2" data-number="9.6">
@@ -422,23 +430,25 @@ window.Quarto = {
 <p>An algorithm for to multiply decimals is to ignore the decimal point and multiply the numbers. Then count the number of digits after the decimal point in both numbers and place the decimal point in the result with the same number of decimal digits after the points e.g.&nbsp;2.54x3.4 can be seen 254x34 and then placing the decimal point before three digits of the result to get 8.636. Note: If there are not enough digits in the result to have digits after the decimal point to add leading zeros e.g.&nbsp;0.2x0.3 can be done as 2x3=6, as we need two digits after the decimal point we need to add leading zeros to get 0.06.</p>
 <p><strong>Multiplication with 10</strong></p>
 <p>What happens when we multiply a decimal number with 10. When we multiply a number by 10 each digit accumulated 10 of itself and becomes next higher place value. Each square becomes the next strip and each strip becomes the next square e.g.&nbsp;0.76x10. We had 7 tenth strips and 6 hundredth squares. The 7 tenth strip becomes 7 squares (ones) and the 6 hundredth square becomes 6 tenth strip. We can use the area on a graph paper to see this:</p>
-<p><img src="../images/decimals/multiply-by-10-strips-graph-paper.png" class="img-fluid" style="width:100.0%"></p>
+<p><img src="../images/decimals/code-multiply-by-10-strips-graph-paper.png" class="img-fluid" style="width:80.0%"></p>
+<p><img src="../images/decimals/multiply-by-10-strips-graph-paper.png" class="img-fluid" style="width:76.0%"></p>
 <p>We can see that the decimal point moves to the right by 1 digit. In fact, the decimal point moves right for every factor of 10. Hence, for 100 each digit becomes 100 times bigger or the decimal point moves right by 2 digits, etc.</p>
 <p>Let’s attempt to understand the multiplication of decimal numbers works visually.</p>
 <p>We will use the number grid we used before along with the number line with 10 divisions to represent one digit of decimal (and width of 10 to match the number grid). You can play with the polypad project and change the numbers and check your understanding. We will take 2.9x1.3.</p>
 <p>While this resembles the grid we saw earlier, it is more convenient in showing</p>
 <ul>
-<li><p>the green represent the wholes - which is a product of the whole of one number with the whole of the other 2x1=2</p></li>
+<li><p>the orange represents the wholes - which is a product of the whole of one number with the whole of the other 2x1=2</p></li>
 <li><p>the blues which represent the tenths (1/10) of a whole which is the product of the tenths of either number with the whole of the other.</p></li>
 </ul>
 <blockquote class="blockquote">
 <p>The vertical tenths are 0.9x1=0.9 and the horizontal tenths are 0.3x2=0.6</p>
 </blockquote>
 <ul>
-<li>the oranges represents the hundredth produced by the multiplication of the tenths of one number with the tenths of the other 0.9x0.3 which is 27 hundredth or 0.27.</li>
+<li>the green represents the hundredth produced by the multiplication of the tenths of one number with the tenths of the other 0.9x0.3 which is 27 hundredth or 0.27.</li>
 </ul>
-<p><img src="../images/decimals/multiply-2pt9x1pt3-area.png" class="img-fluid" style="width:90.0%"></p>
-<p>We can see that even though there were only tenth (1/10) in the two numbers were being multiplied how the hundredth (1/100) orange comes up. The result of the product is ofcourse the area which is the addition of the individual products. In this case 2+0.9+0.6+0.27=3.77.</p>
+<p><img src="../images/decimals/code-multiply-2pt9x1pt3-area.png" class="img-fluid" style="width:77.0%"></p>
+<p><img src="../images/decimals/multiply-2pt9x1pt3-area.png" class="img-fluid" style="width:65.0%"></p>
+<p>We can see that even though there were only tenth (1/10) in the two numbers were being multiplied how the hundredth (1/100) green comes up. The result of the product is ofcourse the area which is the addition of the individual products. In this case 2+0.9+0.6+0.27=3.77.</p>
 <p>Of course, as we have extended the decimal system right we can also do 29x13=377 and get the same digits and then two digits after the decimal point. Let us see how this works.</p>
 <p><span class="math display">\[2.9\  = \ \frac{29}{10}\]</span></p>
 <p><span class="math display">\[1.3 = \ \frac{13}{10}\]</span></p>
@@ -452,7 +462,9 @@ window.Quarto = {
 <p><img src="../images/decimals/divide-4pt7-by-1pt3-area.png" class="img-fluid" style="width:43.0%"></p>
 <p>Extend <a href="http://polypad.org/4XYyg8DfqKFtw">this</a> project for division of your own. How do you codify it in snap?</p>
 <p>As the decimal system is an efficient system. It is quite easy to do division with decimal numbers. See below:</p>
-<p>This implies that when we do division we just need to treat the numbers as if they were not decimal numbers and do division and then account for the decimal points. The number of decimal points that need to “move” left will depend on the difference between the number of decimal points in the numerator minus the denominator. In the example numerator has 2 decimal points and denominator has 1, the difference is 1, so we need to move one decimal point left after we get the result of 312/94=3.319 to get 0.3319.<img src="../images/decimals/divide-3pt12-by-9pt4-as-fractions.png" class="img-fluid" style="width:26.0%"></p>
+<p>This implies that when we do division we just need to treat the numbers as if they were not decimal numbers and do division and then account for the decimal points. The number of decimal points that need to “move” left will depend on the difference between the number of decimal points in the numerator minus the denominator. In the example numerator has 2 decimal points and denominator has 1, the difference is 1, so we need to move one decimal point left after we get the result of 312/94=3.319 to get 0.3319.</p>
+<p><img src="../images/decimals/code-divide-3pt12-by-9pt4-as-fractions.png" class="img-fluid" style="width:66.0%"></p>
+<p><img src="../images/decimals/divide-3pt12-by-9pt4-as-fractions.png" class="img-fluid" style="width:61.0%"></p>
 </section>
 <section id="comparison-of-decimals-with-fractions" class="level2" data-number="9.9">
 <h2 data-number="9.9" class="anchored" data-anchor-id="comparison-of-decimals-with-fractions"><span class="header-section-number">9.9</span> Comparison of decimals with fractions</h2>
