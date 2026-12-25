@@ -1,0 +1,1 @@
+<script app="Snap! 12.4, https://snap.berkeley.edu" version="2"><custom-block s="draw number grid %s labels %b step %s scale %n at %l clear stage %b"><l>23 x 46</l><block s="reportBoolean"><l><bool>true</bool></l></block><l>all</l><l>1</l><l/><block s="reportBoolean"><l><bool>true</bool></l></block></custom-block></script>

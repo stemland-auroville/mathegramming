@@ -2,7 +2,7 @@
 
 ## What is *bujha, koti, karna*?
 
-We saw Baudhayana -800 C.E. worked on sulba sutras. One of the things he presented is the Baudhayana-Pythaogrean Theorem which allows for finding the *diagonal* of a rectangle (*karna* say *c*) as the square root of the sum of the squares of the two sides (*bhuja* or *base say b* and *koti* or *height* say *a*). We can also look at it as a triangle with sides *bhuja* and *koti* and *karna* is the *hypotenuse*. ![](../images/surds/surds-01.png){width="27%"}
+We saw Baudhayana -800 C.E. worked on sulba sutras. One of the things he presented is the Baudhayana-Pythaogrean Theorem which allows for finding the *diagonal* of a rectangle (*karna* say *c*) as the square root of the sum of the squares of the two sides (*bhuja* or *base say b* and *koti* or *height* say *a*). We can also look at it as a triangle with sides *bhuja* and *koti* and *karna* is the *hypotenuse*. ![](../images/surds/karna-of-rectangle-formula.png){width="27%"}
 
 $c\  = \ \sqrt{a^{2} + b^{2}}$
 
@@ -32,7 +32,7 @@ The story of square root of a number is - *what is the **side** of a square whos
 
 Baudhayana stated that if a *square is constructed with the diagonal* of a square then the area of this new square would be twice the area of the original square. This is shown in the next figure:
 
-![](../images/surds/surds-02.png){width="35%"} ![](../images/surds/surds-03.png){width="60%"}
+![](../images/surds/right-triangle-1-1-root2.png){width="35%"} ![](../images/surds/square-on-diagonal-root2-construction.png){width="60%"}
 
 You can create your own squares of different length and create the diagonal squares using perpendicular at a point and the length of the diagonal. $\sqrt{2}$ is a side of a square whose area is 2. The expression $\sqrt{2}\ ^{2}$ is the question - what is the area of square with a side of a square whose area is 2. The answer is obviously 2 or $\sqrt{2}\ ^{2}$=2.
 
@@ -40,7 +40,7 @@ A popular expression used is the the square of a square root cancel out. Does th
 
 What would be the approximate length of $\sqrt{2}$? We know $\sqrt{1} < \sqrt{2} < \sqrt{4}$ i.e. $1 < \sqrt{2} < 2$. Let us attempt to construct a square with an area of 2 of length between 1 and 2.
 
-$1.1^{2} = 1.21$ (As $11^{2} = 121$)![](../images/surds/surds-04.png){width="55%"}![](../images/surds/surds-05.png){width="55%"}
+$1.1^{2} = 1.21$ (As $11^{2} = 121$)![](../images/surds/square-1pt4-equals-1pt96-area.png){width="55%"}![](../images/surds/square-1pt4-equals-1pt96-area-copy.png){width="55%"}
 
 $1.2^{2} = 1.44$ (As $12^{2} = 144$)
 
@@ -64,7 +64,7 @@ a value accurate to five decimal places.
 
 Let's look at how easy it is to draw surds. The simplest, and yet tedious way is to keep drawing triangles with *koti* as 1 and the *bujha* as the last drawn *karna* as shown below:
 
-![](../images/surds/surds-06.png){width="100%"}
+![](../images/surds/spiral-root2-root3-root4-number-line.png){width="100%"}
 
 We know that the *karna* of the 1x1 triangle (square) =$\sqrt{{1^{2} + 1^{2}}_{}} = \sqrt{2}$
 
@@ -82,7 +82,7 @@ We obviously need a faster way to draw the result. But, we notice, that when a n
 
 $\sqrt{40} = \sqrt{36 + 4}$.
 
-![](../images/surds/surds-07.png){width="35%"}
+![](../images/surds/draw-root40-from-6-and-2.png){width="35%"}
 
 We point out a common confusion. Please note: $\sqrt{\mathbf{36 + 4}}\mathbf{} \neq \sqrt{\mathbf{36}}\mathbf{+}\sqrt{\mathbf{4}}$
 
@@ -100,7 +100,7 @@ Get $\sqrt{109} = \sqrt{100 + 9}$ i.e. bujha=10 ($\sqrt{100}$), koti=3⇒karna=$
 
 Get $\sqrt{113} = \sqrt{109 + 4}$ i.e. bujha=$\sqrt{109}$ (above), koti=2⇒karna=$\sqrt{113}$
 
-![](../images/surds/surds-08.png){width="74%"}
+![](../images/surds/draw-root113-from-10-3-2.png){width="74%"}
 
 Once you draw these you can also measure the value, as 100\<113\<121 we do expect the number to be between 10 and 11 as we see above.
 
@@ -110,15 +110,15 @@ Get $\sqrt{68} = \sqrt{64 + 4}$ i.e. bujha=8 ($\sqrt{64}$), koti=2($\sqrt{4}$)�
 
 Get $\sqrt{69} = \sqrt{68 + 1}$ i.e. bujha=$\sqrt{68}$ (above), koti=1($\sqrt{1}$)⇒karna=$\sqrt{69}$
 
-![](../images/surds/surds-09.png){width="69%"}
+![](../images/surds/draw-root69-from-8-2-1.png){width="69%"}
 
 [Example 3](https://polypad.amplify.com/p/JbOfVzgHhXf9SQ): $\sqrt{142} = \sqrt{121 + 16 + 4 + 1} = \sqrt{11^{2} + 4^{2} + 2^{2} + 1^{2}}$
 
-![](../images/surds/surds-10.png){width="79%"}
+![](../images/surds/draw-root142-from-11-4-2-1.png){width="79%"}
 
 ### Note on snapping in Polypad
 
-![](../images/surds/surds-11.png){width="18%"}
+![](../images/surds/polypad-settings-snapping.png){width="18%"}
 
 Polypad has grids on my default. The default is to select points on the grid or snap to the grip. This is of course not possible for true surds which will not be whole numbers fitting on the grid, so you need to turn the snapping off. Go to the settings tab and turn on authoring mode and then turn off Snapping.
 
@@ -150,11 +150,11 @@ Let us look at the relationship between a few consecutive perfect squares visual
 
 <https://polypad.amplify.com/p/XTzHMZlXSDDA>
 
-![](../images/surds/surds-12.png){width="60%"}
+![](../images/surds/next-square-areas-11-14-23.png){width="60%"}
 
 In general this corresponds to $(a + 1)^{2}\  = a^{2} + 2a + 1$
 
-![](../images/surds/surds-13.png){width="36%"}
+![](../images/surds/area-a-plus-1-squared.png){width="36%"}
 
 Which means $(a + 1)^{2} - a^{2} = 2a + 1 \approx 2a$
 
@@ -170,7 +170,7 @@ If \~ $2a \approx 2x15 = 30$ had been added to 225 we would have got $s \approx 
 
 As in picture below we can take a linear approximation, which simply means we can use the rule of three to find $s$
 
-![](../images/surds/surds-14.png){width="54%"}
+![](../images/surds/linear-approximation-root-225-to-256.png){width="54%"}
 
 (*pramana, pramanaphala, iccha, icchaphala*)
 
@@ -184,4 +184,4 @@ $$\sqrt{a^{2} + c} \approx a + \frac{c}{2a}$$
 
 Another visualization with an example is shown below. For $\sqrt{29}$ we look at the 5x5 tokens that cover 25 and then the remaining 4 tokens covering only a fraction of the next row.
 
-![](../images/surds/surds-15.png){width="72%"}
+![](../images/surds/approximate-root29-tokens.png){width="72%"}

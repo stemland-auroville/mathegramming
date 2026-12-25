@@ -20,21 +20,21 @@ The fraction circle is a very nice way of remembering and mapping a fraction to 
 
 Let's take a rope of some length, then divide it into 100 equal parts. The ratio of 1 piece to the whole rope is 1% of the rope, the ratio of 10 pieces to the whole rope is 10% of the rope, the ratio of 50 pieces to the whole rope is 50% of the rope.
 
-Let's see a project in scratch where a few percentages of some number is given, using that the user has to achieve a given target number.![](../images/percentage-interest/percentage-interest-01.png){width="49%"}
+Let's see a project in scratch where a few percentages of some number is given, using that the user has to achieve a given target number.![](../images/percentage-interest/percent-game-398-start-0.png){width="49%"}
 
 The picture shows a different percentage of a number. By clicking the percentage buttons, the pencil will fill the rectangle.
 
 So 50% percent is half of the original quantity. Hence it is divided by 2($50/100$ = 2). 10% is 10/100 so the number is divided by 10.
 
-![](../images/percentage-interest/percentage-interest-02.png){width="48%"}
+![](../images/percentage-interest/percent-game-398-after-50-percent.png){width="48%"}
 
 The target number is 236, using the 50 percent of 398 now 199 is achieved.
 
-![](../images/percentage-interest/percentage-interest-03.png){width="49%"}
+![](../images/percentage-interest/percent-game-398-near-target.png){width="49%"}
 
 As you keep clicking the buttons, it will fill the gap and you can see the number on the rectangle.
 
-![](../images/percentage-interest/percentage-interest-04.png){width="44%"}
+![](../images/percentage-interest/percent-game-345-full-in-10-percents.png){width="44%"}
 
 This picture shows 10 yellow parts. Each part is 10% of 345. Using 10 such parts it fills the rectangle and the number is also 345.
 
@@ -46,8 +46,6 @@ This picture shows 10 yellow parts. Each part is 10% of 345. Using 10 such parts
 
 Let's see a project from scratch. The principal amount is visualized as a rectangle of height as the principal amount. The interest amount is also seen as a rectangle on top of the principal amount. This project was designed as a little game where the user has to guess the rate of interest from the picture.
 
-![](../images/percentage-interest/percentage-interest-05.png){width="80%"}
+![](../images/percentage-interest/simple-interest-guess-rate.png){width="80%"}
 
-The above picture shows the principal amount in blue color and interest amount in red color. We can see that every year the same amount increases. By observing the picture the rate can be guessed from the given range. [[Open in Snap!](https://snap.berkeley.edu/project?username=atchudhan17&projectname=simple%20interest)]{.content-visible when-format="html"}[![QR code: snap.berkeley.edu](../images/percentage-interest/percentage-interest-06.png){width="10%"}]{.content-visible when-format="pdf"}
-
-Scan for the [project](https://snap.berkeley.edu/project?username=atchudhan17&projectname=simple%20interest)
+The above picture shows the principal amount in blue color and interest amount in red color. We can see that every year the same amount increases. By observing the picture the rate can be guessed from the given range.

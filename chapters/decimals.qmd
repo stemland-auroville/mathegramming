@@ -6,7 +6,7 @@ We have seen the Indian (Arabic) number system has place value and how it allowe
 
 It is time to **extend the place-value system** to the right by dividing by 10 each time to get smaller numbers.
 
-![](../images/decimals/decimals-01.png){width="100%"}
+![](../images/decimals/place-value-hundreds-to-tenths.png){width="100%"}
 
 We see in the figure the familiar ones, tens and hundreds. Each place value is 10 times the previous place value as we go left alternating between a square, a strip 1/10 the size of the square, and again a square 1/10 of the strip and of 1/100 the previous square.
 
@@ -18,9 +18,9 @@ Please note, 0.9+0.1$\neq$`<!-- -->`{=html}0.10 as it would imply that 9 tenth+1
 
 We can extend this further and imagine the next (smaller) digit to the right is $\frac{1}{10}$ of a tenth = $\frac{1}{10}$x$\frac{1}{10}$=$\frac{1}{100}$ or one part out of hundred of one called **hundredth** .
 
-The, next (smaller) digit to the right is $\frac{1}{10}$ of a hundredth = $\frac{1}{10}$x$\frac{1}{100}$=$\frac{1}{1000}$ one part out of thousand of one called **thousandth**. [[Open in Polypad](http://polypad.org/0LOMZxPciSN3Gg)]{.content-visible when-format="html"}[![QR code: polypad.org](../images/decimals/decimals-02.png){width="13%"}]{.content-visible when-format="pdf"}
+The, next (smaller) digit to the right is $\frac{1}{10}$ of a hundredth = $\frac{1}{10}$x$\frac{1}{100}$=$\frac{1}{1000}$ one part out of thousand of one called **thousandth**.
 
-You can use the scan to see the [project](http://polypad.org/0LOMZxPciSN3Gg) to and explore if you can make a hundredth , or if combining 10 tenths does give a one and so on.
+You can see the [project](http://polypad.org/0LOMZxPciSN3Gg) to and explore if you can make a hundredth , or if combining 10 tenths does give a one and so on.
 
 The power of extending the decimal system is that we can use all the operations as we did before just retaining the appropriate location of the decimal point.
 
@@ -28,13 +28,13 @@ The power of extending the decimal system is that we can use all the operations 
 
 For most of you decimals are not actually new and you have also seen it as part of your scale. Each 1 cm has 10 pieces (if 1 mm). Hence, any number between the cm can be measured in tenths as the number of smaller pieces. We can see a couple of examples below of the length of lines as 3.6 and 5.2.
 
-![](../images/decimals/decimals-03.png){width="100%"}
+![](../images/decimals/ruler-lengths-3pt6-and-5pt2.png){width="100%"}
 
-Use polypad to draw and measure your own lines. Here is the [project](http://polypad.org/0LOMZxPciSN3Gg) scan to explore above. [[Open in Polypad](http://polypad.org/0LOMZxPciSN3Gg)]{.content-visible when-format="html"}[![QR code: polypad.org](../images/decimals/decimals-04.png){width="12%"}]{.content-visible when-format="pdf"}
+Use polypad to draw and measure your own lines.
 
 Next you may be familiar with graph sheets. Graph sheets are great to see the solid squares as wholes or ones. Each whole is divided vertically and horizontally into 10 pieces giving a 100 small squares within one whole square. Of course, in a graph sheet the solid line are 1 cm apart and the thin lines are $\frac{1}{10}$ cm (1 mm) apart.
 
-![](../images/decimals/decimals-05.png){width="100%"}
+![](../images/decimals/graph-paper-tenths-and-hundredths.png){width="100%"}
 
 The brown shapes each indicate 0.1 diving 1 by 10 horizontally, vertically or covering 10 small (0.01) squares. The blue shape covers two full squares as well as three vertical 0.1 giving 2.3. The green shape has 1 full square 5 vertical 0.1 and 4 small or 0.01 squares giving 1.54. You can create your own shapes and play with up to two digits using area with a virtual graph sheet with the same link given above.
 
@@ -44,7 +44,7 @@ For showing decimal numbers on the number line every next digit needs to divide 
 
 The function that we have used is in the number library (project) called show3decdigits which takes as an input a number with 3 digits after the decimal point. In the example shown we look at 2.547.
 
-![](../images/decimals/decimals-06.png){width="33%"}![](../images/decimals/decimals-07.png){width="46%"}
+![](../images/decimals/zoom-number-line-2pt547.png){width="33%"}![](../images/decimals/code-zoom-number-line-2pt547.png){width="46%"}
 
 For 2.5, split length between 2 and 3 in 10 pieces, 2.5 is at the fifth division.
 
@@ -88,7 +88,7 @@ As already shown in the visual example addition in decimal number follows the sa
 
 4.03 + 3.1 → 4.03 + 3.10 = 7.13
 
-![](../images/decimals/decimals-08.png){width="76%"}
+![](../images/decimals/add-3pt4-plus-2pt32-tiles.png){width="76%"}
 
 You can add trailing zeros if the number of digits are not the same.
 
@@ -100,7 +100,7 @@ Subtraction in decimal number follows the same pattern as regular decimal number
 
 4.03 - 3.1 → 4.03 - 3.10 = 0.93
 
-![](../images/decimals/decimals-09.png){width="49%"} ![](../images/decimals/decimals-10.png){width="48%"}
+![](../images/decimals/subtract-3pt40-minus-2pt32-tiles.png){width="49%"} ![](../images/decimals/subtract-4pt03-minus-3pt10-tiles.png){width="48%"}
 
 If decimal subtraction do not have the same number of digits add trailing zeros.
 
@@ -132,7 +132,7 @@ An algorithm for to multiply decimals is to ignore the decimal point and multipl
 
 What happens when we multiply a decimal number with 10. When we multiply a number by 10 each digit accumulated 10 of itself and becomes next higher place value. Each square becomes the next strip and each strip becomes the next square e.g. 0.76x10. We had 7 tenth strips and 6 hundredth squares. The 7 tenth strip becomes 7 squares (ones) and the 6 hundredth square becomes 6 tenth strip. We can use the area on a graph paper to see this:
 
-![](../images/decimals/decimals-11.png){width="100%"}
+![](../images/decimals/multiply-by-10-strips-graph-paper.png){width="100%"}
 
 We can see that the decimal point moves to the right by 1 digit. In fact, the decimal point moves right for every factor of 10. Hence, for 100 each digit becomes 100 times bigger or the decimal point moves right by 2 digits, etc.
 
@@ -150,7 +150,7 @@ While this resembles the grid we saw earlier, it is more convenient in showing
 
 - the oranges represents the hundredth produced by the multiplication of the tenths of one number with the tenths of the other 0.9x0.3 which is 27 hundredth or 0.27.
 
-![](../images/decimals/decimals-12.png){width="90%"}
+![](../images/decimals/multiply-2pt9x1pt3-area.png){width="90%"}
 
 We can see that even though there were only tenth (1/10) in the two numbers were being multiplied how the hundredth (1/100) orange comes up. The result of the product is ofcourse the area which is the addition of the individual products. In this case 2+0.9+0.6+0.27=3.77.
 
@@ -170,13 +170,13 @@ Division being the complement of multiplication we are looking at finding what i
 
 We need the area of 4.7 with one side fixed at 1.3. We keep asking the question of the area being less than or equal to 4.7 - for each digit as - how many rows of ones can we fit and get 3 (area 3.9), then how many rows of tenth can I fit and get 6 (area goes up to 3.9+0.78 = 4.68), then how many rows of hundredth can I fit and get 1 (area goes up to 3.9+.78+.013=4.693) and so on till we reach 4.7. We can see in the picture that the y axis uses the idea of splitting the next place value row as 1/10 of the current row.
 
-![](../images/decimals/decimals-13.png){width="43%"}
+![](../images/decimals/divide-4pt7-by-1pt3-area.png){width="43%"}
 
 Extend [this](http://polypad.org/4XYyg8DfqKFtw) project for division of your own. How do you codify it in snap?
 
 As the decimal system is an efficient system. It is quite easy to do division with decimal numbers. See below:
 
-This implies that when we do division we just need to treat the numbers as if they were not decimal numbers and do division and then account for the decimal points. The number of decimal points that need to "move" left will depend on the difference between the number of decimal points in the numerator minus the denominator. In the example numerator has 2 decimal points and denominator has 1, the difference is 1, so we need to move one decimal point left after we get the result of 312/94=3.319 to get 0.3319.![](../images/decimals/decimals-14.png){width="26%"}
+This implies that when we do division we just need to treat the numbers as if they were not decimal numbers and do division and then account for the decimal points. The number of decimal points that need to "move" left will depend on the difference between the number of decimal points in the numerator minus the denominator. In the example numerator has 2 decimal points and denominator has 1, the difference is 1, so we need to move one decimal point left after we get the result of 312/94=3.319 to get 0.3319.![](../images/decimals/divide-3pt12-by-9pt4-as-fractions.png){width="26%"}
 
 ## Comparison of decimals with fractions
 

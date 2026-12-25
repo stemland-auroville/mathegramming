@@ -6,9 +6,9 @@ The square of a number is the **area of a square** (shape) with the given number
 
 As you know the tables up to 10 you know the squares of all single digit numbers. We will take this knowledge and explore a technique to get the squares of all two digit numbers.
 
-Take a two-digit number 24. This is two tens and four ones i.e. 2x10+4. The area is shown visually below as the area of the square with each side 2x10+4. The tens multiply each other to give 100s(4). The ones multiply each other to give the ones 16 the ones of course also bundle to give 10s. Then there is the product of the ones and tens that give 10s both in the right and the bottom which is 2x4=8 tens each⇒16 tens or 160. Here scan the QR for the [project](https://polypad.amplify.com/p/Jdm9xeKZoBCSDg). [[Open in Polypad](https://polypad.amplify.com/p/Jdm9xeKZoBCSDg)]{.content-visible when-format="html"}[![QR code: polypad.amplify.com](../images/squares-cubes-roots/squares-cubes-roots-01.png){width="13%"}]{.content-visible when-format="pdf"}
+Take a two-digit number 24. This is two tens and four ones i.e. 2x10+4. The area is shown visually below as the area of the square with each side 2x10+4. The tens multiply each other to give 100s(4). The ones multiply each other to give the ones 16 the ones of course also bundle to give 10s. Then there is the product of the ones and tens that give 10s both in the right and the bottom which is 2x4=8 tens each⇒16 tens or 160.
 
-![](../images/squares-cubes-roots/squares-cubes-roots-02.png){width="87%"}
+![](../images/squares-cubes-roots/square-of-24-area-and-shortcut.png){width="87%"}
 
 The sort-cut is the following.
 
@@ -26,7 +26,7 @@ We will later explore how this method works when we encounter algebra. We will t
 
 **twoDigitSquareMethod** is a snap function in the numbers library for you to practice and see if your result is correct.
 
-![](../images/squares-cubes-roots/squares-cubes-roots-03.png){width="56%"} ![](../images/squares-cubes-roots/squares-cubes-roots-04.png){width="26%"}
+![](../images/squares-cubes-roots/code-square-shortcut-88.png){width="56%"} ![](../images/squares-cubes-roots/square-shortcut-88.png){width="26%"}
 
 You can of course make a project out of it that lets people practice with squares and if they get it incorrect you can show the result.
 
@@ -101,14 +101,14 @@ a^2^ + b^2^ = c^2^
 where a, b, and c are positive integers. Here, c is the *hypotenuse* (*karna*) or the longest side of the triangle, while a (*bhuja*) and b (*koti*) are the other two sides of the right-angled triangle. The triples are represented as (a,b,c).
 
 ![A screenshot of a cell phone
-AI-generated content may be incorrect.](../images/squares-cubes-roots/squares-cubes-roots-05.png){width="37%"}
+AI-generated content may be incorrect.](../images/squares-cubes-roots/bhuja-koti-karna-squares.png){width="37%"}
 
 **Generating Baudhayana-Pythagorean Triples**
 
 Bhaskara II provided a method to generate all such natural number triples for bhuja (base), koti (height), and karna (hypotenuse).
 
 ![A close up of a text
-AI-generated content may be incorrect.](../images/squares-cubes-roots/squares-cubes-roots-06.png){width="77%"}
+AI-generated content may be incorrect.](../images/squares-cubes-roots/sanskrit-verse-bhuja-koti-karna.png){width="77%"}
 
 For $m > n$, *koti* =$2mn$, *bhuja*=$m^{2} - n^{2}$, *karna*=$m^{2} + n^{2}$
 
@@ -164,7 +164,7 @@ An pattern to notice that we will also use later is that $2^{3}$has ones place 8
 | $9^{3}$                           | 729                              |
 +-----------------------------------+----------------------------------+
 
-![](../images/squares-cubes-roots/squares-cubes-roots-07.png){width="53%"}
+![](../images/squares-cubes-roots/cube-shortcut-32-and-46.png){width="53%"}
 
 The cube of a two digit number is similar to the square of a two digit number in terms of writing the numbers in a grid.
 
@@ -178,15 +178,13 @@ The third row is 72 multiplied by the tens digit 4 and shifted by two digits.
 
 The columns are added up to give the result.
 
-We will later explore how this method works when we encounter algebra. However, we can get a visual glimpse of the method below with $23^{3}$. The 2 tens cube creates the 8 thousand, the 3 ones creates 9 ones, there are three of the 20x3x3=180, or 3x180=540, similarly there are three of 20x20x3=1200, or 3x1200=3600. You can scan and explore the same as a [project](https://polypad.amplify.com/p/iWZWyvYHoXBn0w).
+We will later explore how this method works when we encounter algebra. However, we can get a visual glimpse of the method below with $23^{3}$. The 2 tens cube creates the 8 thousand, the 3 ones creates 9 ones, there are three of the 20x3x3=180, or 3x180=540, similarly there are three of 20x20x3=1200, or 3x1200=3600.
 
-[[Open in Polypad](https://polypad.amplify.com/p/iWZWyvYHoXBn0w)]{.content-visible when-format="html"}[![QR code: polypad.amplify.com](../images/squares-cubes-roots/squares-cubes-roots-08.png){width="12%"}]{.content-visible when-format="pdf"}
-
-![](../images/squares-cubes-roots/squares-cubes-roots-09.png){width="71%"}
+![](../images/squares-cubes-roots/cube-of-23-blocks-and-shortcut.png){width="71%"}
 
 **twoDigitCubeMethod** is a snap function in the numbers library for you to practice and see if your result is correct.
 
-![](../images/squares-cubes-roots/squares-cubes-roots-10.png){width="56%"} ![](../images/squares-cubes-roots/squares-cubes-roots-11.png){width="21%"}
+![](../images/squares-cubes-roots/code-cube-shortcut-46.png){width="56%"} ![](../images/squares-cubes-roots/cube-shortcut-46.png){width="21%"}
 
 You can of course make a project out of it that lets people practice with cubes and if they get it incorrect you can show the result.
 

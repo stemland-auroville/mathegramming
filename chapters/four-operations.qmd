@@ -4,9 +4,9 @@
 
 In the Indian system you straight away start with place value e.g. Aryabhata's Ganita 2 listed
 
-![](../images/four-operations/four-operations-01.png){width="71%"}
+![](../images/four-operations/ganita-text-zeros-as-places.png){width="71%"}
 
-![](../images/four-operations/four-operations-02.png){width="71%"}
+![](../images/four-operations/aryabhata-first-ten-places.png){width="71%"}
 
 In this system a new symbol did not need to be invented to make a large number simply a digit could be added. This continues to be the number system we use now. The purpose of large numbers was only partly to get large numbers e.g. your birthday in Ahargan, but also to get very accurate small numbers when these numbers are used as a denominator. Ahargan is just counting the number of days since the Kali yuga a certain alignment of stars, called in the Mayan civilization as Epoch (approximately -3110 CE). How many approximate days do you think would have passed since -3110 CE?
 
@@ -78,13 +78,15 @@ Another way to look at multiplication is the area of a rectangle with the two si
 
 ### Multiplication by 10
 
-The decimal system allows for efficient calculations including large numbers and multiplication of numbers. Of course, since the system is decimal i.e. sets of 10, multiplication with 10s is trivial. If we multiply a number with 10 the ones become 10s, 10s become 100s, 100s become 1000s and so on. [[Open in Polypad](http://polypad.org/OXaXDkDIeAXqg)]{.content-visible when-format="html"}[![QR code: polypad.org](../images/four-operations/four-operations-03.png){width="12%"}]{.content-visible when-format="pdf"}![](../images/four-operations/four-operations-04.png){width="49%"}
+The decimal system allows for efficient calculations including large numbers and multiplication of numbers. Of course, since the system is decimal i.e. sets of 10, multiplication with 10s is trivial. If we multiply a number with 10 the ones become 10s, 10s become 100s, 100s become 1000s and so on.
+
+![](../images/four-operations/code-multiply-by-10-place-value-blocks.png){width="81%"}
+
+![](../images/four-operations/multiply-by-10-place-value-blocks.png){width="49%"}
 
 Take the example of 432x10
 
 2-\>20, 30-\>300, 400-\>4000. Resulting in 4320.
-
-Here, scan for the [project](http://polypad.org/OXaXDkDIeAXqg).
 
 How do you multiply by 10? Do you just put a zero at the end of the number you already have? Or do you put a whole row of zeros and then move to the next digit when they multiply a number with zeros at the end?
 
@@ -98,7 +100,7 @@ Can you see that this works because with each x10 the ones-\>tens, tens-\>hundre
 
 \
 
-![](../images/four-operations/four-operations-05.png){width="70%"}
+![](../images/four-operations/polypad-screen-place-value-blocks.png){width="70%"}
 
 If you do not use this you yet should make your own projects to convince yourself of these. Explore the numbers section of polypad and create your own number and your own visualization for multiplying by 10.
 
@@ -110,11 +112,11 @@ As shown in the picture below the scale is put in the top (23) and left (46). Th
 
 This pattern is quite useful and will be used again and again in the future (in algebra, decimals, etc).
 
-![](../images/four-operations/four-operations-06.png){width="81%"}
+![](../images/four-operations/code-multiply-23x46-grid-and-partial-products.png){width="76%"}
 
-This also shows us why we start from the one's multiplication carrying it over to be added to the tens place giving the 138 in the first row. The second row is the multiplication of the 40 with the 23 which is why it has a 0 in the ones place as talked about before and finally all the numbers are added together. [[Open in Polypad](https://polypad.amplify.com/p/rYzam9saESAI4Q)]{.content-visible when-format="html"}[![QR code: polypad.amplify.com](../images/four-operations/four-operations-07.png){width="10%"}]{.content-visible when-format="pdf"}
+![](../images/four-operations/multiply-23x46-grid-and-partial-products.png){width="81%"}
 
-Scan for the [project](https://polypad.amplify.com/p/rYzam9saESAI4Q).
+This also shows us why we start from the one's multiplication carrying it over to be added to the tens place giving the 138 in the first row. The second row is the multiplication of the 40 with the 23 which is why it has a 0 in the ones place as talked about before and finally all the numbers are added together.
 
 *Bounds for 2 digit multiplication*
 
@@ -122,7 +124,9 @@ While multiplying right to left is efficient (as it takes care of the bundling/c
 
 #### Approximate values for 2 digit multiplication
 
-![](../images/four-operations/four-operations-08.png){width="39%"}
+![](../images/four-operations/code-approximate-33x79-as-30x80.png){width="65%"}
+
+![](../images/four-operations/approximate-33x79-as-30x80.png){width="55%"}
 
 If you prefer to round to get close to the number. This can be done by rounding one number up and rounding the other down (**round up and down**) to the closest 10 e.g.
 
@@ -166,19 +170,21 @@ We can see why this works from the example below
 
 26x67\~25x70=1750 (actual 1742)
 
-![](../images/four-operations/four-operations-09.png){width="96%"} [[Open in Polypad](http://polypad.org/BUOw5iUSUMK1Sw)]{.content-visible when-format="html"}[![QR code: polypad.org](../images/four-operations/four-operations-10.png){width="11%"}]{.content-visible when-format="pdf"}
+![](../images/four-operations/code-multiply-70x25-grid.png){width="67%"}
 
-Scan for the [project](http://polypad.org/BUOw5iUSUMK1Sw).
+![](../images/four-operations/multiply-70x25-grid.png){width="96%"}
 
 To reduce error we can make the smaller of the two numbers in the above case 26 more accurate than 67. As the ones gets multiplied by the other numbers 10s it reduces the error.
 
 #### Multiplication with numbers both ending with 5
 
-If both the numbers are ending with 5 then you can use a shortcut from 'Vedic' mathematics for multiplying numbers ending with 5. In this we use both the *product* and *sum* of the tens . If the *sum* is even then the number ends with 25, else the number ends with 75. We take the *sum* and https://www.auraauro.com/learn-snap/make it even (reduce 1 if odd) and divide by 2 to get *sum/2*. We add this *sum/2* to the *product* to get the first 2 digits.
+If both the numbers are ending with 5 then you can use a shortcut from 'Vedic' mathematics for multiplying numbers ending with 5. In this we use both the *product* and *sum* of the tens . If the *sum* is even then the number ends with 25, else the number ends with 75. We take the *sum* and make it even (reduce 1 if odd) and divide by 2 to get *sum/2*. We add this *sum/2* to the *product* to get the first 2 digits.
 
 Shortcuts give speed, but if you don't understand how they work then they also become magic and take power away from you additionally you do not understand where it works and where it doesn't. What is the logic for the algorithm above? Let's take a couple of examples to understand it.
 
-![](../images/four-operations/four-operations-11.png){width="100%"}
+![](../images/four-operations/code-multiply-ending-in-5-25x35-and-35x35.png){width="79%"}
+
+![](../images/four-operations/multiply-ending-in-5-25x35-and-35x35.png){width="100%"}
 
 Do you see that the *sum* shows the number of 50s. If the number of 50s is add e.g. 2+3=5 then 4 of the 50s can be combined to give 4/2=2 hundreds. One 50 is added to the 25 to give 75 in the ones and tens place.
 
@@ -226,9 +232,7 @@ b)  45x75 Total error is +2\*7-1\*4=+10 tens
 
 c)  45\*70 Total error is +2\*7-6\*4=-10 tens
 
-![](../images/four-operations/four-operations-12.png){width="83%"}
-
-Scan for the [project](http://polypad.org/0tqjOdzN3jUNA). [[Open in Polypad](http://polypad.org/0tqjOdzN3jUNA)]{.content-visible when-format="html"}[![QR code: polypad.org](../images/four-operations/four-operations-13.png){width="9%"}]{.content-visible when-format="pdf"}
+![](../images/four-operations/approximation-error-76x43-as-80x40.png){width="83%"}
 
 If you want to get a ballpark (approximate) number then all are ok. If you want to get an accurate number you need to be aware of the cross product error as suggested before make the smaller number more accurate and move the other number in the opposite direction much more.
 
@@ -242,23 +246,23 @@ A better estimate is 40x80=3200 , 37 goes up by +3 and 88 goes down by -8 (error
 
 As promised we have modules for numbers and multiplication with Snap as well. A programming language helps generalize the specific examples we worked with using Polypad above.
 
-![](../images/four-operations/four-operations-14.png){width="60%"}
+![](../images/four-operations/code-number-grid-35x27.png){width="76%"}
 
 There is a function called '**number-grid**' in snap that takes input as two numbers to draw the grid for the visualization. The '**number-grid**' block will be found in the variables section.
 
-![](../images/four-operations/four-operations-15.png){width="24%"}
+![](../images/four-operations/code-write-number.png){width="49%"}
 
 Using the write block in the "pen", numbers and letters can be written.
 
-![](../images/four-operations/four-operations-16.png){width="54%"}
+![](../images/four-operations/code-number-grids-35x27-and-35x25.png){width="67%"}
+
+![](../images/four-operations/number-grids-35x27-and-35x25.png){width="65%"}
 
 To draw the number grids and write the numbers, you need to arrange the blocks of the number grid and write blocks. Also, the sense of where the sprite will be.
 
-![](../images/four-operations/four-operations-17.png){width="21%"}
+![](../images/four-operations/snap-position-blocks.png){width="21%"}
 
 This will give the current coordinates of the sprite, even when we drag the sprite by mouse.
-
-Scan for the [project](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=number%20grid) [[Open in Snap!](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=number%20grid)]{.content-visible when-format="html"}[![QR code: snap.berkeley.edu](../images/four-operations/four-operations-18.png){width="12%"}]{.content-visible when-format="pdf"}
 
 ### Roman numeral multiplication
 
@@ -312,7 +316,9 @@ MMDCLXIV+DCLXVI = MMCCCXXX
 
 Multiply 65x53=3445 and compare the efficiency of multiplication between Roman numerals and the Indian decimal system. The **romanMultiTable** is a command block that uses the **romanMulti** (reporter that returns a table with decimal numbers shown below in brackets) and **deci2roman** (reporter that converts it into roman numerals) and creates a table of roman numeral multiplications. Here is an example [snap project](https://snap.berkeley.edu/project?username=atchudhan17&projectname=romanMultiplication) that does the multiplication in roman numerals for you.
 
-![](../images/four-operations/four-operations-19.png){width="59%"}![](../images/four-operations/four-operations-20.png){width="59%"}
+![](../images/four-operations/code-roman-multiplication-65x53.png){width="64%"}
+
+![](../images/four-operations/roman-multiplication-65x53.png){width="59%"}
 
 How would you do division with the Roman numerals? Don't worry, Romans didn't know how to do it either. Without division how would you do fractions or decimals? Yes, Romans didn't have a good grasp of fractions (other than twelfths for currency). In roman numerals how would you write the value of $\pi$ or $\sqrt{2}$?
 
@@ -326,7 +332,9 @@ The division of numbers may not always give a whole number. In the process of di
 
 Long division and retaining the place value of the digits. Take a simple example:
 
-![](../images/four-operations/four-operations-21.png){width="17%"}
+![](../images/four-operations/code-long-division-1210-by-2.png){width="60%"}
+
+![](../images/four-operations/long-division-1210-by-2.png){width="24%"}
 
 The process of long division looks at one digit at a time and reviews if there are enough of a digit in a place value to give an equal number and what is left.
 
@@ -342,7 +350,11 @@ As the leading 0 does not change the number it is dropped and many children know
 
 The essence is to *retain* the place value during division. Of course, for a divide by 2, you don't need long division.
 
-You can directly divide in place and write each digit on top of the corresponding digit.![](../images/four-operations/four-operations-22.png){width="25%"}
+You can directly divide in place and write each digit on top of the corresponding digit.
+
+![](../images/four-operations/code-in-place-division-1210-by-2.png){width="64%"}
+
+![](../images/four-operations/in-place-division-1210-by-2.png){width="25%"}
 
 12 hundreds gives 6 hundreds.
 
@@ -350,9 +362,7 @@ You can directly divide in place and write each digit on top of the correspondin
 
 10 ones give 5 ones each.\
 \
-Can you do inplace division with numbers in the tables from 1-10? If not, can you see where you are confused and what project you can make in polypad to help you remove the confusion? Here is a project link to long division in snap that can help you practice with zeros present in the number. [[Open in Snap!](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=long%20division%20%281%29)]{.content-visible when-format="html"}[![QR code: snap.berkeley.edu](../images/four-operations/four-operations-23.png){width="14%"}]{.content-visible when-format="pdf"}
-
-[Link](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=long%20division%20%281%29) for long division project or Scan
+Can you do inplace division with numbers in the tables from 1-10? If not, can you see where you are confused and what project you can make in polypad to help you remove the confusion?
 
 #### Multiplication and its two division stories
 

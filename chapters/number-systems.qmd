@@ -4,13 +4,13 @@
 
 The decimal number system is unique among all number systems that existed in the world. This has made calculations very efficient. See the table below:
 
-![](../images/number-systems/number-systems-01.png){width="100%"}
+![](../images/number-systems/table-ancient-number-systems.png){width="100%"}
 
 The positional system i.e. place value system is algorithmic and efficient in computation. Most adults even in India are made to believe that the contribution of India to the world of mathematics is Zero and continues to stay Zero (meaning not much), this was in part because of formal mathematics. In fact, as the table above lists one of the major contributions of India was efficient arithmetic. Pretty much all we learn in primary school is Indian mathematics.
 
 What does a *positional system* mean. It's the place value system you know. It means that a number four hundred and thirty two is written as 432 where 4 represents number of hundreds, 3 number of tens and 2 number of ones. See picture below, wherever you gather 10 of any one kind they bundle together to form the next digit.
 
-![](../images/number-systems/number-systems-02.png){width="66%"} [[Open in Polypad](https://polypad.amplify.com/p/GmvBeARPgd67Q)]{.content-visible when-format="html"}[![QR code: polypad.amplify.com](../images/number-systems/number-systems-03.png){width="12%"}]{.content-visible when-format="pdf"}
+![](../images/number-systems/place-value-blocks-432.png){width="66%"}
 
 Here is a [link](https://polypad.amplify.com/p/GmvBeARPgd67Q) to a simple polypad playground to put numbers of your own.
 

@@ -170,17 +170,15 @@ This ratio of ***known result*** is to ***known*** is called the **slope (m)** a
 
 Let's see a Snap! project on time, speed and distance.
 
-![](../images/rule-of-three/rule-of-three-01.png){width="46%"}
+![](../images/rule-of-three/speed-graph-choose-speed.png){width="46%"}
 
-![](../images/rule-of-three/rule-of-three-02.png){width="43%"}
+![](../images/rule-of-three/speed-graph-choose-time.png){width="43%"}
 
 In this project the user has to select the speed using the slider, then has to give the required time. Then it will demonstrate how fast the car will travel and then ask how far it has come. Then it will demonstrate a constant speed selected and how far the car will travel with each hour and show that this ratio is a straight line.
 
-![](../images/rule-of-three/rule-of-three-03.png){width="48%"}![](../images/rule-of-three/rule-of-three-04.png){width="47%"}
+![](../images/rule-of-three/speed-graph-60kmhr-5hr-question.png){width="48%"}![](../images/rule-of-three/speed-graph-60kmhr-2hr-question.png){width="47%"}
 
-When the correct distance is given, the car will move at the same time the line will also be drawn. If a direct proportion is plotted in a graph it will result in a linear graph (line). Then for different times, the user has to find the distance covered. [[Open in Snap!](https://snap.berkeley.edu/snap/snap.html#present:Username=sanjeevranganathan&ProjectName=Direct%20%20Proportion)]{.content-visible when-format="html"}[![QR code: snap.berkeley.edu](../images/rule-of-three/rule-of-three-05.png){width="11%"}]{.content-visible when-format="pdf"}
-
-Scan to see the above [project](https://snap.berkeley.edu/snap/snap.html#present:Username=sanjeevranganathan&ProjectName=Direct%20%20Proportion).
+When the correct distance is given, the car will move at the same time the line will also be drawn. If a direct proportion is plotted in a graph it will result in a linear graph (line). Then for different times, the user has to find the distance covered.
 
 ## Inverse proportion
 
@@ -218,36 +216,34 @@ $ichhaphala = \frac{pramanaphala \times pramana}{iccha}$
 
 Let's see a project on workers and days:
 
-![](../images/rule-of-three/rule-of-three-06.png){width="49%"}
+![](../images/rule-of-three/workers-days-curve-rectangles-220.png){width="49%"}
 
 If an inverse proportion is plotted on a graph, then for a point on the graph $(x,y)$will have a product $xy$ as constant i.e. the same area of the rectangle of a point is a constant. In the picture total work is 220 units, using factors of 220 the possible number of workers and whole days are listed on the right which is shown as a rectangle with one side as number of workers and other as number of days.
 
-![](../images/rule-of-three/rule-of-three-07.png){width="50%"}
+![](../images/rule-of-three/workers-days-question-5-workers.png){width="50%"}
 
 Now, the user has to choose the number of days needed for a specific number of workers which is randomly selected from the list of factors of total work. As the mouse pointer moves the rectangle will rise.
 
 Also the variable 'y' will show the number of days the mouse pointer is at and 'workerdays' will show the totalwork for the current number of days.
 
-![](../images/rule-of-three/rule-of-three-08.png){width="49%"} ![](../images/rule-of-three/rule-of-three-09.png){width="47%"}
+![](../images/rule-of-three/workers-days-answer-correct.png){width="49%"} ![](../images/rule-of-three/workers-days-enter-answer.png){width="47%"}
 
-![](../images/rule-of-three/rule-of-three-10.png){width="55%"}
+![](../images/rule-of-three/code-draw-axes.png){width="55%"}
 
-![](../images/rule-of-three/rule-of-three-11.png){width="47%"}
+![](../images/rule-of-three/axes-with-major-and-minor-steps.png){width="47%"}
 
 The function draw axis and draw minor axis will draw the graph. The inputs are the coordinates of the origin, major steps and minor steps.
 
-![](../images/rule-of-three/rule-of-three-12.png){width="18%"}
+![](../images/rule-of-three/factors-of-12-list.png){width="18%"}
 
-![](../images/rule-of-three/rule-of-three-13.png){width="27%"}
+![](../images/rule-of-three/code-factors-of-12.png){width="27%"}
 
 For any number, the function factors will generate all the factors of the number in a list 'factors'.
 
-![](../images/rule-of-three/rule-of-three-14.png){width="46%"} ![](../images/rule-of-three/rule-of-three-15.png){width="53%"}
+![](../images/rule-of-three/inverse-proportion-curve.png){width="46%"} ![](../images/rule-of-three/code-inverse-proportion-curve.png){width="53%"}
 
 The function 'draw curve' will draw the curve using the factors of variable 'total work'. For different values of 'total work', the curve will be different.
 
-![](../images/rule-of-three/rule-of-three-16.png){width="59%"} [[Open in Snap!](https://snap.berkeley.edu/project?username=atchudhan17&projectname=inverse%20proportion)]{.content-visible when-format="html"}[![QR code: snap.berkeley.edu](../images/rule-of-three/rule-of-three-17.png){width="9%"}]{.content-visible when-format="pdf"}
+![](../images/rule-of-three/code-workers-days-project.png){width="59%"}
 
 This part of the program will draw the rectangle as the mouse pointer moves, taking the current position of the mouse pointer and scaling variable 'scale'.
-
-Scan to explore the [project](https://snap.berkeley.edu/project?username=atchudhan17&projectname=inverse%20proportion) and modules.

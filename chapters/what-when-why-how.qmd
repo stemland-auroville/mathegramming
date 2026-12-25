@@ -6,11 +6,11 @@ An odd mix of **normal maths** and **formal maths** is taught in schools.
 
 *Normal maths* is empirical or fact-based maths and uses what you can see, touch, smell, taste and hear. You can experiment test and retest it by yourself. You can 'see' that one apple added to another in a basket gives two apples. This kind of maths is **imperfect in the real world** (after all no two apples are *exactly* the same, but they are close enough). It has practical value and can be used in everyday life. In normal maths, you can see a dot, lines, and a triangle. You can create a triangle, pick it up and place it on top of another triangle to check if they are equal (superposition).
 
-![](../images/what-when-why-how/what-when-why-how-01.png){width="47%"}
+![](../images/what-when-why-how/one-apple-plus-one-apple.png){width="47%"}
 
 *Formal maths* is axiomatic or faith-based maths that rejects facts/real world as imperfect and seeks **to be perfect in an unreal (not abstract) world of axioms**. Axioms are something you have to accept as the truth. Being faith-based, it requires you to rely on experts to tell you what to believe. It takes away your capacity to question and 'see' Math for yourself. In formal maths, to prove 1+1=2 requires 387 pages (just for natural numbers). Formal maths requires you to do geometry without images as you cannot 'see' points (which have no size and invisible), lines (have no width and are invisible), or a triangle (formed with invisible line segments). In formal maths, one cannot prove a rule like SAS (Side Angle Side) to show that two triangles are equal and require invoking the power of accepting this as the "truth" and as an axiom of "congruence".
 
-![](../images/what-when-why-how/what-when-why-how-02.png){width="79%"}
+![](../images/what-when-why-how/principia-mathematica-proof-1-plus-1.png){width="79%"}
 
 The introduction of formal maths was originally in part done during colonization to avoid giving credit to the contributions in maths to earlier civilizations such as the Indians, Chinese, Egyptians, and Mayans. The contributions of earlier civilizations to maths were only considered of *practical value* lacking the beauty of real mathematics by not using logic or creating rules out of pure logic. This was also done for philosophical reasons to have perfection and not be limited to realities of matter to avoid conflict with religion. The history of mathematics was made philosophical - that fomal maths is real maths and not cronological. Formal maths relied on authority to it could also deal with children who asked pesky questions when they were able to see and relate to things around them. Such children would then depend on authority and hence obey authority. This also created adults who don't ask questions and followed authority. This was needed to create a colonized mind that never questioned what it was told. One result of teaching formal maths in schools is that maths is the most hated and feared subject for students in schools. Most caring maths teachers have been finding ways to *get around* formal maths e.g. they may ask students to memorize definitions to write in examinations, but **use things that children could see and work with**. This book is by such a teacher for children, parents and teachers who want to enjoy, visualize, create their own mathematics with understanding.
 
@@ -24,7 +24,7 @@ Here is one visual proof from India shown figure above and here is a polypad [li
 
 <https://snap.berkeley.edu/snap/snap.html#present:Username=sanjeevranganathan&ProjectName=YuktiBhasha>
 
-![](../images/what-when-why-how/what-when-why-how-03.png){width="63%"} [[Open in Polypad](http://polypad.org/k4t6UvVOuqL0gg)]{.content-visible when-format="html"}[![QR code: polypad.org](../images/what-when-why-how/what-when-why-how-04.png){width="12%"}]{.content-visible when-format="pdf"}
+![](../images/what-when-why-how/visual-proof-baudhayana-pythagoras.png){width="63%"}
 
 This is called a visual proof i.e. proof you can see. Since you can see it, it is not unreal and hence is not considered formal maths. You can change the lengths of $a$ and $b$ in the project see that the rule still holds not only for specific sides picked in the beginning, but in general. This allows you to generalize the concept as well. To come up with such an elegant and visual proof also used logic, unlike the claim that normal math does not use logic.
 
@@ -38,7 +38,7 @@ Abstractions and generalizations allow maths to not be limited to one applicatio
 
 Formal math makes you believe in unreal things that can easily confuse you. Let\'s take an example of how formal Math confuses you. If you fly 500 km north, 500 km west, 500 km south and 500 km east do you expect to be where you started? You may think so, because of your understanding of the line as extending in both directions to infinity and make the plane this make you assume you can do the same on earth, essentially making the earth flat (which it is not).
 
-![](../images/what-when-why-how/what-when-why-how-05.png){width="39%"}Ancient Indian mathematicians knew that the earth was spherical and even estimated the size of the earth e.g. Aryabhata I (476-500 CE) gave an accurate estimate of the earth\'s circumference - 24,835 miles, which is closer to the modern value of 24,900 miles.
+![](../images/what-when-why-how/globe-latitude-longitude-start-finish.png){width="39%"}Ancient Indian mathematicians knew that the earth was spherical and even estimated the size of the earth e.g. Aryabhata I (476-500 CE) gave an accurate estimate of the earth\'s circumference - 24,835 miles, which is closer to the modern value of 24,900 miles.
 
 A note about CE used in this book. We will use integers and CE indicating that the dates in use are the *Christian Era* dates. We will review this further when we look at integers.
 
