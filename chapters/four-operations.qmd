@@ -432,7 +432,7 @@ D: A sound wave with speed of 342 m/s has a frequency of 19 Hz. What is its wave
 
 D: A sound wave with speed of 342 m/s has a wavelength of 18 m. What is its frequency?
 
-6\) current (A) x time (h) = charge (Ah): 20 A x 10 h = 20 Ah
+6\) current (A) x time (h) = charge (Ah): 20 A x 10 h = 200 Ah
 
 M: A charged battery provides 20 A for 10 h. What was its charge in Ah?
 
@@ -456,7 +456,7 @@ D: A superfan uses a power of 24 VA. If the internal voltage is 24V what is the 
 
 D: A superfan uses a power of 24 VA. If it takes 1 A of current what is its internal voltage?
 
-9\) power (VA) x time (h) = energy (VAh): 24 VA x 8 h = 152 VAh
+9\) power (VA) x time (h) = energy (VAh): 24 VA x 8 h = 192 VAh
 
 M: A superfan uses the power of 24 VA. How much energy (in VAh) does it use in 8 h?
 

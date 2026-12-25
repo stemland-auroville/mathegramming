@@ -132,7 +132,7 @@ Approximate Square Root method
 
 $\sqrt{245} = \sqrt{15^{2} + 20}\  \approx 15 + \frac{20}{2 \times 15} = 15.66$
 
-Actual square root to 2 decimal places$\sqrt{245} = 15.66$
+Actual square root to 2 decimal places$\sqrt{245} = 15.65$
 
 **Why does this method work? What is the approximation?**
 
@@ -142,7 +142,7 @@ $$\sqrt{225} = 15$$
 
 $$\sqrt{256} = 16$$
 
-Now $16^{2} - 15^{2} = (15 + 1)^{2} - 15^{2} = 15^{2} + 2 \times 15 + 1 = 15^{2} \approx 2 \times 15$
+Now $16^{2} - 15^{2} = (15 + 1)^{2} - 15^{2} = 15^{2} + 2 \times 15 + 1 - 15^{2} \approx 2 \times 15$
 
 In fact for any $a$ we find $(a + 1)^{2} - a^{2} = 2a + 1 \approx 2a$
 

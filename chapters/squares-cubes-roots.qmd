@@ -140,7 +140,7 @@ These triples are often used in questions where round numbers are expected.
 
 ## Cubes
 
-The cube of a number is the **volume of a cube** (shape) with the given number **as a side**. Square of 8 is then the volume of a cube with a side of 8 i.e. 8x8x8=512. It is useful to remember the cubes of the single digit numbers to be used when working with the cubes of 3 digit numbers.
+The cube of a number is the **volume of a cube** (shape) with the given number **as a side**. Cube of 8 is then the volume of a cube with a side of 8 i.e. 8x8x8=512. It is useful to remember the cubes of the single digit numbers to be used when working with the cubes of 3 digit numbers.
 
 An pattern to notice that we will also use later is that $2^{3}$has ones place 8 and $8^{3}$has ones place 2, similarly $3^{3}$has ones place 7 and $7^{3}$has ones place 3. Other than these the cubes of other numbers 1, 4, 5, 6, 9 have their place values as the number itself. Where as square roots only went up to a 100 with $10^{2}$ cube roots increase much faster to a 1000 with $10^{3}.$
 
@@ -236,7 +236,7 @@ Step 2: Find the tens of the square root smaller and closest to the thousands. I
 
 Step 3: Find the ones of the square root that gives the ones of the cube. In this case **8→2**.
 
-In this way we can quickly find the cube roots of numbers \< 100,000.
+In this way we can quickly find the cube roots of numbers \< 1,000,000.
 
 Cubes and cube roots are used in many regular shapes for volumes like cubes and spheres.
 

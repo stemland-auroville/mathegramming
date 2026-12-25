@@ -257,7 +257,7 @@ Use the above method to solve the following. What kinds of fractions can you cre
 
 There are many other situations where GCD and LCM can be used where there can be common factors.
 
-1)  Common beat: If 4 people clap every 2, 3, 4, 5, 6 seconds. If they start together when will they all clap together. Then we see that the LCM of 30 is when they all clap together. The GCD of 1 indicates a beat that every one second there will be a clap and if the next beat is added we can add it anywhere.
+1)  Common beat: If 4 people clap every 2, 3, 4, 5, 6 seconds. If they start together when will they all clap together. Then we see that the LCM of 60 is when they all clap together. The GCD of 1 indicates a beat that every one second there will be a clap and if the next beat is added we can add it anywhere.
 
 2)  When tiling a floor the GCD between the length and breath indicates the largest square time that can be used to fit in the space without cutting or splicing making the layout look neat e.g. if the length is 100 ft and breath is 15 ft then a 5ft square tile is the largest time that will fit perfectly. There will be LCM/GCD = 300/5 = 60 tiles.
 
