@@ -22,6 +22,34 @@ quarto render
 
 Only the HTML edition is set up. A PDF edition still needs a format entry in `_quarto.yml` and a font that supports Tamil.
 
+## Deploy
+
+The website is published with [GitHub Pages](https://pages.github.com/) from the `gh-pages` branch. Run these from the repository root. You need push access to `stemland-auroville/mathegramming`, and the published site is public.
+
+1. Commit and push the source:
+
+```bash
+git add -A
+```
+
+```bash
+git commit -m "Update book"
+```
+
+```bash
+git push origin main
+```
+
+2. Render and publish the website:
+
+```bash
+quarto publish gh-pages
+```
+
+Quarto builds the book, pushes it to the `gh-pages` branch and asks you to confirm. Run the same commands for every update.
+
+The site address is <https://stemland-auroville.github.io/mathegramming/>, unless the organisation uses a custom domain. If it does not appear after a few minutes, open the repository's **Settings → Pages** and set the source to the `gh-pages` branch, `/ (root)`. A private repository needs a paid GitHub plan for Pages.
+
 ## Contents
 
 | Part | Chapters |
@@ -43,7 +71,6 @@ Only the HTML edition is set up. A PDF edition still needs a format entry in `_q
 | `chapters/` | One file per chapter, plus the project index and glossary |
 | `images/` | Figures, in one folder per chapter |
 | `references.bib` | Bibliography |
-| `corrections.md` | Suggested fixes awaiting the author's approval |
 
 ## Editing
 
@@ -54,6 +81,6 @@ Only the HTML edition is set up. A PDF edition still needs a format entry in `_q
 
 ## Status
 
-- The text follows the author's wording. None of the fixes in [corrections.md](corrections.md) has been applied.
+- The text follows the author's wording.
 - Figures do not yet have captions or alt text.
 - External project links have not been tested.
