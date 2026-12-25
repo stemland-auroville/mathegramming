@@ -180,7 +180,7 @@ If both the numbers are ending with 5 then you can use a shortcut from 'Vedic' m
 
 Shortcuts give speed, but if you don't understand how they work then they also become magic and take power away from you additionally you do not understand where it works and where it doesn't. What is the logic for the algorithm above? Let's take a couple of examples to understand it.
 
-![](../images/four-operations/code-multiply-ending-in-5-25x35-and-35x35.png){width="79%"}
+![](../images/four-operations/code-multiply-ending-in-5-25x35-and-35x35.png){width="100%"}
 
 ![](../images/four-operations/multiply-ending-in-5-25x35-and-35x35.png){width="100%"}
 

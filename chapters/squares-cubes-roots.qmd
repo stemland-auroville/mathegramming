@@ -188,9 +188,13 @@ The columns are added up to give the result.
 
 We will later explore how this method works when we encounter algebra. However, we can get a visual glimpse of the method below with $23^{3}$. The 2 tens cube creates the 8 thousand, the 3 ones creates 27 ones, there are three of the 20x3x3=180, or 3x180=540, similarly there are three of 20x20x3=1200, or 3x1200=3600.
 
-![](../images/squares-cubes-roots/code-cube-of-23-blocks-and-shortcut.png){width="57%"}
+![](../images/squares-cubes-roots/code-cube-of-23-opened.png){width="66%"}
 
-![](../images/squares-cubes-roots/cube-of-23-blocks-and-shortcut.png){width="75%"}
+![](../images/squares-cubes-roots/cube-of-23-opened.mp4){width="70%"}
+
+![](../images/squares-cubes-roots/code-cube-shortcut-23.png){width="59%"}
+
+![](../images/squares-cubes-roots/cube-shortcut-23.png){width="42%"}
 
 **twoDigitCubeMethod** is a snap function in the numbers library for you to practice and see if your result is correct.
 

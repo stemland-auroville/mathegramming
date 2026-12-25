@@ -1,0 +1,1 @@
+<script app="Snap! 12.4, https://snap.berkeley.edu" version="2"><block s="clear"></block><custom-block s="write math %s size %n width %n at %l"><l>\sh{5/12+7/18}</l><l>16</l><l/><block s="reportNewList"><list><l>-195</l><l>40</l></list></block></custom-block></script>

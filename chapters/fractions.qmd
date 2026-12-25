@@ -184,11 +184,11 @@ In the square visualization of a fraction module, a square is divided into equal
 
 ![](../images/fractions/code-squares-3by5-and-2by5.png){width="78%"}
 
-Two modules are available to either divide the square horizontally or vertically.
+The cut input of the block divides the square into rows or columns.
 
 The square visualization has one distinct advantage over the circle visualization when it comes to showing multiplication visually as area.
 
-Let's take an example of multiplication $\frac{3}{5}$ with $\frac{2}{5}$ . To represent the fraction$\frac{3}{5}$, the square is divided into 5 parts horizontally, and 3 of them are coloured. This can be done using the "fraction" block by denoting 'h' or 'v' in the last input. Similarly, the fraction $\frac{2}{5}$is represented by dividing the square horizontally with 5 parts. The overlapping area represents their product.
+Let's take an example of multiplication $\frac{3}{5}$ with $\frac{2}{5}$ . To represent the fraction $\frac{3}{5}$, the square is divided into 5 rows, and 3 of them are coloured. This is done by choosing rows in the cut input of the draw fraction block. Similarly, the fraction $\frac{2}{5}$ is represented by dividing the square into 5 columns, and 2 of them are coloured. To overlap the two, type 2/5 x 3/5 in the block. The overlapping area represents their product.
 
 ![](../images/fractions/multiply-overlap-3by5-x-2by5.png){width="28%"}
 
@@ -237,14 +237,10 @@ Let us use a non-zero numerator to divide and see what happens. For example, wha
 For this visualization the idli is a circle and the plate is a square cut into 5 strips. We mark 4 strips to show ⅘ of the plate. We need to place ¾ of an idli on these 4 strips, so each quarter is cut into 4 pieces of 1/16. This gives 12 pieces, so each strip gets 3/16. The whole plate has 5 strips and hence 5 × 3/16 is 15/16.
 
 
-![](../images/fractions/code-idli-plate-3by4-div-4by5-filling.png){width="72%"}
+![](../images/fractions/code-idli-plate-3by4-div-4by5.png){width="70%"}
 
-![](../images/fractions/idli-plate-3by4-div-4by5-filling.png){width="92%"}
+![](../images/fractions/idli-plate-3by4-div-4by5.mp4){width="70%"}
 
-![](../images/fractions/code-idli-plate-3by4-div-4by5-result.png){width="70%"}
-
-![](../images/fractions/idli-plate-3by4-div-4by5-result.png){width="92%"}
-
-The first picture shows 3/16 of an idli on each of the 4 strips, which is ¾ divided by 4. The 5th strip needs 3/16 too, drawn lighter. In the second picture all the pieces are put together to give 15/16 of an idli. This is why we divide the first fraction by the numerator of the second fraction and multiply the result by the denominator of the second fraction.
+The video first shows 3/16 of an idli on each of the 4 strips, which is ¾ divided by 4. The 5th strip needs 3/16 too, drawn lighter. At the end all the pieces are put together to give 15/16 of an idli. This is why we divide the first fraction by the numerator of the second fraction and multiply the result by the denominator of the second fraction.
 
 How would you make the above project and take it to completion?

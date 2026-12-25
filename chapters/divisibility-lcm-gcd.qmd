@@ -259,7 +259,9 @@ For GCD, LCM you do not only need prime numbers, the largest number you can see 
 
 Let's see how to use this knowledge in fraction addition with the two 12 and 18 in the denominator.
 
-![](../images/divisibility-lcm-gcd/add-5by12-plus-7by18-using-lcm.png){width="100%"}
+![](../images/divisibility-lcm-gcd/code-add-5by12-plus-7by18-using-lcm.png){width="61%"}
+
+![](../images/divisibility-lcm-gcd/add-5by12-plus-7by18-using-lcm.png){width="69%"}
 
 We can see here that in the right side we have done the same calculation and the LCM is 12x3=36. In addition we have written the corresponding numerators 5 and 7 on top of 12 and 18. We can now do a cross multiplication with the unique factors 3, 2 respectively.
 

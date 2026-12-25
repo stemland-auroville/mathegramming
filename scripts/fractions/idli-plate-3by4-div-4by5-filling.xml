@@ -1,1 +1,0 @@
-<script app="Snap! 12.4, https://snap.berkeley.edu" version="2"><block s="doDeclareVariables"><list><l>r</l></list></block><block s="doSetVar"><l>r</l><custom-block s="idli plate %s step %s pause %n secs at %l clear stage %b"><l>3/4 / 4/5</l><l>3</l><l>1.5</l><l/><block s="reportBoolean"><l><bool>true</bool></l></block></custom-block></block></script>
