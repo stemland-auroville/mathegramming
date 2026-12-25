@@ -291,6 +291,8 @@ window.Quarto = {
   <ul>
   <li><a href="#squares" id="toc-squares" class="nav-link active" data-scroll-target="#squares"><span class="header-section-number">5.1</span> Squares</a></li>
   <li><a href="#squareroot-of-perfect-squares" id="toc-squareroot-of-perfect-squares" class="nav-link" data-scroll-target="#squareroot-of-perfect-squares"><span class="header-section-number">5.2</span> Squareroot of perfect squares</a></li>
+  <li><a href="#cubes" id="toc-cubes" class="nav-link" data-scroll-target="#cubes"><span class="header-section-number">5.3</span> Cubes</a></li>
+  <li><a href="#cube-root-of-perfect-cubes" id="toc-cube-root-of-perfect-cubes" class="nav-link" data-scroll-target="#cube-root-of-perfect-cubes"><span class="header-section-number">5.4</span> Cube root of perfect cubes</a></li>
   </ul>
 </nav>
     </div>
@@ -321,6 +323,7 @@ window.Quarto = {
 <p>The square of a number is the <strong>area of a square</strong> (shape) with the given number <strong>as a side</strong>. Square of 8 is then the area of a square with a side of 8 i.e.&nbsp;8x8=64.</p>
 <p>As you know the tables up to 10 you know the squares of all single digit numbers. We will take this knowledge and explore a technique to get the squares of all two digit numbers.</p>
 <p>Take a two-digit number 24. This is two tens and four ones i.e.&nbsp;2x10+4. The area is shown visually below as the area of the square with each side 2x10+4. The tens multiply each other to give 100s(4). The ones multiply each other to give the ones 16 the ones of course also bundle to give 10s. Then there is the product of the ones and tens that give 10s both in the right and the bottom which is 2x4=8 tens each⇒16 tens or 160.</p>
+<p><img src="../images/squares-cubes-roots/code-square-of-24-area-and-shortcut.png" class="img-fluid" style="width:67.0%"></p>
 <p><img src="../images/squares-cubes-roots/square-of-24-area-and-shortcut.png" class="img-fluid" style="width:87.0%"></p>
 <p>The sort-cut is the following.</p>
 <ul>
@@ -332,7 +335,8 @@ window.Quarto = {
 <p>We will later explore how this method works when we encounter algebra. We will then also extend this method to handle three digit number squares!</p>
 <p><strong>expression</strong> is a snap function that modifies the write function to include a power by preceding it with a ‘^’.</p>
 <p><strong>twoDigitSquareMethod</strong> is a snap function in the numbers library for you to practice and see if your result is correct.</p>
-<p><img src="../images/squares-cubes-roots/code-square-shortcut-88.png" class="img-fluid" style="width:56.0%"> <img src="../images/squares-cubes-roots/square-shortcut-88.png" class="img-fluid" style="width:26.0%"></p>
+<p><img src="../images/squares-cubes-roots/code-square-shortcut-88.png" class="img-fluid" style="width:56.0%"></p>
+<p><img src="../images/squares-cubes-roots/square-shortcut-88.png" class="img-fluid" style="width:30.0%"></p>
 <p>You can of course make a project out of it that lets people practice with squares and if they get it incorrect you can show the result.</p>
 </section>
 <section id="squareroot-of-perfect-squares" class="level2" data-number="5.2">
@@ -546,6 +550,9 @@ window.Quarto = {
 <li><p>Use your ability to get squares and square roots to verify these triples.</p></li>
 </ul>
 <p>These triples are often used in questions where round numbers are expected.</p>
+</div>
+</div>
+</section>
 <section id="cubes" class="level2" data-number="5.3">
 <h2 data-number="5.3" class="anchored" data-anchor-id="cubes"><span class="header-section-number">5.3</span> Cubes</h2>
 <p>The cube of a number is the <strong>volume of a cube</strong> (shape) with the given number <strong>as a side</strong>. Cube of 8 is then the volume of a cube with a side of 8 i.e.&nbsp;8x8x8=512. It is useful to remember the cubes of the single digit numbers to be used when working with the cubes of 3 digit numbers.</p>
@@ -594,17 +601,20 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
-<p><img src="../images/squares-cubes-roots/cube-shortcut-32-and-46.png" class="img-fluid" style="width:53.0%"></p>
+<p><img src="../images/squares-cubes-roots/code-cube-shortcut-32-and-46.png" class="img-fluid" style="width:59.0%"></p>
+<p><img src="../images/squares-cubes-roots/cube-shortcut-32-and-46.png" class="img-fluid" style="width:80.0%"></p>
 <p>The cube of a two digit number is similar to the square of a two digit number in terms of writing the numbers in a grid.</p>
 <p>The first row is the tens digit are cubed to give the thousands and the ones digit is cubed to occupy three digits.</p>
 <p>Next the tens and ones is multiplied and tripled. Take the example of 46→4x6x3=72.</p>
 <p>The second row is 72 multiplied by the ones digit 6 and shifted by one digit.</p>
 <p>The third row is 72 multiplied by the tens digit 4 and shifted by two digits.</p>
 <p>The columns are added up to give the result.</p>
-<p>We will later explore how this method works when we encounter algebra. However, we can get a visual glimpse of the method below with <span class="math inline">\(23^{3}\)</span>. The 2 tens cube creates the 8 thousand, the 3 ones creates 9 ones, there are three of the 20x3x3=180, or 3x180=540, similarly there are three of 20x20x3=1200, or 3x1200=3600.</p>
-<p><img src="../images/squares-cubes-roots/cube-of-23-blocks-and-shortcut.png" class="img-fluid" style="width:71.0%"></p>
+<p>We will later explore how this method works when we encounter algebra. However, we can get a visual glimpse of the method below with <span class="math inline">\(23^{3}\)</span>. The 2 tens cube creates the 8 thousand, the 3 ones creates 27 ones, there are three of the 20x3x3=180, or 3x180=540, similarly there are three of 20x20x3=1200, or 3x1200=3600.</p>
+<p><img src="../images/squares-cubes-roots/code-cube-of-23-blocks-and-shortcut.png" class="img-fluid" style="width:57.0%"></p>
+<p><img src="../images/squares-cubes-roots/cube-of-23-blocks-and-shortcut.png" class="img-fluid" style="width:75.0%"></p>
 <p><strong>twoDigitCubeMethod</strong> is a snap function in the numbers library for you to practice and see if your result is correct.</p>
-<p><img src="../images/squares-cubes-roots/code-cube-shortcut-46.png" class="img-fluid" style="width:56.0%"> <img src="../images/squares-cubes-roots/cube-shortcut-46.png" class="img-fluid" style="width:21.0%"></p>
+<p><img src="../images/squares-cubes-roots/code-cube-shortcut-46.png" class="img-fluid" style="width:57.0%"></p>
+<p><img src="../images/squares-cubes-roots/cube-shortcut-46.png" class="img-fluid" style="width:30.0%"></p>
 <p>You can of course make a project out of it that lets people practice with cubes and if they get it incorrect you can show the result.</p>
 </section>
 <section id="cube-root-of-perfect-cubes" class="level2" data-number="5.4">
@@ -667,9 +677,6 @@ window.Quarto = {
 <p>Step 3: Find the ones of the square root that gives the ones of the cube. In this case <strong>8→2</strong>.</p>
 <p>In this way we can quickly find the cube roots of numbers &lt; 1,000,000.</p>
 <p>Cubes and cube roots are used in many regular shapes for volumes like cubes and spheres.</p>
-</section>
-</div>
-</div>
 
 
 </section>
