@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>8&nbsp; Divisibility, LCM and GCD – Mathegramming</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/decimals.html" rel="next">
+<link href="../chapters/fractions.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-01a495efc5497ac6e3f5457e7ed18e65.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/fractions.html">Parts of a whole</a></li><li class="breadcrumb-item"><a href="../chapters/divisibility-lcm-gcd.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Divisibility, LCM and GCD</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Mathegramming</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Getting started</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/what-when-why-how.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">What, when, why, how</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/snap-and-modules.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Snap! and modules</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Whole numbers</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/number-systems.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Number systems</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/four-operations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">The four operations</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/squares-cubes-roots.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Squares, cubes and roots</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/integers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Integers</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Parts of a whole</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/fractions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fractions</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/divisibility-lcm-gcd.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Divisibility, LCM and GCD</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/decimals.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Decimals (less than 1)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Relationships</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/rule-of-three.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Rule of three, ratio, proportion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/percentage-interest.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Percentage and simple interest</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Beyond fractions</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/surds.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Surds (karna)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/project-index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Project index</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#divisibility-rules" id="toc-divisibility-rules" class="nav-link active" data-scroll-target="#divisibility-rules"><span class="header-section-number">8.1</span> Divisibility Rules</a>
+  <ul class="collapse">
+  <li><a href="#divisibility-rule-for-2-5-10" id="toc-divisibility-rule-for-2-5-10" class="nav-link" data-scroll-target="#divisibility-rule-for-2-5-10"><span class="header-section-number">8.1.1</span> Divisibility Rule for 2, 5, 10</a></li>
+  <li><a href="#divisibility-rule-for-3-9" id="toc-divisibility-rule-for-3-9" class="nav-link" data-scroll-target="#divisibility-rule-for-3-9"><span class="header-section-number">8.1.2</span> Divisibility Rule for 3, 9</a></li>
+  <li><a href="#divisibility-rule-for-6" id="toc-divisibility-rule-for-6" class="nav-link" data-scroll-target="#divisibility-rule-for-6"><span class="header-section-number">8.1.3</span> Divisibility Rule for 6</a></li>
+  <li><a href="#divisibility-rule-for-4" id="toc-divisibility-rule-for-4" class="nav-link" data-scroll-target="#divisibility-rule-for-4"><span class="header-section-number">8.1.4</span> Divisibility Rule for 4</a></li>
+  <li><a href="#divisibility-rule-for-11" id="toc-divisibility-rule-for-11" class="nav-link" data-scroll-target="#divisibility-rule-for-11"><span class="header-section-number">8.1.5</span> Divisibility Rule for 11</a></li>
+  <li><a href="#divisibility-rule-for-7" id="toc-divisibility-rule-for-7" class="nav-link" data-scroll-target="#divisibility-rule-for-7"><span class="header-section-number">8.1.6</span> Divisibility Rule for 7</a></li>
+  </ul></li>
+  <li><a href="#addition-and-subtraction-lcm-and-gcd" id="toc-addition-and-subtraction-lcm-and-gcd" class="nav-link" data-scroll-target="#addition-and-subtraction-lcm-and-gcd"><span class="header-section-number">8.2</span> Addition and Subtraction: LCM and GCD</a></li>
+  <li><a href="#visually-understanding-of-lcm-and-gcd" id="toc-visually-understanding-of-lcm-and-gcd" class="nav-link" data-scroll-target="#visually-understanding-of-lcm-and-gcd"><span class="header-section-number">8.3</span> Visually understanding of LCM and GCD</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/fractions.html">Parts of a whole</a></li><li class="breadcrumb-item"><a href="../chapters/divisibility-lcm-gcd.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Divisibility, LCM and GCD</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Divisibility, LCM and GCD</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="divisibility-rules" class="level2" data-number="8.1">
+<h2 data-number="8.1" class="anchored" data-anchor-id="divisibility-rules"><span class="header-section-number">8.1</span> Divisibility Rules</h2>
+<p><span><a href="http://polypad.org/lyhQycKH5ifQw">Open in Polypad</a></span></p>
+<p>Divisibility rules allow us to see patterns to determine if a number is divisible by smaller numbers. We will look at the divisibility of 2, 3, 4, 5, 7, 9, 10, 11 (Many look for the prime number divisibility, but this is not necessary for fractions). Here is the polypad <a href="http://polypad.org/lyhQycKH5ifQw">project</a> with the visuals for you to work with specific numbers.</p>
+<section id="divisibility-rule-for-2-5-10" class="level3" data-number="8.1.1">
+<h3 data-number="8.1.1" class="anchored" data-anchor-id="divisibility-rule-for-2-5-10"><span class="header-section-number">8.1.1</span> Divisibility Rule for 2, 5, 10</h3>
+<p>The rule for divisibility <strong>by 2</strong> is that the <strong>units place (ones place) of the number is 0, 2, 4, 6, 8</strong>.</p>
+<p>The rule for divisibility <strong>by 5</strong> is that the <strong>units place (ones place) of the number is 0,5</strong>.</p>
+<p>The rule for divisibility <strong>by 10</strong> is that the <strong>units place (ones place) of the number is 0</strong>.</p>
+<p>Why? One way to look at the rule is the when we write down the tables we see this pattern repeatedly.</p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-lcm-gcd-02.png" class="img-fluid" style="width:56.0%"></p>
+<p>Why?</p>
+<p>A more logical way to look at it is that a 10 is divisible by 2 and 5.</p>
+<p>This means any number of 10s is divisible by 2 or 5.</p>
+<p>As 100, 1000, etc are multiples of 10 then any number of these is divisible by 2 or 5. Hence only the units (ones) digit is relevant for divisibility.</p>
+<p>Of course 10 is divisible by 10 directly and there should be no ones to be divisible.</p>
+</section>
+<section id="divisibility-rule-for-3-9" class="level3" data-number="8.1.2">
+<h3 data-number="8.1.2" class="anchored" data-anchor-id="divisibility-rule-for-3-9"><span class="header-section-number">8.1.2</span> Divisibility Rule for 3, 9</h3>
+<p>The rule for divisibility <strong>by 3</strong> is that the <strong>sum of the digits of the number is divisible by 3</strong>.</p>
+<p>The rule for divisibility <strong>by 9</strong> is that the <strong>sum of the digits of the number is divisible by 9</strong>.<img src="../images/divisibility-lcm-gcd/divisibility-lcm-gcd-03.png" class="img-fluid" style="width:64.0%"></p>
+<p>Why?</p>
+<p>When we divide each 10 by 3 or 9 we get a remainder of 1.</p>
+<p>As 10x10=100, 9x10 will be divisible by 3 or 9. Dividing the remaining 10 again gives a remainder of 1. Each 100 will also have a remainder of 1.</p>
+<p>Each 1000 is 10x100 combining 10 remainders and dividing will give a remainder of 1.</p>
+<p>Further short cut for <strong>divisibility of 3</strong> is <strong>not to count any 3, 6, 9s towards the sum</strong>. Also, if the <strong>sum reaches a multiple of 3 we can start with zero</strong>. Why? As these are already divisible by 3 and will not change the remainder.</p>
+<p>For example, in 399, 639, 369, it can be said that all these numbers are divisible by 3 just by looking at it. No need to add all the digits and check if the sum is a multiple of 3. Because all the digits are either 3, 6 or 9 which is obviously divisible by 3.</p>
+<p>These digits can be left when it is mixed with other digits. For example, in 135, 5+1=6 is enough. No need for 1+3+5=9, in both the cases the sum is divisible by 3. In 134, 1+4=5, 5 is not divisible by 3. Hence, the number 134 is also not divisible by 3.</p>
+<p>The short cut for divisibility of 9 is that <strong>you can skip 9s</strong> as well as <strong>any partial sums that add to 9</strong>.</p>
+<p>Are these numbers divisible by 9?<br>
+4389<br>
+6342<br>
+7236<br>
+3120</p>
+</section>
+<section id="divisibility-rule-for-6" class="level3" data-number="8.1.3">
+<h3 data-number="8.1.3" class="anchored" data-anchor-id="divisibility-rule-for-6"><span class="header-section-number">8.1.3</span> Divisibility Rule for 6</h3>
+<p>The rule for divisibility <strong>by 6</strong> is that it should be an even number divisible by 3.</p>
+<p>Why?</p>
+<p>The factors of 6=2x3. Hence, a number divisible by 2 (even) and a number divisible by 3 (digits add to multiple of 3) is divisible by 6. Even though this is not a prime number it is useful for factorization quickly with a composite number.</p>
+</section>
+<section id="divisibility-rule-for-4" class="level3" data-number="8.1.4">
+<h3 data-number="8.1.4" class="anchored" data-anchor-id="divisibility-rule-for-4"><span class="header-section-number">8.1.4</span> Divisibility Rule for 4</h3>
+<p>The rule for divisibility <strong>by 4</strong> is that the <strong>last two digits should be divisible by 4</strong>.</p>
+<p>If we look at the pattern of the numbers in 4 tables we further see</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 21%">
+<col style="width: 17%">
+<col style="width: 18%">
+<col style="width: 18%">
+<col style="width: 18%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td></td>
+<td>20</td>
+<td>40</td>
+<td>60</td>
+<td>80</td>
+</tr>
+<tr class="even">
+<td>04</td>
+<td>24</td>
+<td>44</td>
+<td>64</td>
+<td>84</td>
+</tr>
+<tr class="odd">
+<td>08</td>
+<td>28</td>
+<td>48</td>
+<td>68</td>
+<td>88</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>32</td>
+<td>52</td>
+<td>72</td>
+<td>92</td>
+</tr>
+<tr class="odd">
+<td>16</td>
+<td>36</td>
+<td>56</td>
+<td>76</td>
+<td>96</td>
+</tr>
+</tbody>
+</table>
+<p>Further, in 4 tables when the <strong>tens digit is odd then ones digit is 2, 6</strong>.</p>
+<p>When the <strong>tens digit is even then ones digit is 0, 4, 8.</strong></p>
+<p>Why?</p>
+<p>100s and its multiples are divisible by 4 hence the higher significant digits need not be considered.</p>
+<p>When a 10 is divided it leaves a remainder of 2.</p>
+<p>Even 10s are divisible by 4 and only the ones need to be divisible.</p>
+<p>Odd 10s leave 2 so it needs ones to add 2, 6 more to be divisible by 4.<img src="../images/divisibility-lcm-gcd/divisibility-lcm-gcd-04.png" class="img-fluid" style="width:54.0%"></p>
+<p>In 12, 16, 32, 36 all the tens are odd, so it leaves a remainder 2, when that is added to the ones 2 and 6, it is divisible by 4.<br>
+12 = 10+2 = 8+2+2 = 8+4<br>
+16 = 10+6 = 8+2+6 = 8+8<br>
+36 = 20+16 = 20+8+8<br>
+32 = 20+12 = 20+4+4<br>
+In 54, 58, 74,78 all the tens are odd, it has a remainder 2, when it is added with 4 and 8 it becomes 6 and 10, which is not divisible by 4.<br>
+54—&gt;2+4=6<br>
+58—&gt;2+8=10<br>
+74—&gt;2+4=6<br>
+78—&gt;2+8=10<br>
+Can you derive all the numbers that are divisible by 4 from 1 to 200?</p>
+</section>
+<section id="divisibility-rule-for-11" class="level3" data-number="8.1.5">
+<h3 data-number="8.1.5" class="anchored" data-anchor-id="divisibility-rule-for-11"><span class="header-section-number">8.1.5</span> Divisibility Rule for 11</h3>
+<p>The rule for divisibility <strong>by 11</strong> is to take the <strong>difference between the sum of odd and even digits.</strong> The number is divisible if the <strong>difference is 0 or divisible by 11</strong>.</p>
+<p>121 → Odd=1+1=2, Even=2, Odd-Even=2-2=0 divisible</p>
+<p>134 → Odd=4+1=5, Even=3, Odd-Even=5-3=2 not divisible</p>
+<p>143 → Odd=3+1=4, Even=4, Odd-Even=4-4=0 divisible</p>
+<p>5423 → Odd=4+3=7, Even=2+5=7, Odd-Even=7-7=0 divisible</p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-lcm-gcd-05.png" class="img-fluid" style="width:53.0%"></p>
+<p>Why?</p>
+<p>The units/ones cannot be divided by 11. Each ones gives a remainder of 1.</p>
+<p>The tens are one short (less) to be divisible by 11. Adding a zero pair of +1-1, uses 1 and leaves a remainder of -1. Each Ten leaves a remainder of -1.</p>
+<p>10 tens is a 100. These 10 tens accumulate -1 become -10 and they need another -1 to be divisible by 11. Adding a zero +1/-1 using -1 leaves a remainder of 1. Each hundred leaves a remainder of 1. In case of a 100, it is easy to see that 99 is divisible by 11 so 100 divided by 11 leaves a remainder of 1. The reason review it as an accumulation of tens is to see step-by-step that each <strong>next digit will switch between a remainder of 1 and -1</strong>. Let us see how this looks like when you combine 10 tens.</p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-lcm-gcd-06.png" class="img-fluid" style="width:44.0%"></p>
+<p>When 10 hundreds combine to give a thousand, then each thousand will leave a remainder of -1. Lets review this visually as a combination of 10 hundreds. Hence each hundred as a reminder of +1, in all 10 hundreds gives remainder of 10x1=+10. To be divisible by 11 we need another +1, adding a zero pair +1-1, it implies each thousand like each ten gives a remainder of -1. This is shown in the figure above.</p>
+<p>This shows that each <strong>ones give 1 remainder</strong>, each <strong>tens give -1 remainder</strong>, each <strong>hundred gives +1 remainder</strong>, and each <strong>thousand gives -1 remainder</strong> and so on.</p>
+<p>Lets take an example. 123 → Odd digits=1+3=4, Even digit=2, Odd-Even=4-2=2, so not divisible.</p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-lcm-gcd-07.png" class="img-fluid" style="width:72.0%"></p>
+<p>As you can see in the project image a hundred has +1 (not divisible) tens has -1 not divisible, ones has +1 not divisible.</p>
+<p>Scan for <a href="https://polypad.amplify.com/p/dWia27nbMwEwA">project</a></p>
+</section>
+<section id="divisibility-rule-for-7" class="level3" data-number="8.1.6">
+<h3 data-number="8.1.6" class="anchored" data-anchor-id="divisibility-rule-for-7"><span class="header-section-number">8.1.6</span> Divisibility Rule for 7</h3>
+<p>The rule for divisibility <strong>by 7</strong> is to take the <strong>double (2x) of the unit (one) digit</strong> and <strong>subtract it from the rest of the number</strong>. If the result is 0 or divisible by 7 then the number is divisible by 7.</p>
+<p>E.g. <strong>2</strong>1→<strong>2</strong>-2x1=0 ⇒ 21 is divisible by 7. Similarly <strong>4</strong>2→<strong>4</strong>-2x2=0, <strong>6</strong>3→<strong>6</strong>-2x3=0, <strong>8</strong>4→<strong>8</strong>-2x4=0, <strong>10</strong>5→<strong>10</strong>-2x5=0, <strong>12</strong>6→<strong>12</strong>-2x6=0, <strong>14</strong>7→<strong>14</strong>-2x7, <strong>16</strong>8→16-2x8=0, <strong>18</strong>9→<strong>18</strong>-2x9=0 are all divisible by 7.</p>
+<p>This rule can be used to reduce the given number one digit at a time to be within the 7 tables.</p>
+<p>Take <strong>47</strong>6→<strong>47</strong>-2x6 = 47-12 = 35 is divisible by 7 ⇒ 476 is divisible by 7.<br>
+Take <strong>34</strong>3→<strong>34</strong>-2x3 = 34-6 = 28 is divisible by 7 ⇒ 343 is divisible by 7.<br>
+Take <strong>53</strong>4→<strong>53</strong>-2x4 = 53-8 = 45 is not divisible by 7 ⇒ 534 is not divisible by 7.<br>
+Take <strong>82</strong>7→<strong>82</strong>-2x7 = 82-14 = 68 is not divisible by 7 ⇒ 827 is not divisible by 7.</p>
+<p>What happens when you get 4 digits? You need to do this recursively.</p>
+<p>Take <strong>349</strong>6→<strong>349</strong>-2x6 = 349-12 = 337 ⇒ 33-2x7= 33-14= 19 is not divisible by 7.</p>
+<p>Take <strong>574</strong>3→<strong>574</strong>-2x 3= 574-6 = <strong>56</strong>8→<strong>56</strong>-16= 40 ⇒ 5743 is not divisible by 7.<br>
+Take <strong>532</strong>7→<strong>532</strong>-2x7= <strong>523</strong>-14 = <strong>51</strong>8→<strong>51</strong>-16= 35 ⇒ 5327 is divisible by 7.<br>
+Take 4725→472-2x5= 472-10= 462→46-2x4= 46-4 ⇒ 42 is divisible by 7.</p>
+<p>Why does this work?</p>
+<p>This rule is a little more involved to demonstrate. Let’s look at this visually for the number 475</p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-lcm-gcd-08.png" class="img-fluid" style="width:100.0%"></p>
+<p>We can see the if we take rows of 7 to be divisible by 7. Out of 10 - 3 rows are left for the 10’s, 100’s, etc. For ones, I need to add 6 rows of zeros i.e.&nbsp;six rows of 1 and -1.</p>
+<p>The violets are divisible by 7 by design and so is the 5x7.</p>
+<p>What is left 3x47-6x5 needs to be divisible by 7. 3 is not divisible by 7 so the length needs to be divisible by 7.</p>
+<p>Reorganizing -6x5=-3x(-2x5) implies that this length is 47-2x5 needs to be divisible by 7. As 37 is not divisible by 7 ⇒ 475 is not divisible by 7. You can play with this <a href="https://polypad.amplify.com/p/wb3KfRKHLELWcQ">project</a> here. <span><a href="https://polypad.amplify.com/p/wb3KfRKHLELWcQ">Open in Polypad</a></span></p>
+<p>You can generalize this algebraically. Represent a number <em>n =</em> 10<em>y+x</em>.</p>
+<p><em>x</em> = the units digit and <em>y</em> = digits other than the units digit.</p>
+<p>E.g for <em>n</em>=496=490 + 6, <em>y</em>=49 and <em>x</em>=6.</p>
+<p>For <em>n to be</em> divisible by 7:</p>
+<p><em>n</em> = 10<em>y</em>+<em>x</em> = 7<em>y</em> + 3<em>y</em> + 7<em>x</em> - 6<em>x</em></p>
+<p>= 7<em>y</em> + 7<em>x</em> + 3y - 6x (rearranging)</p>
+<p>= 7(<em>y</em>+<em>x</em>) [is divisible by 7] + 3(<em>y</em>-2<em>x</em>) [needs to be divisible by 7]</p>
+<p>y-2x should be 0 or divisible by 7.</p>
+<p>Take n=254<br>
+254 = 10(25)+4<br>
+= 7(25) +3(25) + 7(4) -6(4)<br>
+= 7(25 +4) +3(25 - 2(4))<br>
+=7(29) + 3(17)<br>
+Here 3(17) is not a multiple of 7, so 254 is not divisible by 7.</p>
+<p>Take n=364<br>
+364= 10(36) +4<br>
+= 7(36) +3(36) 7(4) -6(4)<br>
+= 7(36+4) +3(36 - 2(4))<br>
+= 7(40) +3(28)<br>
+In 3(28), 28 is a multiple of 7, hence, 364 is divisible by 7.</p>
+<p>Can you do this ?<br>
+175<br>
+585<br>
+336<br>
+228</p>
+</section>
+</section>
+<section id="addition-and-subtraction-lcm-and-gcd" class="level2" data-number="8.2">
+<h2 data-number="8.2" class="anchored" data-anchor-id="addition-and-subtraction-lcm-and-gcd"><span class="header-section-number">8.2</span> Addition and Subtraction: LCM and GCD</h2>
+<p>For addition and subtraction of fractions we need the fractions to be the same size. When the denominators are co-prime i.e.&nbsp;have no factors common the smallest such denominator is the product of the two. This is the common cross-multiplication (big X small x) technique many children use.</p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-lcm-gcd-10.png" class="img-fluid" style="width:82.0%"></p>
+<p>However, quite often there are common factors and knowing the smallest denominator allows numbers to stay small and allows easier calculations. The lowest common multiple (LCM) refers to the smallest (lowest) number that both numbers (common) have in their tables (multiple). The largest factor that was common is termed as the greatest common divisor (GCD).</p>
+<p>Explore polypad for the prime factor circles take numbers 12 and 18.<img src="../images/divisibility-lcm-gcd/divisibility-lcm-gcd-11.png" class="img-fluid" style="width:50.0%"></p>
+<p>Here we can see that 6 is the GCD and the prime factors being left behind are 2 and 3.</p>
+<p>The LCM includes all the factors and a shorter way to think about it is to multiply 12 with the factor that was missed which is 3 OR to multiply 18 with the factor that was missed 2.</p>
+<p>As all other factors are common the two results will always be the same. [This can be a check to see if we made a mistake.]</p>
+<p>For GCD, LCM you do not only need prime numbers, the largest number you can see divisible is fine. Similarly, you do not need to go down to 1 in factorization, just co-prime factors are enough.</p>
+<p>Let’s see how to use this knowledge in fraction addition with the two 12 and 18 in the denominator.</p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-lcm-gcd-12.png" class="img-fluid" style="width:100.0%"></p>
+<p>We can see here that in the right side we have done the same calculation and the LCM is 12x3=36. In addition we have written the corresponding numerators 5 and 7 on top of 12 and 18. We can now do a cross multiplication with the unique factors 3, 2 respectively.</p>
+<p>Hence, the Big X and small x shifts to the factorization part with smaller numbers.</p>
+<p>You can play with polypad to visualize these. It allows for splitting fractions till they are the same size. You can also switch off “unit fractions” to display the net fractions. You can merge fractions when the denominator is the same and then again turn off “unit fractions” to see the sum.</p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-lcm-gcd-13.png" class="img-fluid" style="width:100.0%"></p>
+<p>Though in the examples we have used natural numbers. In the numerator we add integer number of pieces that we get.</p>
+<p><span class="math inline">\(\frac{- 4}{7} + \frac{2}{5}\)</span>, <span class="math inline">\(\frac{7}{12} + \frac{- 3}{8}\)</span>, <span class="math inline">\(\frac{- 5}{6} + \frac{9}{15}\)</span>, <span class="math inline">\(\frac{5}{9} + \frac{- 8}{24}\)</span></p>
+<p>Similarly, in subtraction too you need to subtract the pieces of the same size. So we need to get the same denominators as we did in addition. Further, we need to do an integer subtraction with the numbers we get.</p>
+<p><span class="math display">\[\frac{13}{18} - \frac{- 4}{15},\ \ \frac{- 8}{18} - \frac{13}{24},\ \frac{3}{4} - \frac{1}{8}\]</span></p>
+<p>Use the above method to solve the following. What kinds of fractions can you create a project in polypad? You can go up to a denominator of 60.</p>
+<p>There are many other situations where GCD and LCM can be used where there can be common factors.</p>
+<ol type="1">
+<li><p>Common beat: If 4 people clap every 2, 3, 4, 5, 6 seconds. If they start together when will they all clap together. Then we see that the LCM of 30 is when they all clap together. The GCD of 1 indicates a beat that every one second there will be a clap and if the next beat is added we can add it anywhere.</p></li>
+<li><p>When tiling a floor the GCD between the length and breath indicates the largest square time that can be used to fit in the space without cutting or splicing making the layout look neat e.g.&nbsp;if the length is 100 ft and breath is 15 ft then a 5ft square tile is the largest time that will fit perfectly. There will be LCM/GCD = 300/5 = 60 tiles.</p></li>
+<li><p>A similar situation is when fencing a the GCD allows you to determining the maximum even distance all around the fence.</p></li>
+<li><p>When scheduling recurring events the LCM can help in ensuring a new recurring event does not clash with earlier recurring events.15 days and every tuesday. Then a weekly event will clash in LCM of 7 and 15 = 7x15=105 days. You can safely have the event for 3.5 months without clash and then change the day of the week to again avoid a clash for another 3.5 months.</p></li>
+</ol>
+</section>
+<section id="visually-understanding-of-lcm-and-gcd" class="level2" data-number="8.3">
+<h2 data-number="8.3" class="anchored" data-anchor-id="visually-understanding-of-lcm-and-gcd"><span class="header-section-number">8.3</span> Visually understanding of LCM and GCD</h2>
+<p>As we have seen before factorization is a process of showing a composite number as area into a rectangle length and breath. The GCD of two numbers is the common factor and can form a common length in which the numbers form the area linked with the length. Further, the LCM is the smallest volume cuboid created with the surface area of the two rectangles.</p>
+<p>Take the example of the two numbers 18 and 12. The GCD 6 conveys the common height and 18 and 12 signify the two areas shown of the cuboid. The LCM of 36 is the smallest volume with these two surface areas on two ides.</p>
+<p>If instead of height 6 only was the common height was 3 then the two sides would double from 3 and 2 to be 6 and 4 and the volume would become 3x6x4 =36x2.</p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-lcm-gcd-14.png" class="img-fluid" style="width:100.0%"></p>
+<p>Let’s take another example of two numbers 24, 36 representing the area of the two side surfaces and the different possible combinations based on the common heights.</p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-lcm-gcd-15.png" class="img-fluid" style="width:77.0%"></p>
+<p><img src="../images/divisibility-lcm-gcd/divisibility-lcm-gcd-16.png" class="img-fluid" style="width:63.0%"></p>
+<p>If we took the common height=2 (1/6 of the optimal)</p>
+<p>then the breath=12 (6x larger than optimal breath) and length=18 (6x larger than optimal length) <span><a href="http://polypad.org/Drp7eQnE40JuzQ">Open in Polypad</a></span></p>
+<p>This gives a volume of 6x higher than the optimal volume (LCM).</p>
+<p>You can create your own polypad project for looking at GCD and LCM as common height and smallest volume explore polypad <a href="http://polypad.org/Drp7eQnE40JuzQ">project</a>.</p>
+<p><span><a href="https://snap.berkeley.edu/project?username=ilakyaarasi&amp;projectname=Lcm%2cGcd%20volume">Open in Snap!</a></span></p>
+<p>Play with the snap <a href="https://snap.berkeley.edu/project?username=ilakyaarasi&amp;projectname=Lcm%2cGcd%20volume">project</a> for looking at the smallest volume.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/fractions.html" class="pagination-link" aria-label="Fractions">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fractions</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/decimals.html" class="pagination-link" aria-label="Decimals (less than 1)">
+        <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Decimals (less than 1)</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

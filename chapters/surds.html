@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>12&nbsp; Surds (karna) – Mathegramming</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/project-index.html" rel="next">
+<link href="../chapters/percentage-interest.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-01a495efc5497ac6e3f5457e7ed18e65.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/surds.html">Beyond fractions</a></li><li class="breadcrumb-item"><a href="../chapters/surds.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Surds (karna)</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Mathegramming</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Getting started</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/what-when-why-how.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">What, when, why, how</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/snap-and-modules.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Snap! and modules</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Whole numbers</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/number-systems.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Number systems</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/four-operations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">The four operations</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/squares-cubes-roots.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Squares, cubes and roots</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/integers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Integers</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Parts of a whole</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/fractions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fractions</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/divisibility-lcm-gcd.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Divisibility, LCM and GCD</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/decimals.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Decimals (less than 1)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Relationships</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/rule-of-three.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Rule of three, ratio, proportion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/percentage-interest.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Percentage and simple interest</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Beyond fractions</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/surds.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Surds (karna)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/project-index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Project index</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#what-is-bujha-koti-karna" id="toc-what-is-bujha-koti-karna" class="nav-link active" data-scroll-target="#what-is-bujha-koti-karna"><span class="header-section-number">12.1</span> What is <em>bujha, koti, karna</em>?</a></li>
+  <li><a href="#why-was-karna-called-surd" id="toc-why-was-karna-called-surd" class="nav-link" data-scroll-target="#why-was-karna-called-surd"><span class="header-section-number">12.2</span> Why was <em>karna</em> called <em>surd</em>?</a></li>
+  <li><a href="#looking-at-sqrt2" id="toc-looking-at-sqrt2" class="nav-link" data-scroll-target="#looking-at-sqrt2"><span class="header-section-number">12.3</span> Looking at <span class="math inline">\(\sqrt{2}\)</span></a></li>
+  <li><a href="#drawing-surds" id="toc-drawing-surds" class="nav-link" data-scroll-target="#drawing-surds"><span class="header-section-number">12.4</span> Drawing Surds</a>
+  <ul class="collapse">
+  <li><a href="#note-on-snapping-in-polypad" id="toc-note-on-snapping-in-polypad" class="nav-link" data-scroll-target="#note-on-snapping-in-polypad"><span class="header-section-number">12.4.1</span> Note on snapping in Polypad</a></li>
+  </ul></li>
+  <li><a href="#approximate-value-of-surds" id="toc-approximate-value-of-surds" class="nav-link" data-scroll-target="#approximate-value-of-surds"><span class="header-section-number">12.5</span> Approximate value of Surds</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/surds.html">Beyond fractions</a></li><li class="breadcrumb-item"><a href="../chapters/surds.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Surds (karna)</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-surds" class="quarto-section-identifier"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Surds (karna)</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="what-is-bujha-koti-karna" class="level2" data-number="12.1">
+<h2 data-number="12.1" class="anchored" data-anchor-id="what-is-bujha-koti-karna"><span class="header-section-number">12.1</span> What is <em>bujha, koti, karna</em>?</h2>
+<p>We saw Baudhayana -800 C.E. worked on sulba sutras. One of the things he presented is the Baudhayana-Pythaogrean Theorem which allows for finding the <em>diagonal</em> of a rectangle (<em>karna</em> say <em>c</em>) as the square root of the sum of the squares of the two sides (<em>bhuja</em> or <em>base say b</em> and <em>koti</em> or <em>height</em> say <em>a</em>). We can also look at it as a triangle with sides <em>bhuja</em> and <em>koti</em> and <em>karna</em> is the <em>hypotenuse</em>. <img src="../images/surds/surds-01.png" class="img-fluid" style="width:27.0%"></p>
+<p><span class="math inline">\(c\  = \ \sqrt{a^{2} + b^{2}}\)</span></p>
+<p><span class="math display">\[karna = \sqrt{koti^{2} + bujha^{2}}\]</span></p>
+<p>We have also looked at a special cases of whole number triples such as (3, 4, 5), (5, 12, 13), (8, 17,15) and how to generate these.</p>
+<p>In general, the diagonal (<em>karna</em>) of any rectangle (or triangle) even with <em>bhuja</em> and <em>koti</em> as natural numbers is not a natural number. In India, it was said that the <em>karna</em> can be drawn accurately, but witten approximately. No matter how many digits are used there will always of a small part left.</p>
+<p><em>Remember</em>:</p>
+<p>The story of a square of a number is - <em>what is the <strong>area</strong> of a square whose side is given</em>.</p>
+<p>The story of square root of a number is - <em>what is the <strong>side</strong> of a square whose area is given.</em></p>
+</section>
+<section id="why-was-karna-called-surd" class="level2" data-number="12.2">
+<h2 data-number="12.2" class="anchored" data-anchor-id="why-was-karna-called-surd"><span class="header-section-number">12.2</span> Why was <em>karna</em> called <em>surd</em>?</h2>
+<p><em>Karna</em> had two meanings one is <em>diagonal</em> and the other is <em>ear</em>. When the Indian work was translated to Arabic the incorrect meaning was used and it was translated as <em>ear</em>. Since Europe struggled with with accepting even decimal numbers till the 15th century these numbers were termed as <em>bad ear</em> or <em>surd</em> which means deaf. Calling the length of <em>karna <strong>deaf</strong></em> was not the fault of the diagonal (or hypotenuse), but the limitations of the Europeans. Surds or karna are easy - We will learn to</p>
+<ul>
+<li><p><em>draw these lengths accurately</em>,</p></li>
+<li><p><em>write their approximate values</em> and</p></li>
+<li><p><em>use an algorithm to get as much accuracy as needed</em>.</p></li>
+</ul>
+</section>
+<section id="looking-at-sqrt2" class="level2" data-number="12.3">
+<h2 data-number="12.3" class="anchored" data-anchor-id="looking-at-sqrt2"><span class="header-section-number">12.3</span> Looking at <span class="math inline">\(\sqrt{2}\)</span></h2>
+<p>Baudhayana stated that if a <em>square is constructed with the diagonal</em> of a square then the area of this new square would be twice the area of the original square. This is shown in the next figure:</p>
+<p><img src="../images/surds/surds-02.png" class="img-fluid" style="width:35.0%"> <img src="../images/surds/surds-03.png" class="img-fluid" style="width:60.0%"></p>
+<p>You can create your own squares of different length and create the diagonal squares using perpendicular at a point and the length of the diagonal. <span class="math inline">\(\sqrt{2}\)</span> is a side of a square whose area is 2. The expression <span class="math inline">\(\sqrt{2}\ ^{2}\)</span> is the question - what is the area of square with a side of a square whose area is 2. The answer is obviously 2 or <span class="math inline">\(\sqrt{2}\ ^{2}\)</span>=2.</p>
+<p>A popular expression used is the the square of a square root cancel out. Does this make sense from the above example of <span class="math inline">\(\sqrt{2}\)</span>?</p>
+<p>What would be the approximate length of <span class="math inline">\(\sqrt{2}\)</span>? We know <span class="math inline">\(\sqrt{1} &lt; \sqrt{2} &lt; \sqrt{4}\)</span> i.e.&nbsp;<span class="math inline">\(1 &lt; \sqrt{2} &lt; 2\)</span>. Let us attempt to construct a square with an area of 2 of length between 1 and 2.</p>
+<p><span class="math inline">\(1.1^{2} = 1.21\)</span> (As <span class="math inline">\(11^{2} = 121\)</span>)<img src="../images/surds/surds-04.png" class="img-fluid" style="width:55.0%"><img src="../images/surds/surds-05.png" class="img-fluid" style="width:55.0%"></p>
+<p><span class="math inline">\(1.2^{2} = 1.44\)</span> (As <span class="math inline">\(12^{2} = 144\)</span>)</p>
+<p><span class="math inline">\(1.3^{2} = 1.69\)</span> (As <span class="math inline">\(13^{2} = 169\)</span>)</p>
+<p><span class="math inline">\(1.4^{2} = 1.96\)</span> (As <span class="math inline">\(14^{2} = 196\)</span>)</p>
+<p><span class="math inline">\(1.5^{2}\)</span> crosses 2 and the length is between 1.4 and 1.5.</p>
+<p>In India it was stated that these lengths could be drawn accurately e.g.&nbsp;as a diagonal of a square of size 1, but not measured accurately!</p>
+<p>The measurement would always be approximate e.g.&nbsp;see attempting to get a square of area 2 with decimal numbers. In this case with 1 decimal place I got 1.4. This will give a square of area 1.96 which has a small part or <em>ansha</em> that is left from reaching 2.</p>
+<p>Baudhayana himself gave an accuracy of <span class="math inline">\(\sqrt{2}\)</span> using fractions as:</p>
+<p><span class="math display">\[\sqrt{2} = 1 + \frac{1}{3} + \frac{1}{3 \times 4} - \frac{1}{3 \times 4 \times 34} \approx \frac{577}{408} = 1.4142156\]</span></p>
+<p>a value accurate to five decimal places.</p>
+</section>
+<section id="drawing-surds" class="level2" data-number="12.4">
+<h2 data-number="12.4" class="anchored" data-anchor-id="drawing-surds"><span class="header-section-number">12.4</span> Drawing Surds</h2>
+<p>Let’s look at how easy it is to draw surds. The simplest, and yet tedious way is to keep drawing triangles with <em>koti</em> as 1 and the <em>bujha</em> as the last drawn <em>karna</em> as shown below:</p>
+<p><img src="../images/surds/surds-06.png" class="img-fluid" style="width:100.0%"></p>
+<p>We know that the <em>karna</em> of the 1x1 triangle (square) =<span class="math inline">\(\sqrt{{1^{2} + 1^{2}}_{}} = \sqrt{2}\)</span></p>
+<p>Draw an arc with this <em>karna</em> till it cuts the horizontal line and becomes the new <em>bujha</em></p>
+<p>Using <span class="math inline">\(\sqrt{2}\)</span> as the <em>bujha</em> (base) and koti (height)=1⇒<em>karna</em>=<span class="math inline">\(\sqrt{{{\sqrt{2}}^{2} + 1^{2}}_{}} = \sqrt{2 + 1} = \sqrt{3}\)</span></p>
+<p>Using <span class="math inline">\(\sqrt{3}\)</span> the bujha (base) and koti (height)=1⇒karna=<span class="math inline">\(\sqrt{{{\sqrt{3}}^{2} + 1^{2}}_{}} = \sqrt{3 + 1} = \sqrt{4}(also\  = 2\)</span>)</p>
+<p>We can continue again and again to get <span class="math inline">\(\sqrt{5},\ \sqrt{6},\ \sqrt{7},\ \sqrt{8},\ \sqrt{9}( = 3),\sqrt{10}\)</span> and so on.</p>
+<p>We also notice that at every perfect square number e.g.&nbsp;4, 9, 16 the result will be a natural number 2, 3, 4, etc and not a <em>surd</em>.</p>
+<p>We obviously need a faster way to draw the result. But, we notice, that when a number lies between two perfect squares we can start with the lower perfect square allowing a faster way to draw the target. The best technique is to write the target number as a sum of perfect squares e.g.&nbsp;for <span class="math inline">\(\sqrt{40}\)</span> we can take the closest square number <span class="math inline">\(\sqrt{36} = 6\)</span> and express</p>
+<p><span class="math inline">\(\sqrt{40} = \sqrt{36 + 4}\)</span>.</p>
+<p><img src="../images/surds/surds-07.png" class="img-fluid" style="width:35.0%"></p>
+<p>We point out a common confusion. Please note: <span class="math inline">\(\sqrt{\mathbf{36 + 4}}\mathbf{} \neq \sqrt{\mathbf{36}}\mathbf{+}\sqrt{\mathbf{4}}\)</span></p>
+<p>The <em>left side is a triangle</em> (rectangle) shows above with the squre root of the numbers being the <em>bujha</em> and <em>koti</em> and the result the <em>karna</em>,</p>
+<p>the <em>right side is just two straight lines</em> in the same direction adding up to 8 i.e <span class="math inline">\(\sqrt{36} + \sqrt{4}\)</span> = 6+2 = 8</p>
+<p>The karna is a short cut and will be less than the two sides added to each other.</p>
+<p>Let’s work with examples in polypad to experience this better.</p>
+<p><a href="https://polypad.amplify.com/p/m1uApMLRxP7HIA">Example 1</a> <span class="math inline">\(\sqrt{113} = \sqrt{100 + 9 + 4} = \sqrt{10^{2} + 3^{2} + 2^{2}}\)</span></p>
+<p>Get <span class="math inline">\(\sqrt{109} = \sqrt{100 + 9}\)</span> i.e.&nbsp;bujha=10 (<span class="math inline">\(\sqrt{100}\)</span>), koti=3⇒karna=<span class="math inline">\(\sqrt{109}\)</span></p>
+<p>Get <span class="math inline">\(\sqrt{113} = \sqrt{109 + 4}\)</span> i.e.&nbsp;bujha=<span class="math inline">\(\sqrt{109}\)</span> (above), koti=2⇒karna=<span class="math inline">\(\sqrt{113}\)</span></p>
+<p><img src="../images/surds/surds-08.png" class="img-fluid" style="width:74.0%"></p>
+<p>Once you draw these you can also measure the value, as 100&lt;113&lt;121 we do expect the number to be between 10 and 11 as we see above.</p>
+<p><a href="https://polypad.amplify.com/p/zJpaRJwCGJkiA">Example 2</a> <span class="math inline">\(\sqrt{69} = \sqrt{64 + 4 + 1} = \sqrt{8^{2} + 2^{2} + 1^{2}}\)</span></p>
+<p>Get <span class="math inline">\(\sqrt{68} = \sqrt{64 + 4}\)</span> i.e.&nbsp;bujha=8 (<span class="math inline">\(\sqrt{64}\)</span>), koti=2(<span class="math inline">\(\sqrt{4}\)</span>)⇒karna=<span class="math inline">\(\sqrt{68}\)</span></p>
+<p>Get <span class="math inline">\(\sqrt{69} = \sqrt{68 + 1}\)</span> i.e.&nbsp;bujha=<span class="math inline">\(\sqrt{68}\)</span> (above), koti=1(<span class="math inline">\(\sqrt{1}\)</span>)⇒karna=<span class="math inline">\(\sqrt{69}\)</span></p>
+<p><img src="../images/surds/surds-09.png" class="img-fluid" style="width:69.0%"></p>
+<p><a href="https://polypad.amplify.com/p/JbOfVzgHhXf9SQ">Example 3</a>: <span class="math inline">\(\sqrt{142} = \sqrt{121 + 16 + 4 + 1} = \sqrt{11^{2} + 4^{2} + 2^{2} + 1^{2}}\)</span></p>
+<p><img src="../images/surds/surds-10.png" class="img-fluid" style="width:79.0%"></p>
+<section id="note-on-snapping-in-polypad" class="level3" data-number="12.4.1">
+<h3 data-number="12.4.1" class="anchored" data-anchor-id="note-on-snapping-in-polypad"><span class="header-section-number">12.4.1</span> Note on snapping in Polypad</h3>
+<p><img src="../images/surds/surds-11.png" class="img-fluid" style="width:18.0%"></p>
+<p>Polypad has grids on my default. The default is to select points on the grid or snap to the grip. This is of course not possible for true surds which will not be whole numbers fitting on the grid, so you need to turn the snapping off. Go to the settings tab and turn on authoring mode and then turn off Snapping.</p>
+<p>You should then be able to do the projects as described above in Polypad.</p>
+</section>
+</section>
+<section id="approximate-value-of-surds" class="level2" data-number="12.5">
+<h2 data-number="12.5" class="anchored" data-anchor-id="approximate-value-of-surds"><span class="header-section-number">12.5</span> Approximate value of Surds</h2>
+<p>The closest perfect square can also be used to get an approximate value of the surd.</p>
+<p>Approximate Square Root method</p>
+<p><span class="math inline">\(\sqrt{245} = \sqrt{15^{2} + 20}\  \approx 15 + \frac{20}{2 \times 15} = 15.66\)</span></p>
+<p>Actual square root to 2 decimal places<span class="math inline">\(\sqrt{245} = 15.66\)</span></p>
+<p><strong>Why does this method work? What is the approximation?</strong></p>
+<p>We know</p>
+<p><span class="math display">\[\sqrt{225} = 15\]</span></p>
+<p><span class="math display">\[\sqrt{256} = 16\]</span></p>
+<p>Now <span class="math inline">\(16^{2} - 15^{2} = (15 + 1)^{2} - 15^{2} = 15^{2} + 2 \times 15 + 1 = 15^{2} \approx 2 \times 15\)</span></p>
+<p>In fact for any <span class="math inline">\(a\)</span> we find <span class="math inline">\((a + 1)^{2} - a^{2} = 2a + 1 \approx 2a\)</span></p>
+<p>Let us look at the relationship between a few consecutive perfect squares visually</p>
+<p><a href="https://polypad.amplify.com/p/XTzHMZlXSDDA" class="uri">https://polypad.amplify.com/p/XTzHMZlXSDDA</a></p>
+<p><img src="../images/surds/surds-12.png" class="img-fluid" style="width:60.0%"></p>
+<p>In general this corresponds to <span class="math inline">\((a + 1)^{2}\  = a^{2} + 2a + 1\)</span></p>
+<p><img src="../images/surds/surds-13.png" class="img-fluid" style="width:36.0%"></p>
+<p>Which means <span class="math inline">\((a + 1)^{2} - a^{2} = 2a + 1 \approx 2a\)</span></p>
+<p>i.e.&nbsp;the gap between any two consecutive numbers <span class="math inline">\(a\)</span>+1 and <span class="math inline">\(a\)</span> square is <span class="math inline">\(\approx 2a\)</span>.</p>
+<p>Let us get back to our example of 245, we know 225&lt;245&lt;256 so the result of the squareroot is a length that is <span class="math inline">\(15 &lt; \sqrt{245}\  &lt; 16\)</span> . We can then write:</p>
+<p><span class="math inline">\(\sqrt{245} = \sqrt{15^{2} + 20}\)</span> =15+<span class="math inline">\(s\)</span></p>
+<p>Where <span class="math inline">\(s\)</span> is a number &lt; 1 as</p>
+<p>If ~ <span class="math inline">\(2a \approx 2x15 = 30\)</span> had been added to 225 we would have got <span class="math inline">\(s \approx 1\)</span>.</p>
+<p>As in picture below we can take a linear approximation, which simply means we can use the rule of three to find <span class="math inline">\(s\)</span></p>
+<p><img src="../images/surds/surds-14.png" class="img-fluid" style="width:54.0%"></p>
+<p>(<em>pramana, pramanaphala, iccha, icchaphala</em>)</p>
+<p>(30,1,20,?)</p>
+<p><span class="math display">\[s \approx \frac{20}{30} = \frac{2}{3} = 0.66\]</span></p>
+<p>In general, if <span class="math inline">\(a\)</span> is such that <span class="math inline">\(a^{2}\)</span> is the closest square to the given number then</p>
+<p><span class="math display">\[\sqrt{a^{2} + c} \approx a + \frac{c}{2a}\]</span></p>
+<p>Another visualization with an example is shown below. For <span class="math inline">\(\sqrt{29}\)</span> we look at the 5x5 tokens that cover 25 and then the remaining 4 tokens covering only a fraction of the next row.</p>
+<p><img src="../images/surds/surds-15.png" class="img-fluid" style="width:72.0%"></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/percentage-interest.html" class="pagination-link" aria-label="Percentage and simple interest">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Percentage and simple interest</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/project-index.html" class="pagination-link" aria-label="Project index">
+        <span class="nav-page-text">Project index</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

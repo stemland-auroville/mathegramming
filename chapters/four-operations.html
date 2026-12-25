@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>4&nbsp; The four operations – Mathegramming</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/squares-cubes-roots.html" rel="next">
+<link href="../chapters/number-systems.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-01a495efc5497ac6e3f5457e7ed18e65.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/number-systems.html">Whole numbers</a></li><li class="breadcrumb-item"><a href="../chapters/four-operations.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">The four operations</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Mathegramming</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Getting started</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/what-when-why-how.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">What, when, why, how</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/snap-and-modules.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Snap! and modules</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Whole numbers</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/number-systems.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Number systems</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/four-operations.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">The four operations</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/squares-cubes-roots.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Squares, cubes and roots</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/integers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Integers</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Parts of a whole</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/fractions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fractions</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/divisibility-lcm-gcd.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Divisibility, LCM and GCD</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/decimals.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Decimals (less than 1)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Relationships</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/rule-of-three.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Rule of three, ratio, proportion</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/percentage-interest.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Percentage and simple interest</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Beyond fractions</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/surds.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Surds (karna)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/project-index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Project index</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#efficient-arithmetic-with-decimals" id="toc-efficient-arithmetic-with-decimals" class="nav-link active" data-scroll-target="#efficient-arithmetic-with-decimals"><span class="header-section-number">4.1</span> Efficient arithmetic with decimals</a>
+  <ul class="collapse">
+  <li><a href="#addition" id="toc-addition" class="nav-link" data-scroll-target="#addition"><span class="header-section-number">4.1.1</span> Addition</a></li>
+  <li><a href="#subtraction" id="toc-subtraction" class="nav-link" data-scroll-target="#subtraction"><span class="header-section-number">4.1.2</span> Subtraction</a></li>
+  <li><a href="#multiplication" id="toc-multiplication" class="nav-link" data-scroll-target="#multiplication"><span class="header-section-number">4.1.3</span> Multiplication</a></li>
+  <li><a href="#multiplication-by-10" id="toc-multiplication-by-10" class="nav-link" data-scroll-target="#multiplication-by-10"><span class="header-section-number">4.1.4</span> Multiplication by 10</a></li>
+  <li><a href="#two-digit-multiplication" id="toc-two-digit-multiplication" class="nav-link" data-scroll-target="#two-digit-multiplication"><span class="header-section-number">4.1.5</span> Two-digit multiplication</a></li>
+  <li><a href="#roman-numeral-multiplication" id="toc-roman-numeral-multiplication" class="nav-link" data-scroll-target="#roman-numeral-multiplication"><span class="header-section-number">4.1.6</span> Roman numeral multiplication</a></li>
+  <li><a href="#division" id="toc-division" class="nav-link" data-scroll-target="#division"><span class="header-section-number">4.1.7</span> Division</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/number-systems.html">Whole numbers</a></li><li class="breadcrumb-item"><a href="../chapters/four-operations.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">The four operations</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">The four operations</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="efficient-arithmetic-with-decimals" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="efficient-arithmetic-with-decimals"><span class="header-section-number">4.1</span> Efficient arithmetic with decimals</h2>
+<p>In the Indian system you straight away start with place value e.g.&nbsp;Aryabhata’s Ganita 2 listed</p>
+<p><img src="../images/four-operations/four-operations-01.png" class="img-fluid" style="width:71.0%"></p>
+<p><img src="../images/four-operations/four-operations-02.png" class="img-fluid" style="width:71.0%"></p>
+<p>In this system a new symbol did not need to be invented to make a large number simply a digit could be added. This continues to be the number system we use now. The purpose of large numbers was only partly to get large numbers e.g.&nbsp;your birthday in Ahargan, but also to get very accurate small numbers when these numbers are used as a denominator. Ahargan is just counting the number of days since the Kali yuga a certain alignment of stars, called in the Mayan civilization as Epoch (approximately -3110 CE). How many approximate days do you think would have passed since -3110 CE?</p>
+<p>There were eight basic operations that every child was expected to know: addition, subtraction, multiplication, division, square, square-root, cube, cube-root. Let’s review these</p>
+<section id="addition" class="level3" data-number="4.1.1">
+<h3 data-number="4.1.1" class="anchored" data-anchor-id="addition"><span class="header-section-number">4.1.1</span> Addition</h3>
+<p><em>In the decimal system why do you add from right to left?</em></p>
+<p>When you bundle 10 ones you get a ten, if you bundle 10 tens you get a hundred and so on. When you add right to left you can account for the bundling as you add. You may call the bundling “carry” i.e.&nbsp;you carry the bundling into the next significant digit. This makes the addition efficient as only one round of additions is required.</p>
+<p>However, if you add from <em>left to right</em> you will need to add these carries again, but, it is not wrong. In fact, when need a <strong>quick estimate</strong> this is how people add. Take 664+373=1037. If you wanted to get a quick estimate of the result you see that the result is &gt; 600+300=900, then the next step gets you 60+70=130 so 1030 so far and then 4+3=7 so 1037. Each step lets you reduce the error, but you start with closer to the result rather than further from it. Have you ever used estimates to check if any big errors may have been made?</p>
+<p>Quickly check if the any of the following are very wrong:</p>
+<p>3278+4829=7107</p>
+<p>4398+ 332=4730</p>
+<p>2389+6734=7123</p>
+<p>5589+3663=9252</p>
+<p>2345+3456=5801</p>
+<p>Which ones did you need to add fully to find that there is an error?</p>
+<p>Get estimates for:</p>
+<p>8352334+3423425=</p>
+<p>5434523+2342342=</p>
+<p>345345+2325256=</p>
+<p>You can create projects for addition of two numbers showing the bundling process to a higher digit for the first few place values. The visualization should help you generalize the logic of bundling any digit and moving to the next higher place value digit.</p>
+</section>
+<section id="subtraction" class="level3" data-number="4.1.2">
+<h3 data-number="4.1.2" class="anchored" data-anchor-id="subtraction"><span class="header-section-number">4.1.2</span> Subtraction</h3>
+<p>When subtracting too we subtract right to left. This is to ensure that if we didn’t have enough we will be able to unbundle as we go along. You might be calling this borrow.</p>
+<p>Are you able to do subtraction in your mind when there is unbundling involved?</p>
+<p>How do you do 73 - 57? Do you think of the first number as 60+13 and subtract 50+7 get 10+6=16?</p>
+<p>Another way is to round 57 to the higher 10s i.e.&nbsp;60 subtract this and later add 3 to the result. When you subtract 60 from 73 to get 13, adding 3 gives 16. Use the method you find easier and faster when doing mental math.</p>
+<p>You can create projects for subtraction of two numbers showing the unbundling process to a lower digit if you like. You can only visualize a few digits, but it should help you generalize that in any place value one digit from the higher place value will give 10 of the current.</p>
+</section>
+<section id="multiplication" class="level3" data-number="4.1.3">
+<h3 data-number="4.1.3" class="anchored" data-anchor-id="multiplication"><span class="header-section-number">4.1.3</span> Multiplication</h3>
+<p>You were probably given this definition in class of multiplication, “A mathematical operation that indicates how many times a number is added to itself”, but in that case 1x0 is one added to itself 0 times gives 1 not 0 and 1x1 is one added to itself 1 time 1+1 = 2.</p>
+<p>India had zero which was the additive identity i.e.&nbsp;zero added to any number does not change the number.</p>
+<p>The definition of multiplication of two numbers is <strong>adding the first number to zero the second number of times</strong>. In 3 x 5 the first number (3) is to be added to 0 the second number (5) of times</p>
+<p>I.e. 3 x 5 = 0 + 3 + 3 + 3 + 3 + 3 = 15</p>
+<p>Now,</p>
+<p>1x0 = 0 + 0 = 0 and</p>
+<p>1x1 = 0 + 1 = 1</p>
+<p>Of course, as adding 0 does not change the number even though we now have 0 the result does not change in other cases. However, getting the fundamental definition right will help when we deal with integers.</p>
+<p>Another way to look at multiplication is the area of a rectangle with the two sides given by the two numbers. This also allows us to see that multiplication is commutative (order of multiplication does not matter).</p>
+</section>
+<section id="multiplication-by-10" class="level3" data-number="4.1.4">
+<h3 data-number="4.1.4" class="anchored" data-anchor-id="multiplication-by-10"><span class="header-section-number">4.1.4</span> Multiplication by 10</h3>
+<p>The decimal system allows for efficient calculations including large numbers and multiplication of numbers. Of course, since the system is decimal i.e.&nbsp;sets of 10, multiplication with 10s is trivial. If we multiply a number with 10 the ones become 10s, 10s become 100s, 100s become 1000s and so on. <span><a href="http://polypad.org/OXaXDkDIeAXqg">Open in Polypad</a></span><img src="../images/four-operations/four-operations-04.png" class="img-fluid" style="width:49.0%"></p>
+<p>Take the example of 432x10</p>
+<p>2-&gt;20, 30-&gt;300, 400-&gt;4000. Resulting in 4320.</p>
+<p>Here, scan for the <a href="http://polypad.org/OXaXDkDIeAXqg">project</a>.</p>
+<p>How do you multiply by 10? Do you just put a zero at the end of the number you already have? Or do you put a whole row of zeros and then move to the next digit when they multiply a number with zeros at the end?</p>
+<p>What about when you multiply numbers that have trailing zeros (zeros at the end). You only need to multiply the non zero numbers and add the number of trailing zeros at the end. Take</p>
+<p>220x30 and you only need to multiply 22 with 3 =66 and add two zeros to the end 6600.</p>
+<p>Can you see that this works because with each x10 the ones-&gt;tens, tens-&gt;hundreds, etc?</p>
+<p><strong>Do: Can you create 20 such questions and work them out in your mind?</strong></p>
+<p><br>
+</p>
+<p><img src="../images/four-operations/four-operations-05.png" class="img-fluid" style="width:70.0%"></p>
+<p>If you do not use this you yet should make your own projects to convince yourself of these. Explore the numbers section of polypad and create your own number and your own visualization for multiplying by 10.</p>
+</section>
+<section id="two-digit-multiplication" class="level3" data-number="4.1.5">
+<h3 data-number="4.1.5" class="anchored" data-anchor-id="two-digit-multiplication"><span class="header-section-number">4.1.5</span> Two-digit multiplication</h3>
+<p>Multiplication can be visualized as the area of a rectangle with the two sides corresponding to the two numbers being multiplies. Let’s also explore two-digit multiplication, say 23x46.</p>
+<p>As shown in the picture below the scale is put in the top (23) and left (46). The area of the rectangle within in the product. This corresponds to the tensxtens=hundreds, tensxones=tens, onesxones=ones. The hundreds are shown in green, the tens in blue and the ones in orange.</p>
+<p>This pattern is quite useful and will be used again and again in the future (in algebra, decimals, etc).</p>
+<p><img src="../images/four-operations/four-operations-06.png" class="img-fluid" style="width:81.0%"></p>
+<p>This also shows us why we start from the one’s multiplication carrying it over to be added to the tens place giving the 138 in the first row. The second row is the multiplication of the 40 with the 23 which is why it has a 0 in the ones place as talked about before and finally all the numbers are added together. <span><a href="https://polypad.amplify.com/p/rYzam9saESAI4Q">Open in Polypad</a></span></p>
+<p>Scan for the <a href="https://polypad.amplify.com/p/rYzam9saESAI4Q">project</a>.</p>
+<p><em>Bounds for 2 digit multiplication</em></p>
+<p>While multiplying right to left is efficient (as it takes care of the bundling/carry) to multiply and get the exact result, if all you wanted was an approximation of the numbers to check if your answer makes sense, you can round numbers say to the closest 10. If both numbers are rounded lower then it will be a lower bound i.e.&nbsp;the green hundreds in the picture and the result is more than it. This may be enough for numbers that have units place as 1 or 2. If both are rounded higher then it will be an upper bound e.g.&nbsp;for numbers that have their units place 8,9.</p>
+<section id="approximate-values-for-2-digit-multiplication" class="level4" data-number="4.1.5.1">
+<h4 data-number="4.1.5.1" class="anchored" data-anchor-id="approximate-values-for-2-digit-multiplication"><span class="header-section-number">4.1.5.1</span> Approximate values for 2 digit multiplication</h4>
+<p><img src="../images/four-operations/four-operations-08.png" class="img-fluid" style="width:39.0%"></p>
+<p>If you prefer to round to get close to the number. This can be done by rounding one number up and rounding the other down (<strong>round up and down</strong>) to the closest 10 e.g.</p>
+<p>23x46 ~ 20x50 =1000 (actual 1058)</p>
+<p>47x63 ~ 50x60 =3000 (actual 2961)</p>
+<p>What you are doing here is attempting to get a sense of the area by increasing one side to it’s next 10 and decreasing the other side to its previous 10.</p>
+<p>You can guess that this works especially well when one of the units is closer to 9 and the other is closer to 1.</p>
+<p>But how do we do a rounding up and down when the units in both numbers is &lt; 5 or both &gt; 5 in this case we may get large errors e.g.&nbsp;What about 27x56. In these cases you can round the smaller number to the closest 10 and round the bigger number in the other direction 30x50=1500 (actual 1512).</p>
+<p>Why does this work? Is it always close?</p>
+<p>22x33~20x40=800</p>
+<p>When you are thinking about these ideas and coming up with your own logic and what you will do in different situations is actually maths.</p>
+<p>22x33~25x30</p>
+<p>39x97~40x90</p>
+<p>As you need to to up and down to be close to the result the last one will have a big error.</p>
+<p>How would these ideas change if could round numbers to the nearest 5. Can we get more accurate results.</p>
+<p>39x97~ 40x95=3800 (actual 3783)</p>
+<p>27x56 ~ 25x60=1500 (actual 1512)</p>
+<p>22x33 ~ 20x35=700 (actual 726)</p>
+<p>Here is a shortcut, when multiplying to a number ending with 5</p>
+<p>e.g.&nbsp;40x95 where you multiply 4x95 you can add the product of 4x9 with half of 4 i.e.&nbsp;add the product of the tens digits with half of the number without the 5. In this case 4x9+4/2=38 and then add two zeros so 40x95=3800.</p>
+<p>In case of the odd number you can remove 1 from it before dividing by 2 e.g.&nbsp;90x55 you can do 9x5+(9-1)/2 = (45+4) and add 50 at the end.</p>
+<p>We can see why this works from the example below</p>
+<p>26x67~25x70=1750 (actual 1742)</p>
+<p><img src="../images/four-operations/four-operations-09.png" class="img-fluid" style="width:96.0%"> <span><a href="http://polypad.org/BUOw5iUSUMK1Sw">Open in Polypad</a></span></p>
+<p>Scan for the <a href="http://polypad.org/BUOw5iUSUMK1Sw">project</a>.</p>
+<p>To reduce error we can make the smaller of the two numbers in the above case 26 more accurate than 67. As the ones gets multiplied by the other numbers 10s it reduces the error.</p>
+</section>
+<section id="multiplication-with-numbers-both-ending-with-5" class="level4" data-number="4.1.5.2">
+<h4 data-number="4.1.5.2" class="anchored" data-anchor-id="multiplication-with-numbers-both-ending-with-5"><span class="header-section-number">4.1.5.2</span> Multiplication with numbers both ending with 5</h4>
+<p>If both the numbers are ending with 5 then you can use a shortcut from ‘Vedic’ mathematics for multiplying numbers ending with 5. In this we use both the <em>product</em> and <em>sum</em> of the tens . If the <em>sum</em> is even then the number ends with 25, else the number ends with 75. We take the <em>sum</em> and https://www.auraauro.com/learn-snap/make it even (reduce 1 if odd) and divide by 2 to get <em>sum/2</em>. We add this <em>sum/2</em> to the <em>product</em> to get the first 2 digits.</p>
+<p>Shortcuts give speed, but if you don’t understand how they work then they also become magic and take power away from you additionally you do not understand where it works and where it doesn’t. What is the logic for the algorithm above? Let’s take a couple of examples to understand it.</p>
+<p><img src="../images/four-operations/four-operations-11.png" class="img-fluid" style="width:100.0%"></p>
+<p>Do you see that the <em>sum</em> shows the number of 50s. If the number of 50s is add e.g.&nbsp;2+3=5 then 4 of the 50s can be combined to give 4/2=2 hundreds. One 50 is added to the 25 to give 75 in the ones and tens place.</p>
+<p>Can you make estimates of the following numbers? How close did you get?</p>
+<p>33x46~35x45 =1575 (actual 1518)</p>
+<p>56x44~55x45= 2475 (actual 2464)</p>
+<p>24x86~25x85= 2125 (actual 2064)</p>
+<p>You can of course make the calculations faster by noticing that if the tens in both numbers and even or odd you get the last two digits as 25 otherwise you get 75. In the above examples with 35x45 one number is odd and the other even so 75, in 25x85 both are even so 25, etc.</p>
+<p>You would also have noticed that adding two numbers (removing 1 if <em>sum</em> is odd) and dividing by 2 is the same as finding the number in the middle of the two (removing 1 from the odd number):</p>
+<p>In 35x45 the <em>sum/2 (average)</em> will be the number between 2 and 4 which is 3.</p>
+<p>In 56x45 the <em>sum/2 (average)</em> will be the number between 4 and 4 which is 4.</p>
+<p>In 25x85 the <em>sum/2 (average)</em> will be the number between 2 and 8 which is 5.</p>
+<p>Doing this first and keeping the single digit in mind and then doing the multiplication can allow you do to this calculation in your mind faster.</p>
+<p>Is it always good to approximate to the closest 5? Take different cases and get estimates to compare which estimates are the best. Many times it can help like the examples given before.</p>
+<p>However, did you find examples that rounding to the nearest 5s doesn’t always give the closest solution? Can you predict when this will not work well with the images we have been looking at? This abstraction and analysis is higher order use of maths.</p>
+</section>
+<section id="errors-in-approximation-and-the-better-approximation" class="level4" data-number="4.1.5.3">
+<h4 data-number="4.1.5.3" class="anchored" data-anchor-id="errors-in-approximation-and-the-better-approximation"><span class="header-section-number">4.1.5.3</span> Errors in approximation and ‘the better approximation’</h4>
+<p>Let’s take 43x76 and take 3 of its approximations</p>
+<ol type="a">
+<li><p>40x80 = 3200</p></li>
+<li><p>45x75 = 3375</p></li>
+<li><p>45x70 = 3150</p></li>
+</ol>
+<p>The actual product is 3268 and the closest approximation is a) and not b) why? Let’s look at the errors from the ideal multiplications:</p>
+<ol type="a">
+<li>40x80 = 3200. When we round to 40 we are ignoring the 10s that come with 40 and added some 10s to 70. How many? For 40: -3x7=-21 tens, For 80: 4x4=16 tens.</li>
+</ol>
+<blockquote class="blockquote">
+<p>Total error = -3 x 7 + 4 x 4=-5 tens. See if you can understand this carefully and follow what is being done for the next two numbers.</p>
+</blockquote>
+<ol start="2" type="a">
+<li><p>45x75 Total error is +2*7-1*4=+10 tens</p></li>
+<li><p>45*70 Total error is +2*7-6*4=-10 tens</p></li>
+</ol>
+<p><img src="../images/four-operations/four-operations-12.png" class="img-fluid" style="width:83.0%"></p>
+<p>Scan for the <a href="http://polypad.org/0tqjOdzN3jUNA">project</a>. <span><a href="http://polypad.org/0tqjOdzN3jUNA">Open in Polypad</a></span></p>
+<p>If you want to get a ballpark (approximate) number then all are ok. If you want to get an accurate number you need to be aware of the cross product error as suggested before make the smaller number more accurate and move the other number in the opposite direction much more.</p>
+<p>Another example, what is a good estimate for 37x88?</p>
+<p>Is 35x90=3150 the best estimate? No, 37 is going down -2, 88 is only go up by +2 the result will be more negative (-2x8+2x3=-10).</p>
+<p>A better estimate is 40x80=3200 , 37 goes up by +3 and 88 goes down by -8 (error 3x8-8x3). Indeed the actual result is 3256.</p>
+<p><em>Projects with Snap</em></p>
+<p>As promised we have modules for numbers and multiplication with Snap as well. A programming language helps generalize the specific examples we worked with using Polypad above.</p>
+<p><img src="../images/four-operations/four-operations-14.png" class="img-fluid" style="width:60.0%"></p>
+<p>There is a function called ‘<strong>number-grid</strong>’ in snap that takes input as two numbers to draw the grid for the visualization. The ‘<strong>number-grid</strong>’ block will be found in the variables section.</p>
+<p><img src="../images/four-operations/four-operations-15.png" class="img-fluid" style="width:24.0%"></p>
+<p>Using the write block in the “pen”, numbers and letters can be written.</p>
+<p><img src="../images/four-operations/four-operations-16.png" class="img-fluid" style="width:54.0%"></p>
+<p>To draw the number grids and write the numbers, you need to arrange the blocks of the number grid and write blocks. Also, the sense of where the sprite will be.</p>
+<p><img src="../images/four-operations/four-operations-17.png" class="img-fluid" style="width:21.0%"></p>
+<p>This will give the current coordinates of the sprite, even when we drag the sprite by mouse.</p>
+<p>Scan for the <a href="https://snap.berkeley.edu/project?username=ilakyaarasi&amp;projectname=number%20grid">project</a> <span><a href="https://snap.berkeley.edu/project?username=ilakyaarasi&amp;projectname=number%20grid">Open in Snap!</a></span></p>
+</section>
+</section>
+<section id="roman-numeral-multiplication" class="level3" data-number="4.1.6">
+<h3 data-number="4.1.6" class="anchored" data-anchor-id="roman-numeral-multiplication"><span class="header-section-number">4.1.6</span> Roman numeral multiplication</h3>
+<p>Let’s pause and check on our Roman friends to compare how they did multiplication. It is said that the Romans accidentally found an algorithmic way of doing multiplication as a table (which they didn’t understand as it implicitly used place value with binary).</p>
+<p>They halved one number repeatedly while doubling the other. Then deleted all the rows that are even in the first column and added all the rows that were odd in the first column. Lets see this with an example of 333x10=3330</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td>CCCXXXIII (333)</td>
+<td>X (10)</td>
+</tr>
+<tr class="even">
+<td><del>CLXVI (166)</del></td>
+<td><del>XX (20)</del></td>
+</tr>
+<tr class="odd">
+<td>LXXXIII (83)</td>
+<td>XL (40)</td>
+</tr>
+<tr class="even">
+<td>XLI (41)</td>
+<td>LXXX (80)</td>
+</tr>
+<tr class="odd">
+<td><del>XX (20)</del></td>
+<td><del>CLX (160)</del></td>
+</tr>
+<tr class="even">
+<td><del>X (10)</del></td>
+<td><del>CCCXX (320)</del></td>
+</tr>
+<tr class="odd">
+<td>V (5)</td>
+<td>DCXL (640)</td>
+</tr>
+<tr class="even">
+<td><del>II (2)</del></td>
+<td><del>MCCLXXX (1280)</del></td>
+</tr>
+<tr class="odd">
+<td>I (1)</td>
+<td>MMDLX (2560)</td>
+</tr>
+</tbody>
+</table>
+<p>And adding the right side of all the rows that have the left side as odd i.e.</p>
+<p>MMDLX+DCXL+LXXX+XL+X = MMMCCCXXX</p>
+<p>2560 +640 +80 +40+10 = 3330</p>
+<p>Since the first number is divided repeatedly we will get a smaller table is if we switch 10 as the first number and 333 as the second i.e.&nbsp;use 10x333.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><del>X (10)</del></td>
+<td><del>CCCXXXIII (333)</del></td>
+</tr>
+<tr class="even">
+<td>V (5)</td>
+<td>DCLXVI (666)</td>
+</tr>
+<tr class="odd">
+<td><del>II (2)</del></td>
+<td><del>MCCCXXXII (1332)</del></td>
+</tr>
+<tr class="even">
+<td>I (1)</td>
+<td>MMDCLXIV (2664)</td>
+</tr>
+</tbody>
+</table>
+<p>And adding all the rows that have the first number as odd i.e.</p>
+<p>MMDCLXIV+DCLXVI = MMCCCXXX</p>
+<p>2664 +666 = 3330</p>
+<p>Multiply 65x53=3445 and compare the efficiency of multiplication between Roman numerals and the Indian decimal system. The <strong>romanMultiTable</strong> is a command block that uses the <strong>romanMulti</strong> (reporter that returns a table with decimal numbers shown below in brackets) and <strong>deci2roman</strong> (reporter that converts it into roman numerals) and creates a table of roman numeral multiplications. Here is an example <a href="https://snap.berkeley.edu/project?username=atchudhan17&amp;projectname=romanMultiplication">snap project</a> that does the multiplication in roman numerals for you.</p>
+<p><img src="../images/four-operations/four-operations-19.png" class="img-fluid" style="width:59.0%"><img src="../images/four-operations/four-operations-20.png" class="img-fluid" style="width:59.0%"></p>
+<p>How would you do division with the Roman numerals? Don’t worry, Romans didn’t know how to do it either. Without division how would you do fractions or decimals? Yes, Romans didn’t have a good grasp of fractions (other than twelfths for currency). In roman numerals how would you write the value of <span class="math inline">\(\pi\)</span> or <span class="math inline">\(\sqrt{2}\)</span>?</p>
+<p>Let’s get back to the Indian decimal system.</p>
+</section>
+<section id="division" class="level3" data-number="4.1.7">
+<h3 data-number="4.1.7" class="anchored" data-anchor-id="division"><span class="header-section-number">4.1.7</span> Division</h3>
+<p>Division is the complement of multiplication. We looked at multiplication as the area of a rectangle given the rows and columns (or length and breath). In division we are give the area and the row and we find out how many columns are there. Alternatively, we are given the area and columns and we look for the number or rows. The place value system makes division very efficient as well.</p>
+<p>The division of numbers may not always give a whole number. In the process of division e.g.&nbsp;dividing by a single digit number, one of the issues I have observed is that at times some children miss the place value of the digit being divided. There are also some simple shortcuts and understanding of divisibility rules that children miss. Let’s look at some of these.</p>
+<p>Long division and retaining the place value of the digits. Take a simple example:</p>
+<p><img src="../images/four-operations/four-operations-21.png" class="img-fluid" style="width:17.0%"></p>
+<p>The process of long division looks at one digit at a time and reviews if there are enough of a digit in a place value to give an equal number and what is left.</p>
+<p>When, 1210 being divided by 2 there are not enough thousands and 1 thousand remaining is converted into 10 hundreds along with the 2 hundreds available in the original number this becomes 12 hundreds.</p>
+<p>These 12 hundreds are shared among two people with 6 hundreds each. There are no hundreds remaining to combine with the tens and there is only 1 ten.</p>
+<p>In the tens place again this 1 ten cannot be divided into two people and the tens place is 0. This 0 in the tens place is missed by some children because they are unable to keep track of the place value.</p>
+<p>Then this 1 ten becomes 10 ones, which is equally divided into 5 ones each.</p>
+<p>As the leading 0 does not change the number it is dropped and many children know they can take two digits instead of 1 when they start the division process, but many did not know why.</p>
+<p>The essence is to <em>retain</em> the place value during division. Of course, for a divide by 2, you don’t need long division.</p>
+<p>You can directly divide in place and write each digit on top of the corresponding digit.<img src="../images/four-operations/four-operations-22.png" class="img-fluid" style="width:25.0%"></p>
+<p>12 hundreds gives 6 hundreds.</p>
+<p>1 ten gives no tens and is unbundled and becomes 10 ones.</p>
+<p>10 ones give 5 ones each.<br>
+<br>
+Can you do inplace division with numbers in the tables from 1-10? If not, can you see where you are confused and what project you can make in polypad to help you remove the confusion? Here is a project link to long division in snap that can help you practice with zeros present in the number. <span><a href="https://snap.berkeley.edu/project?username=ilakyaarasi&amp;projectname=long%20division%20%281%29">Open in Snap!</a></span></p>
+<p><a href="https://snap.berkeley.edu/project?username=ilakyaarasi&amp;projectname=long%20division%20%281%29">Link</a> for long division project or Scan</p>
+<section id="multiplication-and-its-two-division-stories" class="level4" data-number="4.1.7.1">
+<h4 data-number="4.1.7.1" class="anchored" data-anchor-id="multiplication-and-its-two-division-stories"><span class="header-section-number">4.1.7.1</span> Multiplication and its two division stories</h4>
+<p>Indeed it is useful to note that every multiplication story has two division stories. Multiplication and its two division stories are used in most topics you learn in physics in school. Take a few:</p>
+<ol type="1">
+<li><p>Speed (km/h) x time (h) = distance (km)</p></li>
+<li><p>density (kg/m^3) x volume (m^3) = mass (kg)</p></li>
+<li><p>mass (kg) x acceleration (m/s^2) = force (kg m/s^2)</p></li>
+<li><p>friction co-efficient x Fnorm (N) = friction force (N)</p></li>
+<li><p>wavelength (m) x frequency (Hz,1/s) = wave speed (m/s)</p></li>
+<li><p>current (A) x time (h) = charge (Ah)</p></li>
+<li><p>voltage (V) x charge (Ah) = energy (VAh)</p></li>
+<li><p>voltage (V) x current (A) = power (VA)</p></li>
+<li><p>power (VA) x time (h) = energy (VAh)</p></li>
+<li><p>current (A) x resistance (ohm, V/A)= voltage (V)</p></li>
+</ol>
+<p>&nbsp;</p>
+<ol type="1">
+<li>Speed (km/h) x time (h) = distance (km): 40 km/h x 5 h = 200 km</li>
+</ol>
+<p>Multiplication (M): 40 km/h x 5 h = ? km. If a scooter is traveling at 40 km/h, how much distance does it cover in 5 hours.</p>
+<p>There are two hidden division (D) stories in this multiplication story:</p>
+<ol type="a">
+<li>40 km/h x ? h = 200 km.</li>
+</ol>
+<p>How much time does it take for a scooter traveling at 40 km/h to cover 200 km?</p>
+<ol start="2" type="a">
+<li>? km/h x 5 h = 200 km.</li>
+</ol>
+<p>If a scooter covers 200 km in 5 h what is it’s speed?</p>
+<p>Do you notice what happens to the units? The hr in km/h gets cancelled with the h in time leaving only the unit of distance km?</p>
+<p>Can you review the units of the multiplication and see that they work out to the right?</p>
+<p>Write multiplication (M) and two division (D) stories for each of the situations. Can you make some projects on the same?</p>
+<p>2) density (kg/m^3) x volume (m^3) = mass (kg): 7800 kg/m^3 x 2 m^3 = 15600 kg</p>
+<p>M: The density of iron is 7800 kg/m^3, what will be the mass (in kg) for the volume of a 2 m^3?</p>
+<p>D: The density of iron is 7800 kg/m^3, what is the volume (in m^3) for a mass of 15,600 kg?</p>
+<p>D: If the volume of 2 m^3 of iron has a mass of 15600 kg, what is the density?</p>
+<p>3) mass (kg) x acceleration (m/s^2) = force (kg m/s^2): 10 kg x 8 m/s^2 = 80 kg m/s^2</p>
+<p>M: What is the force (in kg m/s^2) that produces an acceleration of 8 m/s^2 on a 10 kg mass?</p>
+<p>D: When a force of 80 kg m/s^2 acts on a 10 kg mass what is the acceleration produced?</p>
+<p>D: A force of 80 kg m/s^2 produces an acceleration of 8 m/s^2 on an object. What is its mass?</p>
+<p>4) friction co-efficient x Fnorm (N) = friction force (N): 0.5 x 20 N = 10 N</p>
+<p>M: When an object with normal force 20 N object is dragged on wood with a friction coefficient of 0.5 what is the frictional force?</p>
+<p>D: The friction coefficient of wood is 0.5, if the frictional force on an object is 10 N what was it’s normal force (Fnorm in N)?</p>
+<p>D: An object with normal force of 20 N experiences a frictional force of 10 N on wood. What is the friction coefficient of wood?</p>
+<p>5) wavelength (m) x frequency (Hz,1/s) = wave speed (m/s): 18 m x 19 (1/s) = 342 m/s</p>
+<p>M: A sound wave with frequency of 19 Hz (1/s) has a wavelength of 18 m. What is the speed of sound?</p>
+<p>D: A sound wave with speed of 342 m/s has a frequency of 19 Hz. What is its wavelength?</p>
+<p>D: A sound wave with speed of 342 m/s has a wavelength of 18 m. What is its frequency?</p>
+<p>6) current (A) x time (h) = charge (Ah): 20 A x 10 h = 20 Ah</p>
+<p>M: A charged battery provides 20 A for 10 h. What was its charge in Ah?</p>
+<p>D: If a battery of charge 200 Ah gives 20 A of current how long in h will it last?</p>
+<p>D: If a battery of charge 200 Ah lasts for 10 h how much current was being used in A?</p>
+<p>7) voltage (V) x charge (Ah) = energy (VAh): 4 V x 5 Ah = 20 VAh</p>
+<p>M: A cellphone battery has a voltage of 4 V and a charge capacity of 5 Ah. What is its energy?</p>
+<p>D: The energy of a battery is 20 VAh, if the voltage is 4V what is its charge capacity in Ah?</p>
+<p>D: The energy of a battery is 20 VAh, if the charge capacity is 5 Ah what is it’s voltage?</p>
+<p>8) voltage (V) x current (A) = power (VA): 24 V x 1 A = 24 VA</p>
+<p>M: A superfan uses an internal voltage of 24 V and a current of 1 A. What is the power it uses?</p>
+<p>D: A superfan uses a power of 24 VA. If the internal voltage is 24V what is the current it takes?</p>
+<p>D: A superfan uses a power of 24 VA. If it takes 1 A of current what is its internal voltage?</p>
+<p>9) power (VA) x time (h) = energy (VAh): 24 VA x 8 h = 152 VAh</p>
+<p>M: A superfan uses the power of 24 VA. How much energy (in VAh) does it use in 8 h?</p>
+<p>D: A superfan takes a power of 24 VA in how much time (in h) will it use the energy of 152 VAh?</p>
+<p>D: A superfan uses 152 VAh in 8 h what is the power it takes in VA?</p>
+<p>10) current (A) x resistance (ohm, V/A)= voltage (V): 6 (ohm,V/A) x 2 A = 12 V</p>
+<p>M: A 6 ohm resistor takes 2 A of current. What is the voltage across the resistor?</p>
+<p>D: When 12 V is applied across a 6 ohm resistor, what is the current?</p>
+<p>D: When 12 V is applied across a resistor it gives a current of 2 A. What is the value of the resistor?</p>
+<p>Do you use units of Joule, Watt, Columb, ohm when you learned electronics? Does using the units above help make more sense instead of using the names of people as units?</p>
+
+
+</section>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/number-systems.html" class="pagination-link" aria-label="Number systems">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Number systems</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/squares-cubes-roots.html" class="pagination-link" aria-label="Squares, cubes and roots">
+        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Squares, cubes and roots</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
