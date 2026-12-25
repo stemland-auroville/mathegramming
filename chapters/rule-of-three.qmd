@@ -170,15 +170,25 @@ This ratio of ***known result*** is to ***known*** is called the **slope (m)** a
 
 Let's see a Snap! project on time, speed and distance.
 
-![](../images/rule-of-three/speed-graph-choose-speed.png){width="46%"}
+![](../images/rule-of-three/code-speed-graph-choose-speed.png){width="79%"}
 
-![](../images/rule-of-three/speed-graph-choose-time.png){width="43%"}
+![](../images/rule-of-three/speed-graph-choose-speed.png){width="58%"}
 
-In this project the user has to select the speed using the slider, then has to give the required time. Then it will demonstrate how fast the car will travel and then ask how far it has come. Then it will demonstrate a constant speed selected and how far the car will travel with each hour and show that this ratio is a straight line.
+![](../images/rule-of-three/code-speed-graph-distance-each-hour.png){width="78%"}
 
-![](../images/rule-of-three/speed-graph-60kmhr-5hr-question.png){width="48%"}![](../images/rule-of-three/speed-graph-60kmhr-2hr-question.png){width="47%"}
+![](../images/rule-of-three/speed-graph-distance-each-hour.png){width="58%"}
 
-When the correct distance is given, the car will move at the same time the line will also be drawn. If a direct proportion is plotted in a graph it will result in a linear graph (line). Then for different times, the user has to find the distance covered.
+The first graph is empty: time goes across and distance goes up. At a constant speed of 60 km/hr the car goes 60 km more with each hour, as the bars show. The tops of the bars lie on a straight line through (0,0).
+
+![](../images/rule-of-three/code-speed-graph-60kmhr-5hr-question.png){width="78%"}
+
+![](../images/rule-of-three/speed-graph-60kmhr-5hr-question.png){width="58%"}
+
+![](../images/rule-of-three/code-speed-graph-60kmhr-2hr-question.png){width="81%"}
+
+![](../images/rule-of-three/speed-graph-60kmhr-2hr-question.png){width="58%"}
+
+The known point is (1, 60). To find the distance in 5 hours, use the rule of three (1, 60, 5, ?) and extend the line. If a direct proportion is plotted in a graph it will result in a linear graph (line). For any other time, such as 2 hours, the distance can be read from the same line.
 
 ## Inverse proportion
 
@@ -216,34 +226,46 @@ $ichhaphala = \frac{pramanaphala \times pramana}{iccha}$
 
 Let's see a project on workers and days:
 
-![](../images/rule-of-three/workers-days-curve-rectangles-220.png){width="49%"}
+![](../images/rule-of-three/code-workers-days-curve-rectangles-220.png){width="81%"}
 
-If an inverse proportion is plotted on a graph, then for a point on the graph $(x,y)$will have a product $xy$ as constant i.e. the same area of the rectangle of a point is a constant. In the picture total work is 220 units, using factors of 220 the possible number of workers and whole days are listed on the right which is shown as a rectangle with one side as number of workers and other as number of days.
+![](../images/rule-of-three/workers-days-curve-rectangles-220.png){width="57%"}
 
-![](../images/rule-of-three/workers-days-question-5-workers.png){width="50%"}
+If an inverse proportion is plotted on a graph, then for a point on the graph $(x,y)$will have a product $xy$ as constant i.e. the same area of the rectangle of a point is a constant. In the picture total work is 220 units. Four pairs of workers and days are shown as rectangles, with one side as number of workers and the other as number of days: 5 x 44, 10 x 22, 20 x 11 and 44 x 5. Each rectangle has the area 220.
 
-Now, the user has to choose the number of days needed for a specific number of workers which is randomly selected from the list of factors of total work. As the mouse pointer moves the rectangle will rise.
+![](../images/rule-of-three/code-workers-days-question-5-workers.png){width="81%"}
 
-Also the variable 'y' will show the number of days the mouse pointer is at and 'workerdays' will show the totalwork for the current number of days.
+![](../images/rule-of-three/workers-days-question-5-workers.png){width="57%"}
 
-![](../images/rule-of-three/workers-days-answer-correct.png){width="49%"} ![](../images/rule-of-three/workers-days-enter-answer.png){width="47%"}
+For 5 workers, try a number of days and see whether the corner of the rectangle touches the curve. With 30 days the area is only 150, so the work is not finished. With 44 days the area is 220 and the corner is on the curve.
 
-![](../images/rule-of-three/code-draw-axes.png){width="55%"}
+The rule of three for inverse proportion gives the same answer from a known pair such as 10 workers and 22 days.
 
-![](../images/rule-of-three/axes-with-major-and-minor-steps.png){width="47%"}
+![](../images/rule-of-three/code-workers-days-answer-correct.png){width="81%"}
 
-The function draw axis and draw minor axis will draw the graph. The inputs are the coordinates of the origin, major steps and minor steps.
+![](../images/rule-of-three/workers-days-answer-correct.png){width="57%"}
 
-![](../images/rule-of-three/factors-of-12-list.png){width="18%"}
+![](../images/rule-of-three/code-workers-days-enter-answer.png){width="75%"}
 
-![](../images/rule-of-three/code-factors-of-12.png){width="27%"}
+![](../images/rule-of-three/workers-days-enter-answer.png){width="59%"}
 
-For any number, the function factors will generate all the factors of the number in a list 'factors'.
+![](../images/rule-of-three/code-axes-with-major-and-minor-steps.png){width="79%"}
 
-![](../images/rule-of-three/inverse-proportion-curve.png){width="46%"} ![](../images/rule-of-three/code-inverse-proportion-curve.png){width="53%"}
+![](../images/rule-of-three/axes-with-major-and-minor-steps.png){width="57%"}
 
-The function 'draw curve' will draw the curve using the factors of variable 'total work'. For different values of 'total work', the curve will be different.
+The plot block draws the axes. The x range and y range are typed as start, stop and step.
 
-![](../images/rule-of-three/code-workers-days-project.png){width="59%"}
+![](../images/rule-of-three/code-factors-of-12-list.png){width="74%"}
 
-This part of the program will draw the rectangle as the mouse pointer moves, taking the current position of the mouse pointer and scaling variable 'scale'.
+![](../images/rule-of-three/factors-of-12-list.png){width="69%"}
+
+For any number up to 100, show factors draws all the ways to make the number as a rectangle and reports the pairs as a list.
+
+![](../images/rule-of-three/code-inverse-proportion-curve.png){width="79%"}
+
+![](../images/rule-of-three/inverse-proportion-curve.png){width="57%"}
+
+Plotting these pairs gives the inverse proportion curve, here for a total of 12. For a different total the curve will be different.
+
+![](../images/rule-of-three/code-workers-days-project.png){width="79%"}
+
+plot trace lets you move along the curve with the mouse or the arrow keys and shows the workers and days at each point. Click to stop.
