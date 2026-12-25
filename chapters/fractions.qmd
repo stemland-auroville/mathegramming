@@ -1,0 +1,231 @@
+# Fractions
+
+### Fraction Types
+
+How do you think of fractions? As a part of a whole? If we take a simple story of 4 teas shared between 5 people (glasses)? We represent this as dividing a whole into 5 pieces and taking 4 of those pieces as a ratio between two quantities numerator:denominator represented by 4/5.
+
+The whole is represented by a fully filled circle or a square. Circles and squares are generally used for visualizing fractions as it\'s easy to see that something is missing in the whole.
+
+Fractions can also be looked at as a part of a group e.g. ⅓ of 15. In this case, we look at this fraction as 1 out of every 3. Since there are 5 threes in 15 we get 5. This makes fractions discrete i.e whole number. This can also be a convenient way to look at fractions in addition.
+
+#### Proper Fractions
+
+Taking the first story of 4 tea and 5 people. As what a person gets is less than a whole glass 4/5th of the glass, it is called a proper fraction.
+
+#### Improper and Mixed Fractions
+
+Remember there were gaps in the number line. Let's look at the numbers that fall in the gaps between integers on the number line.
+
+![](../images/fractions/fractions-01.png){width="24%"}
+
+Take a division story of 7 iddlies among 2 people, we know that the quotient is 3 and remainder 1 i.e. 3 wholes and 1 that needs to be divided by 2 or $3\frac{1}{2}\ .$ How have you been writing this?
+
+This is called a mixed fraction that has a whole number 3 as well as something that represents a part of the whole. The question $\frac{7}{2}$ is called an improper fraction and can be interpreted as 7 pieces of $\frac{1}{2}\ .$ [[Open in Polypad](https://polypad.amplify.com/p/3iN9ngwU6Crn4Q#fraction-circles)]{.content-visible when-format="html"}[![QR code: polypad.amplify.com](../images/fractions/fractions-02.png){width="15%"}]{.content-visible when-format="pdf"}
+
+Let's look at the visualization of what we saw above. Scan to explore the [project](https://polypad.amplify.com/p/3iN9ngwU6Crn4Q#fraction-circles).
+
+![](../images/fractions/fractions-03.png){width="100%"}
+
+Can you make projects of your own by playing with these? When converting an *improper fraction to a mixed fraction* we are only asking how many whole and what proper fraction is still left. This is the same as our regular division with clarity on how to write the results.
+
+Looking at $\frac{7}{2}$ as 7 pieces of ½ is a convenient way to be able to go from *mixed fractions to improper fractions*.
+
+![](../images/fractions/fractions-04.png){width="52%"}
+
+Let us take $2\frac{3}{4}$.
+
+The question we ask is how many $\frac{1}{4}$ pieces are there in 2 wholes. This gives us 8 pieces of $\frac{1}{4}$ or $\frac{8}{4}$.
+
+To this when we add the $\frac{3}{4}$ we already had to get $\frac{11}{4}$.
+
+A short cut for the *improper numerator is to multiply the denominator with the whole and add the numerator*. The *denominator* represents the *kind of piece and does not change*.
+
+Can you make a project with your own numbers in polypad to understand and practice this shortcut in polypad?
+
+We use mixed fractions when we want to understand the number. We use improper fractions when we want to do operations with them.
+
+Let us look at some of the modules in Snap that you can use to make projects using random numbers that you can also test for practice.
+
+The first module divides a circle into the denominator number of equal parts and colors the numerator number of parts of the fraction.
+
+![](../images/fractions/fractions-05.png){width="52%"}
+
+In snap, a block can be made in all the themes motion, looks, pen... So the color of the created blocks matches with the theme color. Here, the module **'Fraction\_'** takes numerator and denominator as the input and draws the fraction circle.
+
+Using the **'Fraction\_'** module, a block to draw the improper fraction is also developed.
+
+To draw a circle with a specified radius, divide into parts, as you see those information are hidden in the block definition to make it simple. Only using the 'go to block' and **'Fraction\_'** block we can draw and write the fraction.
+
+![](../images/fractions/fractions-06.png){width="55%"}
+
+![](../images/fractions/fractions-07.png){width="82%"}
+
+The module **'draw_fraction'** is the one that draws the circle, takes the radius and coordinates for the center of the circle, **'jump'** for lighter and thick shading and **'skip_piece'** is to where to start the shading as the inputs. This is simplified as **'Fraction\_'** radius is set 40 units as default, jump as 1 and skip_piece as 0. When the **'Fraction\_'** is used it takes the current coordinates as the center for the circle, that's why a 'go to' block is used before this.'**Write fraction**' takes the numerator and denominator as inputs and calculates the width of the numbers and writes it. This also needs a 'go to' block and 'point in direction 90' to have a neat writing. Scan for [project](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=draw%20polygon).
+
+![](../images/fractions/fractions-08.png){width="22%"} [[Open in Snap!](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=draw%20polygon)]{.content-visible when-format="html"}[![QR code: snap.berkeley.edu](../images/fractions/fractions-09.png){width="11%"}]{.content-visible when-format="pdf"}
+
+### Comparing Fractions
+
+We understand fractions better when we compare them. There are a few special cases.
+
+The first being that they have the **same denominator**. In this case of course the size of the piece is the same and the number that has more number of pieces is larger so the **larger numerator** is the larger number.
+
+When we have **same numerators** then the number of pieces are the same and the **smaller denominator** is the larger piece and that is bigger e.g. ¾ and ⅗ the smaller denominator ¾ is larger.
+
+![](../images/fractions/fractions-10.png){width="54%"} [[Open in Polypad](http://polypad.org/IwqSHoGnp6HDw)]{.content-visible when-format="html"}[![QR code: polypad.org](../images/fractions/fractions-11.png){width="14%"}]{.content-visible when-format="pdf"}
+
+When things are not as obvious e.g. 5/7 and ⅔
+
+In this case the pieces are not the same size and it is not as obvious to compare. If however we kept dividing each of the pieces in 2, 3, 4, etc till pieces are the same size we can compare. Scan the [project](http://polypad.org/IwqSHoGnp6HDw) for comparison.![](../images/fractions/fractions-12.png){width="53%"}
+
+With the 1/7 is divided into 3 pieces each then each piece is 1/21 size and the 5 pieces becomes 5x3=15 pieces of 1/21.
+
+Similarly ⅓ is divided into 7 pieces each then each piece is also 1/21 size and the 2 pieces becomes 2x7=14 pieces of 1/21.
+
+These are called equivalent fractions as the size gets smaller, but the number of pieces selected also increases leaving the fraction unchanged.
+
+Equivalent fractions are built into polypad, explore this and also explore with the Snap project with random fractions and their equivalent fractions. [Here is an example](https://snap.berkeley.edu/snap/snap.html#present:Username=sribhavania1&ProjectName=CompareFraction):
+
+![](../images/fractions/fractions-13.png){width="85%"} [[Open in Snap!](https://snap.berkeley.edu/snap/snap.html#present:Username=sribhavania1&ProjectName=CompareFraction)]{.content-visible when-format="html"}[![QR code: snap.berkeley.edu](../images/fractions/fractions-14.png){width="13%"}]{.content-visible when-format="pdf"}
+
+You can repeatedly copy the fractions and click on the split feature.
+
+This is of course the idea of finding the smallest denominator that is a multiple of both the denominators. This is referred to as the least common multiple (LCM) of the denominators. Invariably, this requires factorization and the need to know divisibility rules.
+
+### Snap projects with fractions
+
+What kind of projects or games can you create with the above module? Perhaps, use the two modules to compare fractions e.g. ask a question and demonstrate if ¼ or ⅕ is bigger? Or ask a player guess which of the two fractions is larger? Or demonstrate why fraction addition is not the sum of numerators and denominators and what such an operation means? How about multiplication of a fraction with a whole number?
+
+The circle visualization is often used for demonstrating various properties of fractions as well as fraction addition where we can see that when the denominators are the same the pieces are the same size and this is what allows us to add the numerators.
+
+## Fraction Multiplication
+
+Fraction multiplication is very easy as it is just the definition of fractions. Remember, when we ask a question what is half (½) of 11? It means multiplication of ½ with 11 or 11 pieces of ½ (11/2) you can also see this as division of 11 by 2 (11/2). The fraction itself conveys 1 out of every two. This could be wholes e.g. in 11 wholes we can take 10 wholes and take 1 out of every 2 to get 5 wholes. The 1 whole left needs to be divided into two pieces to give and additional ½. In total 5-½.
+
+With a whole number multiplied by a fraction doesn't this look very much like conversion of an improper fraction to a mixed fraction? It is, if the numerator of the fraction is 1.
+
+What if the numerator is not one e.g. in ⅔ the numerator is 2. What would be ⅔ of 12. This is 2 out of every 3. As there are 4 3s in 12 we get 2x4=8 i.e. 12\*⅔ = 8. This is same as multiplying 12 with 2 and dividing by 3 or 24 pieces of ⅓.
+
+Take the next few questions and see if you can visualize them in polypad.
+
+1.  Nila had 8 idlis. She gives half of the idlis to her best friend, Surya. How many idlis does Surya get?
+
+2.  Nila had 9 idlis and she shares ⅔ of it with her friends. What is the number of idlis her friends get?
+
+3.  A librarian is packing books into boxes. Each box can hold 12 books. She plans to fill only $\frac{2}{3}$ of each box to avoid overpacking. How many books will be in each partially filled box?
+
+4.  Sree picked 10 apples from her tree. She decides to give $\frac{3}{5}$ of the apples to her neighbour. How many apples did she give?
+
+5.  A group of friends ordered 4 pizzas. Each friend eats $\frac{5}{6}$​ of a pizza. How much pizza were eaten in total?
+
+What about fractions multiplied by fractions? We ask a similar question what is ¼ of ⅓? What is ¾ of ⅔?
+
+*Visualization using whole as circle*
+
+Here is a [project with the visualization](http://polypad.org/7VWMak2Xf8dp0Q) given below:
+
+1)  For $\frac{1}{3} \times \frac{1}{4}$ We can take a ⅓ and divide it into 4 pieces and select one of these pieces.
+
+2)  $\frac{2}{3} \times \frac{3}{4}$ each of the two ⅓ pieces is divided into 4 pieces and 3 of these 4 pieces are selected. This gives us 6 pieces of $\frac{1}{12}$ pieces which is then minimized to ½. Of course, we can also cancel common factors between numerators and denominators e.g. the 3 from ⅔ with 3 from ¾ . Similarly the common factor of 2 between numerator ⅔ and denominator ¾ , before multiplication.
+
+![](../images/fractions/fractions-15.png){width="84%"}
+
+------------------------------------------------------------------------
+
+Hence, the process of multiplication of fractions is that **the numerators (number of pieces selected) get multiplied to each other and the denominators (number of piece to divide) get multiplied to each other.**
+
+Additionally, **if there are common terms between numerator and denominator terms, we can reduce it to a minimum fraction before multiplication.** Identifying common factors using the divisibility rules and canceling them is generally the sort cut for the same. In the second example we could have reduced common terms 2 and 3 in numerator and denominators to directly be left with 1/2 .
+
+*Visualization using whole as squares*
+
+Multiplication was visualized as area of a rectangle this can be done even if one side or both numbers are fractions.
+
+1.  Emma has $\frac{4}{3}$​ of a cup of flour. She uses $\frac{1}{2}$ of it to make cookies. How much flour does she use?
+
+2.  Dhina runs $\frac{2}{3}$ of a mile in his morning jog. He runs $\frac{3}{4}$ of the same distance in the evening. How far does he run in the evening?
+
+3.  Srija and her brother eat $\frac{3}{5}$ of a pie. Her younger brother eats $\frac{2}{3}$ of that portion. How much of the pie does her brother eat?
+
+4.  Ethan's garden covers $\frac{3}{8}$​ of an acre, and he plants tomatoes on $\frac{2}{5}$​ of the garden. How much of the acre is used for tomatoes?
+
+5.  What is the perimeter of a circle ($2\pi r$) with r as 14 cm and $\pi = \ 22/7$?
+
+Remembering that multiplication is area we can see that even if the pieces are fractional we can use the area to understand multiplication with the two sides of the rectangle representing the numbers including fraction. Take the example of a number 11 multiplied by ½.
+
+![](../images/fractions/fractions-16.png){width="100%"}
+
+As can be seen the result of multiplying 11 by a ½ are 11 pieces of ½ =11/2 =5-½. You can explore other fraction to whole number multiplication in [this project](https://polypad.amplify.com/p/8Qw0dvee6x4T8Q#solids). [[Open in Polypad](https://polypad.amplify.com/p/8Qw0dvee6x4T8Q#solids)]{.content-visible when-format="html"}[![QR code: polypad.amplify.com](../images/fractions/fractions-17.png){width="12%"}]{.content-visible when-format="pdf"}
+
+**Square visualization**
+
+When multiplying fraction by fraction with area method we can use the area method. Let's look at the visualization of fraction multiplication with squares. We have created this module in Snap. This module is not automatically available in polypad, but you can create it by hand in polypad as in [this project.](https://polypad.amplify.com/p/YGllnLccZgwgw)
+
+[[Open in Polypad](https://polypad.amplify.com/p/YGllnLccZgwgw)]{.content-visible when-format="html"}[![QR code: polypad.amplify.com](../images/fractions/fractions-18.png){width="12%"}]{.content-visible when-format="pdf"}
+
+In the square visualization of a fraction module, a square is divided into equal parts corresponding to the denominator, and numerator number of parts that are shaded. The other two inputs x, y represent the left top point of the square.
+
+![](../images/fractions/fractions-19.png){width="30%"}
+
+![](../images/fractions/fractions-20.png){width="63%"}
+
+Two modules are available to either divide the square horizontally or vertically.
+
+The square visualization has one distinct advantage over the circle visualization when it comes to showing multiplication visually as area.
+
+Let's take an example of multiplication $\frac{3}{5}$ with $\frac{2}{5}$ . To represent the fraction$\frac{3}{5}$, the square is divided into 5 parts horizontally, and 3 of them are coloured. This can be done using the "fraction" block by denoting 'h' or 'v' in the last input. Similarly, the fraction $\frac{2}{5}$is represented by dividing the square horizontally with 5 parts. The overlapping area represents their product.
+
+![](../images/fractions/fractions-21.png){width="23%"}
+
+![](../images/fractions/fractions-22.png){width="74%"}
+
+To calculate the product of the two fractions 3/5 and 2/5, we overlap the two squares together. The overlapping area of both colors in the squares is 6 and the total number pat=rtions are 25. Therefore,the answer is 6/25. [[Open in Snap!](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=_fraction%20multiplication%2dmodule)]{.content-visible when-format="html"}[![QR code: snap.berkeley.edu](../images/fractions/fractions-23.png){width="12%"}]{.content-visible when-format="pdf"}
+
+Scan for the [project](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=_fraction%20multiplication%2dmodule).
+
+## Fraction division
+
+### Direct method
+
+When we divide 4 by 2 we ask - how many 2s are there in 4? We ask the same question when we divide a number with a fraction e.g. 4 by ⅓ . We are asking how many ⅓ are there in 4 e.g. how many ⅓ kg packets can you make out of 4 kg? We know we can make three ⅓ kg packets from 1 kg, so from 4kg we get 4\*3=12 packets. [[Open in Polypad](http://polypad.org/cEOJmjDqTZO2jw)]{.content-visible when-format="html"}[![QR code: polypad.org](../images/fractions/fractions-24.png){width="13%"}]{.content-visible when-format="pdf"}
+
+Scan for the [project](http://polypad.org/cEOJmjDqTZO2jw).
+
+![](../images/fractions/fractions-25.png){width="100%"}
+
+You an observe the 12 pieces of ⅓ in the 4 wholes.
+
+Essentially, the **denominator multiplies the given number to give number of pieces.**
+
+How about if we divide 4 by ⅔ . How many ⅔ are there in 4? As ⅔ is 2 pieces of ⅓, we can first find out how many ⅓ are there and then take them 2 at a time. We know there are twelve ⅓ pieces taken two at a time is dividing by 2. This is 12/2 = 6.
+
+Essentially, the **numerator divides the number of pieces found to give number of sets.**
+
+![](../images/fractions/fractions-26.png){width="100%"}
+
+You can observe that there are 6 colors representing sets of 2 pieces each.
+
+I hope the visualization helps you understand why division with fraction is like multiplying with its reciprocal.
+
+$$\frac{1}{2} \div \frac{1}{6} = \frac{1}{2} \times \frac{6}{1} = 3$$
+
+In the fraction division above we see that there are 6x ⅙ pieces in a whole. In ½ of the whole I need to multiply the result with ½ which gives 3. Hence, the reciprocal of the dividing fraction is multiplied by the fraction it is dividing.
+
+### Idli plate model
+
+In the idli plate model we look at how many idlis are to be put in how many plates. The division question is how many idlis are there in one plate. For example when I divide 4 by 2. I am dividing 4 idlis into 2 plates and asking the question, how much is there in each plate. How that does translate to a fraction division?
+
+If I ask what is ½ divided by ¼ then in ¼ of a plate I am putting ½ an idli so in a full plate I put ½\*4=2 idlis.
+
+Let us use a non-zero numerator to divide and see what happens. For example, what does ¾ divided by ⅘ mean. It means if ¾ th of a idli is distributed on ⅘ th of a plate. The question as before is how much idli will be there on the whole plate? Obviously it will be more than ¾ th as we need to fill the last ⅕ th piece.
+
+For this visualization we can use both squares and circle representations. We divide the circle into 5 pieces and shade 4 parts this gives us ⅘., I need 3/4 placed into these four parts, hence each part will have 3/16. The whole has 5 parts and hence 5 \* 3/16 is 15/16. We show that fraction 3/16 using the squares in each part of the circle.
+
+> ![](../images/fractions/fractions-27.png){width="34%"}![](../images/fractions/fractions-28.png){width="31%"}
+
+In the above pictures, the first picture shows the 4/5 fraction, so each part is 3/16 when we divide 3/4 by 4, which is represented by the square in each part of the circle. Then the pieces will be combined together to give 15/16. We can also understand that this is why we divide the first fraction by the numerator of the second fraction and multiply the result by the denominator of the second in fraction.
+
+[[Open in Snap!](https://snap.berkeley.edu/project?username=atchudhan17&projectname=fraction%20by%20fraction%20)]{.content-visible when-format="html"}[![QR code: snap.berkeley.edu](../images/fractions/fractions-29.png){width="12%"}]{.content-visible when-format="pdf"}
+
+How would you make the above project and take it to completion?
+
+Scan to see module and [project](https://snap.berkeley.edu/project?username=atchudhan17&projectname=fraction%20by%20fraction%20).

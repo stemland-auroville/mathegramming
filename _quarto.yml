@@ -1,0 +1,45 @@
+project:
+  type: book
+  render:
+    - "*.qmd"
+
+book:
+  title: "Mathegramming"
+  subtitle: "Mathematics with Visual Programming. Book 1: The Book of Numbers"
+  author:
+    - name: "Dr. Sanjeev Ranganathan"
+      affiliation: "C3STREAM Land (formerly STEM Land), Auroville"
+      affiliation-url: "https://c3streamland.com"
+  chapters:
+    - index.qmd
+    - part: "Getting started"
+      chapters:
+        - chapters/what-when-why-how.qmd
+        - chapters/snap-and-modules.qmd
+    - part: "Whole numbers"
+      chapters:
+        - chapters/number-systems.qmd
+        - chapters/four-operations.qmd
+        - chapters/squares-cubes-roots.qmd
+        - chapters/integers.qmd
+    - part: "Parts of a whole"
+      chapters:
+        - chapters/fractions.qmd
+        - chapters/divisibility-lcm-gcd.qmd
+        - chapters/decimals.qmd
+    - part: "Relationships"
+      chapters:
+        - chapters/rule-of-three.qmd
+        - chapters/percentage-interest.qmd
+    - part: "Beyond fractions"
+      chapters:
+        - chapters/surds.qmd
+    - chapters/project-index.qmd
+    - chapters/glossary.qmd
+    - references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme: cosmo

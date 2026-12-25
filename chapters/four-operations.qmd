@@ -1,0 +1,475 @@
+# The four operations
+
+## Efficient arithmetic with decimals
+
+In the Indian system you straight away start with place value e.g. Aryabhata's Ganita 2 listed
+
+![](../images/four-operations/four-operations-01.png){width="71%"}
+
+![](../images/four-operations/four-operations-02.png){width="71%"}
+
+In this system a new symbol did not need to be invented to make a large number simply a digit could be added. This continues to be the number system we use now. The purpose of large numbers was only partly to get large numbers e.g. your birthday in Ahargan, but also to get very accurate small numbers when these numbers are used as a denominator. Ahargan is just counting the number of days since the Kali yuga a certain alignment of stars, called in the Mayan civilization as Epoch (approximately -3110 CE). How many approximate days do you think would have passed since -3110 CE?
+
+There were eight basic operations that every child was expected to know: addition, subtraction, multiplication, division, square, square-root, cube, cube-root. Let's review these
+
+### Addition
+
+*In the decimal system why do you add from right to left?*
+
+When you bundle 10 ones you get a ten, if you bundle 10 tens you get a hundred and so on. When you add right to left you can account for the bundling as you add. You may call the bundling "carry" i.e. you carry the bundling into the next significant digit. This makes the addition efficient as only one round of additions is required.
+
+However, if you add from *left to right* you will need to add these carries again, but, it is not wrong. In fact, when need a **quick estimate** this is how people add. Take 664+373=1037. If you wanted to get a quick estimate of the result you see that the result is \> 600+300=900, then the next step gets you 60+70=130 so 1030 so far and then 4+3=7 so 1037. Each step lets you reduce the error, but you start with closer to the result rather than further from it. Have you ever used estimates to check if any big errors may have been made?
+
+Quickly check if the any of the following are very wrong:
+
+3278+4829=7107
+
+4398+ 332=4730
+
+2389+6734=7123
+
+5589+3663=9252
+
+2345+3456=5801
+
+Which ones did you need to add fully to find that there is an error?
+
+Get estimates for:
+
+8352334+3423425=
+
+5434523+2342342=
+
+345345+2325256=
+
+You can create projects for addition of two numbers showing the bundling process to a higher digit for the first few place values. The visualization should help you generalize the logic of bundling any digit and moving to the next higher place value digit.
+
+### Subtraction
+
+When subtracting too we subtract right to left. This is to ensure that if we didn't have enough we will be able to unbundle as we go along. You might be calling this borrow.
+
+Are you able to do subtraction in your mind when there is unbundling involved?
+
+How do you do 73 - 57? Do you think of the first number as 60+13 and subtract 50+7 get 10+6=16?
+
+Another way is to round 57 to the higher 10s i.e. 60 subtract this and later add 3 to the result. When you subtract 60 from 73 to get 13, adding 3 gives 16. Use the method you find easier and faster when doing mental math.
+
+You can create projects for subtraction of two numbers showing the unbundling process to a lower digit if you like. You can only visualize a few digits, but it should help you generalize that in any place value one digit from the higher place value will give 10 of the current.
+
+### Multiplication 
+
+You were probably given this definition in class of multiplication, "A mathematical operation that indicates how many times a number is added to itself", but in that case 1x0 is one added to itself 0 times gives 1 not 0 and 1x1 is one added to itself 1 time 1+1 = 2.
+
+India had zero which was the additive identity i.e. zero added to any number does not change the number.
+
+The definition of multiplication of two numbers is **adding the first number to zero the second number of times**. In 3 x 5 the first number (3) is to be added to 0 the second number (5) of times
+
+I.e. 3 x 5 = 0 + 3 + 3 + 3 + 3 + 3 = 15
+
+Now,
+
+1x0 = 0 + 0 = 0 and
+
+1x1 = 0 + 1 = 1
+
+Of course, as adding 0 does not change the number even though we now have 0 the result does not change in other cases. However, getting the fundamental definition right will help when we deal with integers.
+
+Another way to look at multiplication is the area of a rectangle with the two sides given by the two numbers. This also allows us to see that multiplication is commutative (order of multiplication does not matter).
+
+### Multiplication by 10
+
+The decimal system allows for efficient calculations including large numbers and multiplication of numbers. Of course, since the system is decimal i.e. sets of 10, multiplication with 10s is trivial. If we multiply a number with 10 the ones become 10s, 10s become 100s, 100s become 1000s and so on. [[Open in Polypad](http://polypad.org/OXaXDkDIeAXqg)]{.content-visible when-format="html"}[![QR code: polypad.org](../images/four-operations/four-operations-03.png){width="12%"}]{.content-visible when-format="pdf"}![](../images/four-operations/four-operations-04.png){width="49%"}
+
+Take the example of 432x10
+
+2-\>20, 30-\>300, 400-\>4000. Resulting in 4320.
+
+Here, scan for the [project](http://polypad.org/OXaXDkDIeAXqg).
+
+How do you multiply by 10? Do you just put a zero at the end of the number you already have? Or do you put a whole row of zeros and then move to the next digit when they multiply a number with zeros at the end?
+
+What about when you multiply numbers that have trailing zeros (zeros at the end). You only need to multiply the non zero numbers and add the number of trailing zeros at the end. Take
+
+220x30 and you only need to multiply 22 with 3 =66 and add two zeros to the end 6600.
+
+Can you see that this works because with each x10 the ones-\>tens, tens-\>hundreds, etc?
+
+**Do: Can you create 20 such questions and work them out in your mind?**
+
+\
+
+![](../images/four-operations/four-operations-05.png){width="70%"}
+
+If you do not use this you yet should make your own projects to convince yourself of these. Explore the numbers section of polypad and create your own number and your own visualization for multiplying by 10.
+
+### Two-digit multiplication
+
+Multiplication can be visualized as the area of a rectangle with the two sides corresponding to the two numbers being multiplies. Let's also explore two-digit multiplication, say 23x46.
+
+As shown in the picture below the scale is put in the top (23) and left (46). The area of the rectangle within in the product. This corresponds to the tensxtens=hundreds, tensxones=tens, onesxones=ones. The hundreds are shown in green, the tens in blue and the ones in orange.
+
+This pattern is quite useful and will be used again and again in the future (in algebra, decimals, etc).
+
+![](../images/four-operations/four-operations-06.png){width="81%"}
+
+This also shows us why we start from the one's multiplication carrying it over to be added to the tens place giving the 138 in the first row. The second row is the multiplication of the 40 with the 23 which is why it has a 0 in the ones place as talked about before and finally all the numbers are added together. [[Open in Polypad](https://polypad.amplify.com/p/rYzam9saESAI4Q)]{.content-visible when-format="html"}[![QR code: polypad.amplify.com](../images/four-operations/four-operations-07.png){width="10%"}]{.content-visible when-format="pdf"}
+
+Scan for the [project](https://polypad.amplify.com/p/rYzam9saESAI4Q).
+
+*Bounds for 2 digit multiplication*
+
+While multiplying right to left is efficient (as it takes care of the bundling/carry) to multiply and get the exact result, if all you wanted was an approximation of the numbers to check if your answer makes sense, you can round numbers say to the closest 10. If both numbers are rounded lower then it will be a lower bound i.e. the green hundreds in the picture and the result is more than it. This may be enough for numbers that have units place as 1 or 2. If both are rounded higher then it will be an upper bound e.g. for numbers that have their units place 8,9.
+
+#### Approximate values for 2 digit multiplication
+
+![](../images/four-operations/four-operations-08.png){width="39%"}
+
+If you prefer to round to get close to the number. This can be done by rounding one number up and rounding the other down (**round up and down**) to the closest 10 e.g.
+
+23x46 \~ 20x50 =1000 (actual 1058)
+
+47x63 \~ 50x60 =3000 (actual 2961)
+
+What you are doing here is attempting to get a sense of the area by increasing one side to it's next 10 and decreasing the other side to its previous 10.
+
+You can guess that this works especially well when one of the units is closer to 9 and the other is closer to 1.
+
+But how do we do a rounding up and down when the units in both numbers is \< 5 or both \> 5 in this case we may get large errors e.g. What about 27x56. In these cases you can round the smaller number to the closest 10 and round the bigger number in the other direction 30x50=1500 (actual 1512).
+
+Why does this work? Is it always close?
+
+22x33\~20x40=800
+
+When you are thinking about these ideas and coming up with your own logic and what you will do in different situations is actually maths.
+
+22x33\~25x30
+
+39x97\~40x90
+
+As you need to to up and down to be close to the result the last one will have a big error.
+
+How would these ideas change if could round numbers to the nearest 5. Can we get more accurate results.
+
+39x97\~ 40x95=3800 (actual 3783)
+
+27x56 \~ 25x60=1500 (actual 1512)
+
+22x33 \~ 20x35=700 (actual 726)
+
+Here is a shortcut, when multiplying to a number ending with 5
+
+e.g. 40x95 where you multiply 4x95 you can add the product of 4x9 with half of 4 i.e. add the product of the tens digits with half of the number without the 5. In this case 4x9+4/2=38 and then add two zeros so 40x95=3800.
+
+In case of the odd number you can remove 1 from it before dividing by 2 e.g. 90x55 you can do 9x5+(9-1)/2 = (45+4) and add 50 at the end.
+
+We can see why this works from the example below
+
+26x67\~25x70=1750 (actual 1742)
+
+![](../images/four-operations/four-operations-09.png){width="96%"} [[Open in Polypad](http://polypad.org/BUOw5iUSUMK1Sw)]{.content-visible when-format="html"}[![QR code: polypad.org](../images/four-operations/four-operations-10.png){width="11%"}]{.content-visible when-format="pdf"}
+
+Scan for the [project](http://polypad.org/BUOw5iUSUMK1Sw).
+
+To reduce error we can make the smaller of the two numbers in the above case 26 more accurate than 67. As the ones gets multiplied by the other numbers 10s it reduces the error.
+
+#### Multiplication with numbers both ending with 5
+
+If both the numbers are ending with 5 then you can use a shortcut from 'Vedic' mathematics for multiplying numbers ending with 5. In this we use both the *product* and *sum* of the tens . If the *sum* is even then the number ends with 25, else the number ends with 75. We take the *sum* and https://www.auraauro.com/learn-snap/make it even (reduce 1 if odd) and divide by 2 to get *sum/2*. We add this *sum/2* to the *product* to get the first 2 digits.
+
+Shortcuts give speed, but if you don't understand how they work then they also become magic and take power away from you additionally you do not understand where it works and where it doesn't. What is the logic for the algorithm above? Let's take a couple of examples to understand it.
+
+![](../images/four-operations/four-operations-11.png){width="100%"}
+
+Do you see that the *sum* shows the number of 50s. If the number of 50s is add e.g. 2+3=5 then 4 of the 50s can be combined to give 4/2=2 hundreds. One 50 is added to the 25 to give 75 in the ones and tens place.
+
+Can you make estimates of the following numbers? How close did you get?
+
+33x46\~35x45 =1575 (actual 1518)
+
+56x44\~55x45= 2475 (actual 2464)
+
+24x86\~25x85= 2125 (actual 2064)
+
+You can of course make the calculations faster by noticing that if the tens in both numbers and even or odd you get the last two digits as 25 otherwise you get 75. In the above examples with 35x45 one number is odd and the other even so 75, in 25x85 both are even so 25, etc.
+
+You would also have noticed that adding two numbers (removing 1 if *sum* is odd) and dividing by 2 is the same as finding the number in the middle of the two (removing 1 from the odd number):
+
+In 35x45 the *sum/2 (average)* will be the number between 2 and 4 which is 3.
+
+In 56x45 the *sum/2 (average)* will be the number between 4 and 4 which is 4.
+
+In 25x85 the *sum/2 (average)* will be the number between 2 and 8 which is 5.
+
+Doing this first and keeping the single digit in mind and then doing the multiplication can allow you do to this calculation in your mind faster.
+
+Is it always good to approximate to the closest 5? Take different cases and get estimates to compare which estimates are the best. Many times it can help like the examples given before.
+
+However, did you find examples that rounding to the nearest 5s doesn't always give the closest solution? Can you predict when this will not work well with the images we have been looking at? This abstraction and analysis is higher order use of maths.
+
+#### Errors in approximation and 'the better approximation'
+
+Let's take 43x76 and take 3 of its approximations
+
+a)  40x80 = 3200
+
+b)  45x75 = 3375
+
+c)  45x70 = 3150
+
+The actual product is 3268 and the closest approximation is a) and not b) why? Let's look at the errors from the ideal multiplications:
+
+a)  40x80 = 3200. When we round to 40 we are ignoring the 10s that come with 40 and added some 10s to 70. How many? For 40: -3x7=-21 tens, For 80: 4x4=16 tens.
+
+> Total error = -3 x 7 + 4 x 4=-5 tens. See if you can understand this carefully and follow what is being done for the next two numbers.
+
+b)  45x75 Total error is +2\*7-1\*4=+10 tens
+
+c)  45\*70 Total error is +2\*7-6\*4=-10 tens
+
+![](../images/four-operations/four-operations-12.png){width="83%"}
+
+Scan for the [project](http://polypad.org/0tqjOdzN3jUNA). [[Open in Polypad](http://polypad.org/0tqjOdzN3jUNA)]{.content-visible when-format="html"}[![QR code: polypad.org](../images/four-operations/four-operations-13.png){width="9%"}]{.content-visible when-format="pdf"}
+
+If you want to get a ballpark (approximate) number then all are ok. If you want to get an accurate number you need to be aware of the cross product error as suggested before make the smaller number more accurate and move the other number in the opposite direction much more.
+
+Another example, what is a good estimate for 37x88?
+
+Is 35x90=3150 the best estimate? No, 37 is going down -2, 88 is only go up by +2 the result will be more negative (-2x8+2x3=-10).
+
+A better estimate is 40x80=3200 , 37 goes up by +3 and 88 goes down by -8 (error 3x8-8x3). Indeed the actual result is 3256.
+
+*Projects with Snap*
+
+As promised we have modules for numbers and multiplication with Snap as well. A programming language helps generalize the specific examples we worked with using Polypad above.
+
+![](../images/four-operations/four-operations-14.png){width="60%"}
+
+There is a function called '**number-grid**' in snap that takes input as two numbers to draw the grid for the visualization. The '**number-grid**' block will be found in the variables section.
+
+![](../images/four-operations/four-operations-15.png){width="24%"}
+
+Using the write block in the "pen", numbers and letters can be written.
+
+![](../images/four-operations/four-operations-16.png){width="54%"}
+
+To draw the number grids and write the numbers, you need to arrange the blocks of the number grid and write blocks. Also, the sense of where the sprite will be.
+
+![](../images/four-operations/four-operations-17.png){width="21%"}
+
+This will give the current coordinates of the sprite, even when we drag the sprite by mouse.
+
+Scan for the [project](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=number%20grid) [[Open in Snap!](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=number%20grid)]{.content-visible when-format="html"}[![QR code: snap.berkeley.edu](../images/four-operations/four-operations-18.png){width="12%"}]{.content-visible when-format="pdf"}
+
+### Roman numeral multiplication
+
+Let's pause and check on our Roman friends to compare how they did multiplication. It is said that the Romans accidentally found an algorithmic way of doing multiplication as a table (which they didn't understand as it implicitly used place value with binary).
+
+They halved one number repeatedly while doubling the other. Then deleted all the rows that are even in the first column and added all the rows that were odd in the first column. Lets see this with an example of 333x10=3330
+
++-----------------------------------+-----------------------------------+
+| CCCXXXIII (333)                   | X (10)                            |
++-----------------------------------+-----------------------------------+
+| ~~CLXVI (166)~~                   | ~~XX (20)~~                       |
++-----------------------------------+-----------------------------------+
+| LXXXIII (83)                      | XL (40)                           |
++-----------------------------------+-----------------------------------+
+| XLI (41)                          | LXXX (80)                         |
++-----------------------------------+-----------------------------------+
+| ~~XX (20)~~                       | ~~CLX (160)~~                     |
++-----------------------------------+-----------------------------------+
+| ~~X (10)~~                        | ~~CCCXX (320)~~                   |
++-----------------------------------+-----------------------------------+
+| V (5)                             | DCXL (640)                        |
++-----------------------------------+-----------------------------------+
+| ~~II (2)~~                        | ~~MCCLXXX (1280)~~                |
++-----------------------------------+-----------------------------------+
+| I (1)                             | MMDLX (2560)                      |
++-----------------------------------+-----------------------------------+
+
+And adding the right side of all the rows that have the left side as odd i.e.
+
+MMDLX+DCXL+LXXX+XL+X = MMMCCCXXX
+
+2560 +640 +80 +40+10 = 3330
+
+Since the first number is divided repeatedly we will get a smaller table is if we switch 10 as the first number and 333 as the second i.e. use 10x333.
+
++-----------------------------------+-----------------------------------+
+| ~~X (10)~~                        | ~~CCCXXXIII (333)~~               |
++-----------------------------------+-----------------------------------+
+| V (5)                             | DCLXVI (666)                      |
++-----------------------------------+-----------------------------------+
+| ~~II (2)~~                        | ~~MCCCXXXII (1332)~~              |
++-----------------------------------+-----------------------------------+
+| I (1)                             | MMDCLXIV (2664)                   |
++-----------------------------------+-----------------------------------+
+
+And adding all the rows that have the first number as odd i.e.
+
+MMDCLXIV+DCLXVI = MMCCCXXX
+
+2664 +666 = 3330
+
+Multiply 65x53=3445 and compare the efficiency of multiplication between Roman numerals and the Indian decimal system. The **romanMultiTable** is a command block that uses the **romanMulti** (reporter that returns a table with decimal numbers shown below in brackets) and **deci2roman** (reporter that converts it into roman numerals) and creates a table of roman numeral multiplications. Here is an example [snap project](https://snap.berkeley.edu/project?username=atchudhan17&projectname=romanMultiplication) that does the multiplication in roman numerals for you.
+
+![](../images/four-operations/four-operations-19.png){width="59%"}![](../images/four-operations/four-operations-20.png){width="59%"}
+
+How would you do division with the Roman numerals? Don't worry, Romans didn't know how to do it either. Without division how would you do fractions or decimals? Yes, Romans didn't have a good grasp of fractions (other than twelfths for currency). In roman numerals how would you write the value of $\pi$ or $\sqrt{2}$?
+
+Let's get back to the Indian decimal system.
+
+### Division
+
+Division is the complement of multiplication. We looked at multiplication as the area of a rectangle given the rows and columns (or length and breath). In division we are give the area and the row and we find out how many columns are there. Alternatively, we are given the area and columns and we look for the number or rows. The place value system makes division very efficient as well.
+
+The division of numbers may not always give a whole number. In the process of division e.g. dividing by a single digit number, one of the issues I have observed is that at times some children miss the place value of the digit being divided. There are also some simple shortcuts and understanding of divisibility rules that children miss. Let's look at some of these.
+
+Long division and retaining the place value of the digits. Take a simple example:
+
+![](../images/four-operations/four-operations-21.png){width="17%"}
+
+The process of long division looks at one digit at a time and reviews if there are enough of a digit in a place value to give an equal number and what is left.
+
+When, 1210 being divided by 2 there are not enough thousands and 1 thousand remaining is converted into 10 hundreds along with the 2 hundreds available in the original number this becomes 12 hundreds.
+
+These 12 hundreds are shared among two people with 6 hundreds each. There are no hundreds remaining to combine with the tens and there is only 1 ten.
+
+In the tens place again this 1 ten cannot be divided into two people and the tens place is 0. This 0 in the tens place is missed by some children because they are unable to keep track of the place value.
+
+Then this 1 ten becomes 10 ones, which is equally divided into 5 ones each.
+
+As the leading 0 does not change the number it is dropped and many children know they can take two digits instead of 1 when they start the division process, but many did not know why.
+
+The essence is to *retain* the place value during division. Of course, for a divide by 2, you don't need long division.
+
+You can directly divide in place and write each digit on top of the corresponding digit.![](../images/four-operations/four-operations-22.png){width="25%"}
+
+12 hundreds gives 6 hundreds.
+
+1 ten gives no tens and is unbundled and becomes 10 ones.
+
+10 ones give 5 ones each.\
+\
+Can you do inplace division with numbers in the tables from 1-10? If not, can you see where you are confused and what project you can make in polypad to help you remove the confusion? Here is a project link to long division in snap that can help you practice with zeros present in the number. [[Open in Snap!](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=long%20division%20%281%29)]{.content-visible when-format="html"}[![QR code: snap.berkeley.edu](../images/four-operations/four-operations-23.png){width="14%"}]{.content-visible when-format="pdf"}
+
+[Link](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=long%20division%20%281%29) for long division project or Scan
+
+#### Multiplication and its two division stories
+
+Indeed it is useful to note that every multiplication story has two division stories. Multiplication and its two division stories are used in most topics you learn in physics in school. Take a few:
+
+1)  Speed (km/h) x time (h) = distance (km)
+
+2)  density (kg/m\^3) x volume (m\^3) = mass (kg)
+
+3)  mass (kg) x acceleration (m/s\^2) = force (kg m/s\^2)
+
+4)  friction co-efficient x Fnorm (N) = friction force (N)
+
+5)  wavelength (m) x frequency (Hz,1/s) = wave speed (m/s)
+
+6)  current (A) x time (h) = charge (Ah)
+
+7)  voltage (V) x charge (Ah) = energy (VAh)
+
+8)  voltage (V) x current (A) = power (VA)
+
+9)  power (VA) x time (h) = energy (VAh)
+
+10) current (A) x resistance (ohm, V/A)= voltage (V)
+
+&nbsp;
+
+1)  Speed (km/h) x time (h) = distance (km): 40 km/h x 5 h = 200 km
+
+Multiplication (M): 40 km/h x 5 h = ? km. If a scooter is traveling at 40 km/h, how much distance does it cover in 5 hours.
+
+There are two hidden division (D) stories in this multiplication story:
+
+a)  40 km/h x ? h = 200 km.
+
+How much time does it take for a scooter traveling at 40 km/h to cover 200 km?
+
+b)  ? km/h x 5 h = 200 km.
+
+If a scooter covers 200 km in 5 h what is it's speed?
+
+Do you notice what happens to the units? The hr in km/h gets cancelled with the h in time leaving only the unit of distance km?
+
+Can you review the units of the multiplication and see that they work out to the right?
+
+Write multiplication (M) and two division (D) stories for each of the situations. Can you make some projects on the same?
+
+2\) density (kg/m\^3) x volume (m\^3) = mass (kg): 7800 kg/m\^3 x 2 m\^3 = 15600 kg
+
+M: The density of iron is 7800 kg/m\^3, what will be the mass (in kg) for the volume of a 2 m\^3?
+
+D: The density of iron is 7800 kg/m\^3, what is the volume (in m\^3) for a mass of 15,600 kg?
+
+D: If the volume of 2 m\^3 of iron has a mass of 15600 kg, what is the density?
+
+3\) mass (kg) x acceleration (m/s\^2) = force (kg m/s\^2): 10 kg x 8 m/s\^2 = 80 kg m/s\^2
+
+M: What is the force (in kg m/s\^2) that produces an acceleration of 8 m/s\^2 on a 10 kg mass?
+
+D: When a force of 80 kg m/s\^2 acts on a 10 kg mass what is the acceleration produced?
+
+D: A force of 80 kg m/s\^2 produces an acceleration of 8 m/s\^2 on an object. What is its mass?
+
+4\) friction co-efficient x Fnorm (N) = friction force (N): 0.5 x 20 N = 10 N
+
+M: When an object with normal force 20 N object is dragged on wood with a friction coefficient of 0.5 what is the frictional force?
+
+D: The friction coefficient of wood is 0.5, if the frictional force on an object is 10 N what was it's normal force (Fnorm in N)?
+
+D: An object with normal force of 20 N experiences a frictional force of 10 N on wood. What is the friction coefficient of wood?
+
+5\) wavelength (m) x frequency (Hz,1/s) = wave speed (m/s): 18 m x 19 (1/s) = 342 m/s
+
+M: A sound wave with frequency of 19 Hz (1/s) has a wavelength of 18 m. What is the speed of sound?
+
+D: A sound wave with speed of 342 m/s has a frequency of 19 Hz. What is its wavelength?
+
+D: A sound wave with speed of 342 m/s has a wavelength of 18 m. What is its frequency?
+
+6\) current (A) x time (h) = charge (Ah): 20 A x 10 h = 20 Ah
+
+M: A charged battery provides 20 A for 10 h. What was its charge in Ah?
+
+D: If a battery of charge 200 Ah gives 20 A of current how long in h will it last?
+
+D: If a battery of charge 200 Ah lasts for 10 h how much current was being used in A?
+
+7\) voltage (V) x charge (Ah) = energy (VAh): 4 V x 5 Ah = 20 VAh
+
+M: A cellphone battery has a voltage of 4 V and a charge capacity of 5 Ah. What is its energy?
+
+D: The energy of a battery is 20 VAh, if the voltage is 4V what is its charge capacity in Ah?
+
+D: The energy of a battery is 20 VAh, if the charge capacity is 5 Ah what is it's voltage?
+
+8\) voltage (V) x current (A) = power (VA): 24 V x 1 A = 24 VA
+
+M: A superfan uses an internal voltage of 24 V and a current of 1 A. What is the power it uses?
+
+D: A superfan uses a power of 24 VA. If the internal voltage is 24V what is the current it takes?
+
+D: A superfan uses a power of 24 VA. If it takes 1 A of current what is its internal voltage?
+
+9\) power (VA) x time (h) = energy (VAh): 24 VA x 8 h = 152 VAh
+
+M: A superfan uses the power of 24 VA. How much energy (in VAh) does it use in 8 h?
+
+D: A superfan takes a power of 24 VA in how much time (in h) will it use the energy of 152 VAh?
+
+D: A superfan uses 152 VAh in 8 h what is the power it takes in VA?
+
+10\) current (A) x resistance (ohm, V/A)= voltage (V): 6 (ohm,V/A) x 2 A = 12 V
+
+M: A 6 ohm resistor takes 2 A of current. What is the voltage across the resistor?
+
+D: When 12 V is applied across a 6 ohm resistor, what is the current?
+
+D: When 12 V is applied across a resistor it gives a current of 2 A. What is the value of the resistor?
+
+Do you use units of Joule, Watt, Columb, ohm when you learned electronics? Does using the units above help make more sense instead of using the names of people as units?

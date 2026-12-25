@@ -1,0 +1,253 @@
+# Rule of three, ratio, proportion {#sec-rule-of-three}
+
+## Trirashika or the rule of three
+
+### Getting the order right
+
+In Indian Knowledge systems, we look at applying math in real life. The method we will look at is was called Trirashika where three quantities are given and the fourth is found out. The four quantities are ***pramana* (known), *pramanaphala* (known fruit/result),**
+
+***iccha* (*wish*), *icchaphala* (*wish* fruit/result).**
+
+Take a simple example:
+
+If 5 pens are Rs.50 what is the price of 8 pens *(at the same rate)*?
+
+5 pens is known or *pramana* and Rs.50 is known result/fruit or *pramanaphala*.
+
+8 pens is wished or *iccha* and cost of these pens is wished result/fruit or *icchaphala*.
+
+Notice *pramana* and *iccha* are the **same kind** and have the **same units** and
+
+*pramanaphala* and *icchaphala* are the **same kind** and have the **same units** .
+
+This is written in the following order:
+
+(*pramana*, *pramanaphala*, *iccha*, *icchaphala?*)
+
+We will color code the same kind as:
+
+(*pramana, pramanaphala, iccha, icchaphala?*)
+
+*(known, known fruit, wished, wished fruit?)*
+
+(5, 50, 8, ?)
+
+You can translate to your local language. In Tamil this translates to:
+
+*(தெரிந்த, தெரிந்த பலன், இச்சை, இச்சை பலன்)*
+
+We will use the original names *pramana , pramanaphala, iccha, icchaphala*. Please find the equivalent in your local language that appeals to you.
+
+It is important that we get comfortable with being able to identify each element and write the above order correctly (don't worry the "answer" at this stage). Questions may be framed in different ways, so you can look for:
+
+1)  what is asked this is *icchaphala*
+
+2)  what is given of the same kind or same unit as *icchaphala* is *pramanaphala*.
+
+3)  what was given for the pramanaphala is *pramana*.
+
+4)  what is given of the same kind/units as *pramana* is *iccha*.
+
+Let us see other examples and see if you can identify and write in the correct order. Use two color pens till you are comfortable.
+
+1)  If 3 people eat 18 iddlies then 5 people will eat how many iddlies?
+
+2)  If 6 laddus are ₹18 then how much do 8 laddus cost?
+
+3)  If 10 L of milk, ₹400, then 60 L will cost how much?
+
+4)  If 50 pencil boxes are ₹200, then 100 boxes will cost how much?
+
+5)  If a person takes 100 breaths in 3 mins, then how many breaths will they take in 7 mins?
+
+6)  In ₹80 I buy 9 mangos, then how much will 27 mangoes cost?
+
+7)  If 10 pens cost ₹50, then 50 pens will cost how much?
+
+8)  If 4 boxes of apples cost ₹500 then how much will 1 box cost?
+
+I hope you noticed that sometimes the order in which the words come in the question is the same order as what you need and sometimes it is not. Let us review the questions above with their answers.
+
+1)  If 3 people eat 18 iddlies then 5 people will eat how many iddlies? (3,18,5,?)
+
+2)  If 6 laddus are ₹18 then how much do 8 laddus cost? (6,18,8,?)
+
+3)  If 10 L of milk, ₹400, then 60 L will cost how much? (10,400,60,?)
+
+4)  If 50 pencil boxes are ₹200, then 100 boxes will cost how much? (50,200,100,?)
+
+5)  If a person takes 100 breaths in 3 mins, then how many breaths will they take in 7 mins?
+
+> (3,100,7,?)
+
+6)  In ₹80 I buy 9 mangos, then how much will 27 mangoes cost? (9,80,27,?)
+
+7)  If 10 pens cost ₹50, then 50 pens will cost how much? (10,50,50,?)
+
+8)  If 4 boxes of apples cost ₹500 then how much will 1 box cost? (4,500,1,?)
+
+### Finding *icchaphala* for direct proportion
+
+As the cost of pens increases as the number of pens increases this is called direct proportion.
+
+Lets look back at the first question
+
+If 5 pens are Rs.50 what is the price of 8 pens *(at the same rate)*?
+
+(*pramana, pramanaphala, iccha, icchaphala*)
+
+(*5, 50, 8, ?*)
+
+Rule of 3 is stated as we **multiply the middle two and divide by the first**.
+
+This makes sense. The way we go about solving it is finding the price of 1 pen (Rs.50/5=Rs.10) and multiplying it with 8 pens (to get Rs.80). This is the same as multiplying the middle two numbers 50, 8, and dividing by 5.
+
+$$\frac{50 \times 8}{5}\  = \ 80$$
+
+As a formula this would look like:
+
+$$ichhaphala = \frac{pramanaphala\  \times \ iccha}{pramana}$$
+
+Let's take a question where the order of numbers in the question needs to be reorganized for our order.
+
+If 6 mangoes is Rs.40, how many mangoes can you get for Rs.60?
+
+(40, 6, 60, ?)
+
+$$\frac{60 \times 6}{40}\  = \ 9$$
+
+This is a very powerful technique that we will keep revisiting in various contexts - ratio & proportion, finding points on a straight line, percentage, circle perimeter, similar triangles, trigonometry, angle conversion from degree to radian, square root approximation, many science concepts like speed and distance, force and acceleration, voltage and current, and so on. Let us understand some of these and see how the rule of 3 can be used in them.
+
+## Ratio
+
+A ratio involves two quantities that track each other. Take an example of cooking rice - one cup of rice needs 3 cups of water to cook. For 2 cups of rice we will need 6 cups of water. For 5 cups of rice we will correspondingly need 15 cups of water. For every cup of rice you will need 3 cups of water.
+
+Take another example, House A has 2 people and House B has 3 people. If 1 L of water is consumed by 1 person in a day. Then day by day the total water consumed by the houses will follow:
+
++-----------------------+-----------------------+-----------------------+
+| After Day             | HouseA                | HouseB                |
++-----------------------+-----------------------+-----------------------+
+| 1                     | 2                     | 3                     |
++-----------------------+-----------------------+-----------------------+
+| 2                     | 4                     | 6                     |
++-----------------------+-----------------------+-----------------------+
+| 3                     | 6                     | 9                     |
++-----------------------+-----------------------+-----------------------+
+| 4                     | 8                     | 12                    |
++-----------------------+-----------------------+-----------------------+
+
+... and so on.
+
+We see that the water consumption is scaling each day you can state "The ratio of the water consumption of the houses is 2 is to 3". This is written as 2:3. The ":" is pronounced "**is to**". Ratio is generally represented as two coprime numbers after canceling the highest common denominator much like in a fraction where 8/12 will be reduced to its lowest form ⅔.
+
+Once a given ratio is known then if any one of the two quantities is known the other can be found. If say it is given that HouseA and HouseB consume 6L and 8L of water then 6:8=3:4. If at the end of a day the accumulated water used by HouseA is 42L, what would be the water in the second?
+
+We can apply the rule of 3
+
+(*pramana, pramanaphala, iccha, icchaphala*)
+
+(*3, 4, 42, ?*)
+
+$\frac{42 \times 4}{3}\  = \ 56$L
+
+There is no reason to assume that the answer will always be a whole number, it could be fractional (hence also decimal). However, in your textbook you will mostly receive questions that have whole numbers as answers.
+
+## Direct proportion
+
+As we have seen in direct proportion when one quantity increases the other quantity also increases and vice versa i.e. when one quantity decreases the other also decreases. This is the case we have been looking at using the rule of three.
+
+For example, with constant speed when the distance increases the time required to cover the distance will also increases.
+
+Visually direct proportionality is a straight line through origin (0,0) to the known (praman, pramanphal) and extends to incorporate all (iccha, ichaphala).
+
+------------------------------------------------------------------------
+
+Treating iccha as $x$ and icchaphala ($y$) we get:
+
+$y = \frac{pramanaphala}{pramana}x$
+
+This ratio of ***known result*** is to ***known*** is called the **slope (m)** as it also indicates the **change in** $\mathbf{y}$ **for one step change in** $\mathbf{x}$**.**
+
+Let's see a Snap! project on time, speed and distance.
+
+![](../images/rule-of-three/rule-of-three-01.png){width="46%"}
+
+![](../images/rule-of-three/rule-of-three-02.png){width="43%"}
+
+In this project the user has to select the speed using the slider, then has to give the required time. Then it will demonstrate how fast the car will travel and then ask how far it has come. Then it will demonstrate a constant speed selected and how far the car will travel with each hour and show that this ratio is a straight line.
+
+![](../images/rule-of-three/rule-of-three-03.png){width="48%"}![](../images/rule-of-three/rule-of-three-04.png){width="47%"}
+
+When the correct distance is given, the car will move at the same time the line will also be drawn. If a direct proportion is plotted in a graph it will result in a linear graph (line). Then for different times, the user has to find the distance covered. [[Open in Snap!](https://snap.berkeley.edu/snap/snap.html#present:Username=sanjeevranganathan&ProjectName=Direct%20%20Proportion)]{.content-visible when-format="html"}[![QR code: snap.berkeley.edu](../images/rule-of-three/rule-of-three-05.png){width="11%"}]{.content-visible when-format="pdf"}
+
+Scan to see the above [project](https://snap.berkeley.edu/snap/snap.html#present:Username=sanjeevranganathan&ProjectName=Direct%20%20Proportion).
+
+## Inverse proportion
+
+In an inverse proportion when one quantity increases (decreases), the other quantity decreases (increases). A common example is, the time taken to complete a fixed job vs number of number of workers. As the number of workers increases the number of days needed will be reduced or vice versa e.g. If 10 people take 5 days to do a work, how many days will 5 people to do the same work. It is obvious that it will take more time with less people.
+
+Another example, the time it takes to cross a distance given speed e.g. if a train traveling at 100 km/hr crosses a distance in 3 hrs. How long will a electric bike traveling at 30 km/hr take to cross the same distance.
+
+Though it may appear that the inverse proportion is less likely to occur in real life, many direct proportion questions may have quantities from which inverse proportion questions can be made. Let's take an example of mangoes. If I can get 6 mangoes for the cost Rs.10 each, how many mangoes can I get if each mango costs Rs.15.
+
+What we notice in these questions and the **total quantity is constant (**and the rate changes).
+
+How to solve these kind of questions?
+
+Write the quantities the same as we did before i.e.
+
+***(known, known result, desired, desired result)***
+
+The rule of three for inverse proportion states that we **multiply the first two quantities (known x known result) and divide by the third (desired).**
+
+Let's take all the example questions given above
+
+1)  (10 people, 5 days, 5 people, ? days)
+
+> $\frac{10 \times 5}{5} = 10$ days
+
+2)  (100 km/hr, 3 hrs, 30 km/hr, ? hrs)
+
+> $\frac{100 \times 3}{30} = 10$ hrs
+
+3)  (Rs.10, 6 mangoes, Rs.15, ? mangoes)
+
+> $\frac{10 \times 6}{15} = 4$ mangoes
+
+$ichhaphala = \frac{pramanaphala \times pramana}{iccha}$
+
+Let's see a project on workers and days:
+
+![](../images/rule-of-three/rule-of-three-06.png){width="49%"}
+
+If an inverse proportion is plotted on a graph, then for a point on the graph $(x,y)$will have a product $xy$ as constant i.e. the same area of the rectangle of a point is a constant. In the picture total work is 220 units, using factors of 220 the possible number of workers and whole days are listed on the right which is shown as a rectangle with one side as number of workers and other as number of days.
+
+![](../images/rule-of-three/rule-of-three-07.png){width="50%"}
+
+Now, the user has to choose the number of days needed for a specific number of workers which is randomly selected from the list of factors of total work. As the mouse pointer moves the rectangle will rise.
+
+Also the variable 'y' will show the number of days the mouse pointer is at and 'workerdays' will show the totalwork for the current number of days.
+
+![](../images/rule-of-three/rule-of-three-08.png){width="49%"} ![](../images/rule-of-three/rule-of-three-09.png){width="47%"}
+
+![](../images/rule-of-three/rule-of-three-10.png){width="55%"}
+
+![](../images/rule-of-three/rule-of-three-11.png){width="47%"}
+
+The function draw axis and draw minor axis will draw the graph. The inputs are the coordinates of the origin, major steps and minor steps.
+
+![](../images/rule-of-three/rule-of-three-12.png){width="18%"}
+
+![](../images/rule-of-three/rule-of-three-13.png){width="27%"}
+
+For any number, the function factors will generate all the factors of the number in a list 'factors'.
+
+![](../images/rule-of-three/rule-of-three-14.png){width="46%"} ![](../images/rule-of-three/rule-of-three-15.png){width="53%"}
+
+The function 'draw curve' will draw the curve using the factors of variable 'total work'. For different values of 'total work', the curve will be different.
+
+![](../images/rule-of-three/rule-of-three-16.png){width="59%"} [[Open in Snap!](https://snap.berkeley.edu/project?username=atchudhan17&projectname=inverse%20proportion)]{.content-visible when-format="html"}[![QR code: snap.berkeley.edu](../images/rule-of-three/rule-of-three-17.png){width="9%"}]{.content-visible when-format="pdf"}
+
+This part of the program will draw the rectangle as the mouse pointer moves, taking the current position of the mouse pointer and scaling variable 'scale'.
+
+Scan to explore the [project](https://snap.berkeley.edu/project?username=atchudhan17&projectname=inverse%20proportion) and modules.

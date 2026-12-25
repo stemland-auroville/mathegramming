@@ -1,0 +1,77 @@
+# Project index {.unnumbered}
+
+Projects and links given in the book, by chapter.
+
+## What, when, why, how {.unnumbered}
+
+- What is wrong with the mathematics (maths) taught in school?: [Open in Polypad](http://polypad.org/k4t6UvVOuqL0gg)
+
+## Snap! and modules {.unnumbered}
+
+- Visual programming environment -- Snap! from Berkeley.: [Open in Snap!](https://snap.berkeley.edu/)
+- Visual programming environment -- Snap! from Berkeley.: [Open the link](https://snap4arduino.rocks/)
+- Visual programming environment -- Snap! from Berkeley.: [Open the link](https://www.auraauro.com/learn-snap/)
+
+## Number systems {.unnumbered}
+
+- Decimal Number System: [Open in Polypad](https://polypad.amplify.com/p/GmvBeARPgd67Q)
+
+## The four operations {.unnumbered}
+
+- Multiplication by 10: [Open in Polypad](http://polypad.org/OXaXDkDIeAXqg)
+- Two-digit multiplication: [Open in Polypad](https://polypad.amplify.com/p/rYzam9saESAI4Q)
+- Approximate values for 2 digit multiplication: [Open in Polypad](http://polypad.org/BUOw5iUSUMK1Sw)
+- Errors in approximation and 'the better approximation': [Open in Polypad](http://polypad.org/0tqjOdzN3jUNA)
+- Errors in approximation and 'the better approximation': [Open in Snap!](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=number%20grid)
+- Division: [Open in Snap!](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=long%20division%20%281%29)
+
+## Squares, cubes and roots {.unnumbered}
+
+- Squares: [Open in Polypad](https://polypad.amplify.com/p/Jdm9xeKZoBCSDg)
+- Cubes: [Open in Polypad](https://polypad.amplify.com/p/iWZWyvYHoXBn0w)
+
+## Integers {.unnumbered}
+
+- Integer as Tokens: Addition: [Open in Polypad](http://polypad.amplify.com/p/eldflM5PnSKtvw)
+- Integer as Tokens: Addition: [Open in Polypad](http://polypad.org/EIqqxgczg71bIA)
+- Integer as Tokens: Subtraction: [Open in Polypad](https://polypad.amplify.com/p/NAFlUnCcHetE2w)
+- Integer as Tokens: Subtraction: [Open in Snap!](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=integers%20tokens)
+- Integer as Tokens: Subtraction: [Open in Snap!](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=Integer%20subtraction)
+- Integer Number line: Addition: [Open in Polypad](http://polypad.org/0TcM2Mw9CilUg)
+- Integer Number line: Subtraction: [Open in Snap!](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=NumberLineSubtraction)
+- Integer Multiplication: [Open in Polypad](https://polypad.amplify.com/p/ikGMVZUVsmUmAQ)
+- Integer Multiplication: [Open in Polypad](http://polypad.org/zIy7Cwdte3Kvtg)
+- Integer Multiplication: [Open in Snap!](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=integer%20multiplication)
+
+## Fractions {.unnumbered}
+
+- Improper and Mixed Fractions: [Open in Polypad](https://polypad.amplify.com/p/3iN9ngwU6Crn4Q#fraction-circles)
+- Improper and Mixed Fractions: [Open in Snap!](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=draw%20polygon)
+- Comparing Fractions: [Open in Polypad](http://polypad.org/IwqSHoGnp6HDw)
+- Comparing Fractions: [Open in Snap!](https://snap.berkeley.edu/snap/snap.html#present:Username=sribhavania1&ProjectName=CompareFraction)
+- Fraction Multiplication: [Open in Polypad](https://polypad.amplify.com/p/8Qw0dvee6x4T8Q#solids)
+- Fraction Multiplication: [Open in Polypad](https://polypad.amplify.com/p/YGllnLccZgwgw)
+- Fraction Multiplication: [Open in Snap!](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=_fraction%20multiplication%2dmodule)
+- Direct method: [Open in Polypad](http://polypad.org/cEOJmjDqTZO2jw)
+- Idli plate model: [Open in Snap!](https://snap.berkeley.edu/project?username=atchudhan17&projectname=fraction%20by%20fraction%20)
+
+## Divisibility, LCM and GCD {.unnumbered}
+
+- Divisibility Rules: [Open in Polypad](http://polypad.org/lyhQycKH5ifQw)
+- Divisibility Rule for 7: [Open in Polypad](https://polypad.amplify.com/p/wb3KfRKHLELWcQ)
+- Visually understanding of LCM and GCD: [Open in Polypad](http://polypad.org/Drp7eQnE40JuzQ)
+- Visually understanding of LCM and GCD: [Open in Snap!](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=Lcm%2cGcd%20volume)
+
+## Decimals (less than 1) {.unnumbered}
+
+- Right extending the place-value system: [Open in Polypad](http://polypad.org/0LOMZxPciSN3Gg)
+- Visualization for decimals: [Open in Polypad](http://polypad.org/0LOMZxPciSN3Gg)
+
+## Rule of three, ratio, proportion {.unnumbered}
+
+- Direct proportion: [Open in Snap!](https://snap.berkeley.edu/snap/snap.html#present:Username=sanjeevranganathan&ProjectName=Direct%20%20Proportion)
+- Inverse proportion: [Open in Snap!](https://snap.berkeley.edu/project?username=atchudhan17&projectname=inverse%20proportion)
+
+## Percentage and simple interest {.unnumbered}
+
+- Simple Interest:: [Open in Snap!](https://snap.berkeley.edu/project?username=atchudhan17&projectname=simple%20interest)

@@ -1,0 +1,41 @@
+# Glossary {.unnumbered}
+
+## Sanskrit terms {.unnumbered}
+
+*pramana*
+:   The known quantity. See @sec-rule-of-three.
+
+*pramanaphala*
+:   The known fruit or result.
+
+*iccha*
+:   The wished quantity.
+
+*icchaphala*
+:   The wished fruit or result.
+
+*bhuja*
+:   The base of a right-angled triangle. See @sec-surds.
+
+*koti*
+:   The height.
+
+*karna*
+:   The diagonal or hypotenuse.
+
+*ansha*
+:   A part; in the book, the small part left over when approximating a square root.
+
+*shunya*
+:   Zero.
+
+## Tamil terms {.unnumbered}
+
+பணம்
+:   Wealth (a positive number). See @sec-integers.
+
+கடன்
+:   Loan (a negative number).
+
+வித்யாசம்
+:   Difference.

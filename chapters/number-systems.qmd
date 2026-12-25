@@ -1,0 +1,55 @@
+# Number systems
+
+## Decimal Number System
+
+The decimal number system is unique among all number systems that existed in the world. This has made calculations very efficient. See the table below:
+
+![](../images/number-systems/number-systems-01.png){width="100%"}
+
+The positional system i.e. place value system is algorithmic and efficient in computation. Most adults even in India are made to believe that the contribution of India to the world of mathematics is Zero and continues to stay Zero (meaning not much), this was in part because of formal mathematics. In fact, as the table above lists one of the major contributions of India was efficient arithmetic. Pretty much all we learn in primary school is Indian mathematics.
+
+What does a *positional system* mean. It's the place value system you know. It means that a number four hundred and thirty two is written as 432 where 4 represents number of hundreds, 3 number of tens and 2 number of ones. See picture below, wherever you gather 10 of any one kind they bundle together to form the next digit.
+
+![](../images/number-systems/number-systems-02.png){width="66%"} [[Open in Polypad](https://polypad.amplify.com/p/GmvBeARPgd67Q)]{.content-visible when-format="html"}[![QR code: polypad.amplify.com](../images/number-systems/number-systems-03.png){width="12%"}]{.content-visible when-format="pdf"}
+
+Here is a [link](https://polypad.amplify.com/p/GmvBeARPgd67Q) to a simple polypad playground to put numbers of your own.
+
+Just the symbols 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 can be used to describe any number. A number like 7864=7\*1000+8\*100+6\*10+4. This makes is really easy to represent large numbers simply by addition additional digits. This makes computations extremely easy. Numbers as large as 1 followed by 51 zeros are also mentioned in ancient texts.
+
+Let us try to compare this to the pebble counting or additive number systems and see what issues can come from them.
+
+## Additive systems: Roman numerals
+
+For comparison, most systems like the roman numeral system were additive. What does additive system mean? It means that there were symbols that represented numbers. Each symbol has one meaning and they add or subtract to create a number. The symbols are M=1000, D=500, C=100, L=50, X=10, V=5, I=1. Take an example of 7 which is written as 5+1+1 or VII.
+
+Of course, with an additive system there is more than one way to represent a number. To have a unique way to write a number many rules were made up to make sure everyone writes the number the same way.
+
+Let's take the three most important rules for Roman numerals:
+
+- A symbol does not repeat more than 3 times together i.e. I, II, III are ok, but IIII is not ok.
+
+- You can use I, X, and C to subtract **only** in six combinations:
+
+> IV, IX, XL, XC, CD, and CM.
+
+- The symbols V, L and D are never repeated. More than one always combined to give their next higher value i.e. V+V=X, L+L=C, D+D=M
+
+Let's see what we notice by looking at the numbers from 1 to 20:
+
+I, II, III, **IV**, V, VI, VII, VIII, **IX**, X, XI, XII, XIII, XIV, XV, XVI, XVII, **XVIII**, XIX, XX
+
+What can you see? You can go up to III symbols and then you need to subtract from the next higher symbol. Also, **5 symbols** were used to represent some numbers up to 20.
+
+Using the rules (and symbols above) how will we write 49?
+
+We can't write one less than 50 or IL as this is not one of the 6 subtraction combinations allowed. Instead we need to use 40+9 i.e. XL+IX or XLIX. This makes writing these numbers unique.
+
+In the additive number system you need to take care of the cancellations and keep track of the conversion into higher states.
+
+say 6 with 9 VI+IX cancel the I and add XV.
+
+Take 333+444=777. CCCXXXIII+CDXLIV would have to cancel one C cancel, cancel one X and cancel one I and to give DCCLXXVII. If you find this confusing and hard, don't worry so did the Romans, in fact most of this needed an abacus of sorts so they knew when the symbols will need to change.
+
+Practically with the rules and symbols above writing a number more than 3999 would also not be possible. Though extensions of the roman numbers with scaling by 1000 was done later. The largest number was the Mariad (10,000) and there were no numbers beyond. The fear of large numbers came due to such superstitions.
+
+The west became aware of the decimal number system in the 9th century, but it did not become mainstream for five more centuries. The zero (shunya) was rejected and called cypher a secret code. Discuss, why do we continue to learn the roman number system which is so inefficient and superstitious?

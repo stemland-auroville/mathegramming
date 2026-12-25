@@ -1,0 +1,243 @@
+# Squares, cubes and roots
+
+## Squares
+
+The square of a number is the **area of a square** (shape) with the given number **as a side**. Square of 8 is then the area of a square with a side of 8 i.e. 8x8=64.
+
+As you know the tables up to 10 you know the squares of all single digit numbers. We will take this knowledge and explore a technique to get the squares of all two digit numbers.
+
+Take a two-digit number 24. This is two tens and four ones i.e. 2x10+4. The area is shown visually below as the area of the square with each side 2x10+4. The tens multiply each other to give 100s(4). The ones multiply each other to give the ones 16 the ones of course also bundle to give 10s. Then there is the product of the ones and tens that give 10s both in the right and the bottom which is 2x4=8 tens each⇒16 tens or 160. Here scan the QR for the [project](https://polypad.amplify.com/p/Jdm9xeKZoBCSDg). [[Open in Polypad](https://polypad.amplify.com/p/Jdm9xeKZoBCSDg)]{.content-visible when-format="html"}[![QR code: polypad.amplify.com](../images/squares-cubes-roots/squares-cubes-roots-01.png){width="13%"}]{.content-visible when-format="pdf"}
+
+![](../images/squares-cubes-roots/squares-cubes-roots-02.png){width="87%"}
+
+The sort-cut is the following.
+
+- Draw a line between the tens and ones
+
+- Square the tens digit and write the result under 10s in this example $2^{2} = 4$. Representing the hundreds.
+
+- Square the ones and write it under the ones as a **two-digit number**. For digit \>3 this is naturally a two digit number e.g. $4^{2} = 16,\ 7^{2} = 49.$ But, for smaller numbers write the result as a two digit number i.e. $0^{2} = 00,\ 1^{2} = 01,\ 2^{2} = 04,\ 3^{2} = 09$.
+
+- Multiply the ones and tens digits, in this case 2x4=8, this represents the tens in the right and bottom. Double this number =\>8x2=16 and write it after moving one place of decimal to the left (as it represents 10s).
+
+We will later explore how this method works when we encounter algebra. We will then also extend this method to handle three digit number squares!
+
+**expression** is a snap function that modifies the write function to include a power by preceding it with a '\^'.
+
+**twoDigitSquareMethod** is a snap function in the numbers library for you to practice and see if your result is correct.
+
+![](../images/squares-cubes-roots/squares-cubes-roots-03.png){width="56%"} ![](../images/squares-cubes-roots/squares-cubes-roots-04.png){width="26%"}
+
+You can of course make a project out of it that lets people practice with squares and if they get it incorrect you can show the result.
+
+## Squareroot of perfect squares
+
+A square root is the side of a square for which the area is given i.e. square root of 64 is 8. This is written as $\sqrt{64} = 8$.
+
++-----------------------------------+---------------------------------:+
+| $1^{2}$                           | **1**                            |
++-----------------------------------+----------------------------------+
+| $2^{2}$                           | **4**                            |
++-----------------------------------+----------------------------------+
+| $3^{2}$                           | **9**                            |
++-----------------------------------+----------------------------------+
+| $4^{2}$                           | 1**6**                           |
++-----------------------------------+----------------------------------+
+| $5^{2}$                           | 2**5**                           |
++-----------------------------------+----------------------------------+
+| $6^{2}$                           | 3**6**                           |
++-----------------------------------+----------------------------------+
+| $7^{2}$                           | 4**9**                           |
++-----------------------------------+----------------------------------+
+| $8^{2}$                           | 6**4**                           |
++-----------------------------------+----------------------------------+
+| $9^{2}$                           | 8**1**                           |
++-----------------------------------+----------------------------------+
+
+If we observe the square we notice that the **units place of the result** is determined only by the **units place of the number squared.** The ones place have corresponding pairs that end with **1**, **4**, **9**, **6** possible corresponding to (1,9), (2,8), (3,7), (4,6), 5 is unique mapping to 5, and 0 is unique mapping to 0.
+
++-----------------------------------+---------------------------------:+
+| $10^{2}$                          | **1,**00                         |
++-----------------------------------+----------------------------------+
+| $20^{2}$                          | **4,**00                         |
++-----------------------------------+----------------------------------+
+| $30^{2}$                          | **9,**00                         |
++-----------------------------------+----------------------------------+
+| $40^{2}$                          | **16,**00                        |
++-----------------------------------+----------------------------------+
+| $50^{2}$                          | **25,**00                        |
++-----------------------------------+----------------------------------+
+| $60^{2}$                          | **36,**00                        |
++-----------------------------------+----------------------------------+
+| $70^{2}$                          | **49,**00                        |
++-----------------------------------+----------------------------------+
+| $80^{2}$                          | **64,**00                        |
++-----------------------------------+----------------------------------+
+| $90^{2}$                          | **81,**00                        |
++-----------------------------------+----------------------------------+
+
+We also notice that the **hundred of the result** is always more than the hundred of the **tens place of the number squared**.
+
+This allows a quick way to find the square root of a perfect square number \< 10000.
+
+Take the result 7744→ **77**,44. The hundreds **77**,00 lies between **64**,00 and **81**,00 indicating that the tens of the square root is **8**.
+
+The units place is 4→(2,8) indicating units place of the square root is either 2 or 8.
+
+To choose between 82 or 88 recall the short cut for squaring a number ending with 5. 85 is a number is the middle of 82 and 88.
+
+$85^{2} = 72,25$ where 72=8x(8+1).
+
+As the given number is \> 72,25 and hence the result is the larger number 88.
+
+One question could be where would these squares and square roots be used. While there are many uses. We could start with the -800 C.E. Baudhayana-Pythaogrean Theorem which allows for finding the diagonal of a rectangle (*karna*) as the square root of the squares of the two sides (*bhuja* and *koti*). As we can currently deal with only whole number squares we will look only at Baudhayana-Pythaogrean triples.
+
+**What are Baudhayana-Pythagorean Triples?**
+
+Baudhayana-Pythagorean Triples are sets of three positive integers that satisfy the Baudhayana-Pythagoras theorem, expressed as:
+
+a^2^ + b^2^ = c^2^
+
+where a, b, and c are positive integers. Here, c is the *hypotenuse* (*karna*) or the longest side of the triangle, while a (*bhuja*) and b (*koti*) are the other two sides of the right-angled triangle. The triples are represented as (a,b,c).
+
+![A screenshot of a cell phone
+AI-generated content may be incorrect.](../images/squares-cubes-roots/squares-cubes-roots-05.png){width="37%"}
+
+**Generating Baudhayana-Pythagorean Triples**
+
+Bhaskara II provided a method to generate all such natural number triples for bhuja (base), koti (height), and karna (hypotenuse).
+
+![A close up of a text
+AI-generated content may be incorrect.](../images/squares-cubes-roots/squares-cubes-roots-06.png){width="77%"}
+
+For $m > n$, *koti* =$2mn$, *bhuja*=$m^{2} - n^{2}$, *karna*=$m^{2} + n^{2}$
+
+As you substitute you may also get multiples of a base triple as well e.g. 3, 4, 5 is a base triple and scaled version of these triangles such as 6, 8, 10 as also triples and some combinations may give you that.
+
++---------+---------+---------+---------+-----------------+-----------------+---------+
+| $m$     | $n$     | $m^{2}$ | $n^{2}$ | $m^{2} + n^{2}$ | $m^{2} - n^{2}$ | $2mn$   |
++---------+---------+---------+---------+-----------------+-----------------+---------+
+| 2       | 1       | 4       | 1       | 5               | 3               | 4       |
++---------+---------+---------+---------+-----------------+-----------------+---------+
+| 3       | 1       | 9       | 1       | 10              | 8               | 6       |
++---------+---------+---------+---------+-----------------+-----------------+---------+
+| 3       | 2       | 9       | 4       | 13              | 5               | 12      |
++---------+---------+---------+---------+-----------------+-----------------+---------+
+| 4       | 1       | 16      | 1       | 17              | 15              | 8       |
++---------+---------+---------+---------+-----------------+-----------------+---------+
+| 4       | 2       | 16      | 4       | 20              | 12              | 16      |
++---------+---------+---------+---------+-----------------+-----------------+---------+
+| 4       | 3       | 16      | 9       | 25              | 7               | 24      |
++---------+---------+---------+---------+-----------------+-----------------+---------+
+
+::: {.callout-tip}
+## Exercise
+- Create triples on your own.
+
+- Use your ability to get squares and square roots to verify these triples.
+
+These triples are often used in questions where round numbers are expected.
+
+## Cubes
+
+The cube of a number is the **volume of a cube** (shape) with the given number **as a side**. Square of 8 is then the volume of a cube with a side of 8 i.e. 8x8x8=512. It is useful to remember the cubes of the single digit numbers to be used when working with the cubes of 3 digit numbers.
+
+An pattern to notice that we will also use later is that $2^{3}$has ones place 8 and $8^{3}$has ones place 2, similarly $3^{3}$has ones place 7 and $7^{3}$has ones place 3. Other than these the cubes of other numbers 1, 4, 5, 6, 9 have their place values as the number itself. Where as square roots only went up to a 100 with $10^{2}$ cube roots increase much faster to a 1000 with $10^{3}.$
+
++-----------------------------------+---------------------------------:+
+| $1^{3}$                           | 1                                |
++-----------------------------------+----------------------------------+
+| $2^{3}$                           | 8                                |
++-----------------------------------+----------------------------------+
+| $3^{3}$                           | 27                               |
++-----------------------------------+----------------------------------+
+| $4^{3}$                           | 64                               |
++-----------------------------------+----------------------------------+
+| $5^{3}$                           | 125                              |
++-----------------------------------+----------------------------------+
+| $6^{3}$                           | 216                              |
++-----------------------------------+----------------------------------+
+| $7^{3}$                           | 343                              |
++-----------------------------------+----------------------------------+
+| $8^{3}$                           | 512                              |
++-----------------------------------+----------------------------------+
+| $9^{3}$                           | 729                              |
++-----------------------------------+----------------------------------+
+
+![](../images/squares-cubes-roots/squares-cubes-roots-07.png){width="53%"}
+
+The cube of a two digit number is similar to the square of a two digit number in terms of writing the numbers in a grid.
+
+The first row is the tens digit are cubed to give the thousands and the ones digit is cubed to occupy three digits.
+
+Next the tens and ones is multiplied and tripled. Take the example of 46→4x6x3=72.
+
+The second row is 72 multiplied by the ones digit 6 and shifted by one digit.
+
+The third row is 72 multiplied by the tens digit 4 and shifted by two digits.
+
+The columns are added up to give the result.
+
+We will later explore how this method works when we encounter algebra. However, we can get a visual glimpse of the method below with $23^{3}$. The 2 tens cube creates the 8 thousand, the 3 ones creates 9 ones, there are three of the 20x3x3=180, or 3x180=540, similarly there are three of 20x20x3=1200, or 3x1200=3600. You can scan and explore the same as a [project](https://polypad.amplify.com/p/iWZWyvYHoXBn0w).
+
+[[Open in Polypad](https://polypad.amplify.com/p/iWZWyvYHoXBn0w)]{.content-visible when-format="html"}[![QR code: polypad.amplify.com](../images/squares-cubes-roots/squares-cubes-roots-08.png){width="12%"}]{.content-visible when-format="pdf"}
+
+![](../images/squares-cubes-roots/squares-cubes-roots-09.png){width="71%"}
+
+**twoDigitCubeMethod** is a snap function in the numbers library for you to practice and see if your result is correct.
+
+![](../images/squares-cubes-roots/squares-cubes-roots-10.png){width="56%"} ![](../images/squares-cubes-roots/squares-cubes-roots-11.png){width="21%"}
+
+You can of course make a project out of it that lets people practice with cubes and if they get it incorrect you can show the result.
+
+## Cube root of perfect cubes
+
+A cube root of a number is the **side of a cube** with the given **number as the volume of a cube**.
+
+Is there a short cut to find the cuberoot of a perfect cube? Indeed, similar to the square root the cube root also has a method corresponding to the thousands and ones place.
+
+The ones place as already seen are swapped between:
+
+2 & 8 i.e. ones of the cube is 2 → 8 is the ones of the cube root; and if ones of the cube is 8→ 2 is the ones of the cube root.
+
+3 & 7 i.e. ones of the cube is 3→ 7 is the ones of the cube root; and if ones of the cube is 7→ 3 is the ones of the cube root.
+
+Ones of cube 1→1 in ones of cube root, ones of cube 4→4 in ones of cube root, ones of cube 6→6 in ones of cube root, ones of cube 9→9 in ones of cube root,
+
+For the tens place of the square root we observe that for the tens cube we get thousands:
+
++-----------------------------------+---------------------------------:+
+| $10^{3}$                          | 1,000                            |
++-----------------------------------+----------------------------------+
+| $20^{3}$                          | 8,000                            |
++-----------------------------------+----------------------------------+
+| $30^{3}$                          | 27,000                           |
++-----------------------------------+----------------------------------+
+| $40^{3}$                          | 64,000                           |
++-----------------------------------+----------------------------------+
+| $50^{3}$                          | 125,000                          |
++-----------------------------------+----------------------------------+
+| $60^{3}$                          | 216,000                          |
++-----------------------------------+----------------------------------+
+| $70^{3}$                          | 343,000                          |
++-----------------------------------+----------------------------------+
+| $80^{3}$                          | 512,000                          |
++-----------------------------------+----------------------------------+
+| $90^{3}$                          | 729,000                          |
++-----------------------------------+----------------------------------+
+
+Cube root can be found in three simple steps.
+
+Lets take a perfect cube 74088 as an example.
+
+Step 1: Convert it to thousands i.e. **74**,08**8**.
+
+Step 2: Find the tens of the square root smaller and closest to the thousands. In this case **74→4 (64)**.
+
+Step 3: Find the ones of the square root that gives the ones of the cube. In this case **8→2**.
+
+In this way we can quickly find the cube roots of numbers \< 100,000.
+
+Cubes and cube roots are used in many regular shapes for volumes like cubes and spheres.
+
+:::

@@ -1,0 +1,59 @@
+# Preface {.unnumbered}
+
+## Why write this book - Values of this book
+
+I grew up in a world without cell phones, children are now digital natives. Technology and maths are value-neutral. They can be used for good and for bad.
+
+Why are digital natives called *users* of technology? There are only two industries which refer to their customers as users, drugs and computers. Yes, persuasive or addictive technology can be bad. But, in this book *we use technology as a force of good* for you to develop your mind and build a community. This book is for children, teachers, parents and educators/school leaders who want to embody and support universal values of *responsibility* and *agency*. It will support you to go from being a *user* to a *creator* of technology for good.
+
+This book aims to develop qualities of *responsibility* (self-awareness, self-mastery) and *agency* (to care for others and act on it) that are in you, but don't get a chance to show. *Responsibility* to take care of your learning and to help you 'see' maths through visualizations for better understanding and to develop *agency* to make projects of this so others can learn from you.
+
+**Responsibility**
+
+This book hopes to support you, the children, who currently have little say in your learning to take responsibility of your learning through yourself **working on something visual** and creating something to **demonstrate your mastery** and for having something to share with **others to support others learning**.
+
+We will be generalizing our projects using programming. This is because the best use of a computer in education is to help you simulate your thoughts. It will **help you see how you think and** correct your own thought process. For parents, teachers and educators the book provides support beyond access to computers and to move **from mediocracy to excellence**.
+
+This book supports moving you from learning through rote - memorization and practice to rigor - understanding and practice. It also supports moving from simple calculations in maths to critical thinking, problem-solving.
+
+**Agency (to care and to act)**
+
+a)  **What do we care about? We care about fairness.**
+
+Good Education should be available for all. This book uses software and public domain modules that allow anyone with access to computers or a phone to use, study, and learn. We encourage that you not only create projects for your learning, but also support others learn by putting them up online. This will inspire others and they will also modify them and create more projects while referencing you for their creations.
+
+There are two ways you can share projects on Snap. You can use ***share*** so your friends will be able to find your projects, you can also ***publish*** so anyone can see your projects. *Share* all your projects with your friends to create a community of learning. *Publish* your best projects for others to learn from. Avoid including any personal information like your birthday or e-mail address when you make projects online as everyone will know it.
+
+You also care for your parents. Your parents have some concern about your future - your performance in school and if they are preparing you for challenges in life. You can shift from addressing one or the other to addressing both **improving performance at school and learning problem solving.**
+
+Your teachers know that project-based learning deepens understanding and retention (longer memory). But, they have a concern that if you create projects it will take too long and they will not cover syllabus. If you have a caring teacher work with them and the modules we have provided for you to create unique projects quickly. When your retention improves your teachers will not need to repeat the same topic year after year in school and together you can shift from **rote learning** to **project based learning**.
+
+*A note for adults: We pride ourselves that our children can move from dependence to independence. However, if we pause and notice we can see that our society lives in a mindset of scarcity and isolation. Poverty is not a root cause but a social defect in a world of abundance (e.g. we currently have food to feed twice the population of the world and yet people go hungry). Our goal then is to support children to shift from **dependence to not only independence, but also into interdependence.***
+
+*We hope this book will help create an online community of learners where we can **interrupt ISMs of racism, casteism, elitism and learn together as one family**.*
+
+b)  **How do we act? The Courage to Create**
+
+Creativity is not innovation. Innovation only has a goal of creating something cool from the mind, creativity comes from the heart of caring about myself and others. This book hopes to inspire you to develop the courage to create projects that demonstrate new ways of thinking and Being.
+
+Using creativity you can move beyond answering textbook questions to **demonstrating mastery by creating a project** for a concept in maths.
+
+::: {.callout-note}
+## Note to adults
+*Note to adults: It is not easy for you as a parent or a teacher to do something different. We understand you being a principled risk taker and this book will support you move from despair of accepting that things are 'just the way they are' to having the courage to create alternative learning paradigms with your children.*
+:::
+
+## How will you learn through this book?
+
+"I hear I forget, I see I remember, I do I learn." This book is not only to be read, but also worked and played with.
+
+Each section has visualizations, shortcuts/exercises, suggestions of projects and in some cases history to understand the context of how some topics developed.
+
+Seeing the visualizations may aid memory, but true learning will come through working on the projects through this book. Many concepts are started at a very basic level so you can choose the parts that need more clarity and practice and create your own projects there to help you master the mathematics. Some short cuts/estimations are provided, after understanding why they work, you still need to practice them and work through the exercises for it to be effective.
+
+We will use visualizations through programming with **Snap**.
+
+::: {.callout-note}
+## Note to adults
+*Note to adults: The learning paradigm of the book is called Constructionism (built on constructivism). Constructivism states that each human being constructs his/her/their own knowledge. Constructionism builds on it to say that this is best done when it is done outside our mind by constructing something often with the idea of sharing with peers. A simple example is the difference between building a cycle and using a cycle. We want children to program the computer rather than program the children through the computer?*
+:::
