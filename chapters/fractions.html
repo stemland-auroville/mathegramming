@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-9ab1e802fcc5a5a6562897c68c24e72e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -432,9 +432,9 @@ window.Quarto = {
 <p>In the square visualization of a fraction module, a square is divided into equal parts corresponding to the denominator, and numerator number of parts that are shaded. The other two inputs x, y represent the left top point of the square.</p>
 <p><img src="../images/fractions/squares-3by5-and-2by5-shaded.png" class="img-fluid" style="width:56.0%"></p>
 <p><img src="../images/fractions/code-squares-3by5-and-2by5.png" class="img-fluid" style="width:78.0%"></p>
-<p>Two modules are available to either divide the square horizontally or vertically.</p>
+<p>The cut input of the block divides the square into rows or columns.</p>
 <p>The square visualization has one distinct advantage over the circle visualization when it comes to showing multiplication visually as area.</p>
-<p>Let’s take an example of multiplication <span class="math inline">\(\frac{3}{5}\)</span> with <span class="math inline">\(\frac{2}{5}\)</span> . To represent the fraction<span class="math inline">\(\frac{3}{5}\)</span>, the square is divided into 5 parts horizontally, and 3 of them are coloured. This can be done using the “fraction” block by denoting ‘h’ or ‘v’ in the last input. Similarly, the fraction <span class="math inline">\(\frac{2}{5}\)</span>is represented by dividing the square horizontally with 5 parts. The overlapping area represents their product.</p>
+<p>Let’s take an example of multiplication <span class="math inline">\(\frac{3}{5}\)</span> with <span class="math inline">\(\frac{2}{5}\)</span> . To represent the fraction <span class="math inline">\(\frac{3}{5}\)</span>, the square is divided into 5 rows, and 3 of them are coloured. This is done by choosing rows in the cut input of the draw fraction block. Similarly, the fraction <span class="math inline">\(\frac{2}{5}\)</span> is represented by dividing the square into 5 columns, and 2 of them are coloured. To overlap the two, type 2/5 x 3/5 in the block. The overlapping area represents their product.</p>
 <p><img src="../images/fractions/multiply-overlap-3by5-x-2by5.png" class="img-fluid" style="width:28.0%"></p>
 <p><img src="../images/fractions/code-multiply-overlap-3by5-x-2by5.png" class="img-fluid" style="width:77.0%"></p>
 <p>To calculate the product of the two fractions 3/5 and 2/5, we overlap the two squares together. The overlapping area of both colors in the squares is 6 and the total number pat=rtions are 25. Therefore,the answer is 6/25.</p>
@@ -463,11 +463,9 @@ window.Quarto = {
 <p>If I ask what is ½ divided by ¼ then in ¼ of a plate I am putting ½ an idli so in a full plate I put ½*4=2 idlis.</p>
 <p>Let us use a non-zero numerator to divide and see what happens. For example, what does ¾ divided by ⅘ mean. It means if ¾ th of a idli is distributed on ⅘ th of a plate. The question as before is how much idli will be there on the whole plate? Obviously it will be more than ¾ th as we need to fill the last ⅕ th piece.</p>
 <p>For this visualization the idli is a circle and the plate is a square cut into 5 strips. We mark 4 strips to show ⅘ of the plate. We need to place ¾ of an idli on these 4 strips, so each quarter is cut into 4 pieces of 1/16. This gives 12 pieces, so each strip gets 3/16. The whole plate has 5 strips and hence 5 × 3/16 is 15/16.</p>
-<p><img src="../images/fractions/code-idli-plate-3by4-div-4by5-filling.png" class="img-fluid" style="width:72.0%"></p>
-<p><img src="../images/fractions/idli-plate-3by4-div-4by5-filling.png" class="img-fluid" style="width:92.0%"></p>
-<p><img src="../images/fractions/code-idli-plate-3by4-div-4by5-result.png" class="img-fluid" style="width:70.0%"></p>
-<p><img src="../images/fractions/idli-plate-3by4-div-4by5-result.png" class="img-fluid" style="width:92.0%"></p>
-<p>The first picture shows 3/16 of an idli on each of the 4 strips, which is ¾ divided by 4. The 5th strip needs 3/16 too, drawn lighter. In the second picture all the pieces are put together to give 15/16 of an idli. This is why we divide the first fraction by the numerator of the second fraction and multiply the result by the denominator of the second fraction.</p>
+<p><img src="../images/fractions/code-idli-plate-3by4-div-4by5.png" class="img-fluid" style="width:70.0%"></p>
+<p><video src="../images/fractions/idli-plate-3by4-div-4by5.mp4" class="img-fluid" style="width:70.0%" controls=""><a href="../images/fractions/idli-plate-3by4-div-4by5.mp4">Video</a></video></p>
+<p>The video first shows 3/16 of an idli on each of the 4 strips, which is ¾ divided by 4. The 5th strip needs 3/16 too, drawn lighter. At the end all the pieces are put together to give 15/16 of an idli. This is why we divide the first fraction by the numerator of the second fraction and multiply the result by the denominator of the second fraction.</p>
 <p>How would you make the above project and take it to completion?</p>
 
 
