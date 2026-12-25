@@ -1,0 +1,1 @@
+<script app="Snap! 12.4, https://snap.berkeley.edu" version="2"><custom-block s="fill bar %l denominator %n action %s percent %n as %s target %s origin %l height %n clear stage %b"><l/><l>398</l><l>add</l><l>50</l><l>bar</l><l/><l/><l>280</l><block s="reportBoolean"><l><bool>true</bool></l></block></custom-block></script>

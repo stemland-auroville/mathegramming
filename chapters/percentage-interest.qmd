@@ -20,23 +20,33 @@ The fraction circle is a very nice way of remembering and mapping a fraction to 
 
 Let's take a rope of some length, then divide it into 100 equal parts. The ratio of 1 piece to the whole rope is 1% of the rope, the ratio of 10 pieces to the whole rope is 10% of the rope, the ratio of 50 pieces to the whole rope is 50% of the rope.
 
-Let's see a project in scratch where a few percentages of some number is given, using that the user has to achieve a given target number.![](../images/percentage-interest/percent-game-398-start-0.png){width="49%"}
+Let's see a project in scratch where a few percentages of some number is given, using that the user has to achieve a given target number.
 
-The picture shows a different percentage of a number. By clicking the percentage buttons, the pencil will fill the rectangle.
+![](../images/percentage-interest/code-percent-game-398-start-0.png){width="76%"}
 
-So 50% percent is half of the original quantity. Hence it is divided by 2($50/100$ = 2). 10% is 10/100 so the number is divided by 10.
+![](../images/percentage-interest/percent-game-398-start-0.png){width="53%"}
 
-![](../images/percentage-interest/percent-game-398-after-50-percent.png){width="48%"}
+The picture shows a different percentage of a number. Each `fill bar` step adds a percentage and fills more of the bar.
+
+So 50% percent is half of the original quantity. Hence it is divided by 2($100/50$ = 2). 10% is 10/100 so the number is divided by 10.
+
+![](../images/percentage-interest/code-percent-game-398-after-50-percent.png){width="76%"}
+
+![](../images/percentage-interest/percent-game-398-after-50-percent.png){width="55%"}
 
 The target number is 236, using the 50 percent of 398 now 199 is achieved.
 
-![](../images/percentage-interest/percent-game-398-near-target.png){width="49%"}
+![](../images/percentage-interest/code-percent-game-398-near-target.png){width="82%"}
 
-As you keep clicking the buttons, it will fill the gap and you can see the number on the rectangle.
+![](../images/percentage-interest/percent-game-398-near-target.png){width="59%"}
 
-![](../images/percentage-interest/percent-game-345-full-in-10-percents.png){width="44%"}
+As you keep adding percentages, it will fill the gap. Use the sum so far, written beside the bar, to get close to the target.
 
-This picture shows 10 yellow parts. Each part is 10% of 345. Using 10 such parts it fills the rectangle and the number is also 345.
+![](../images/percentage-interest/code-percent-game-345-full-in-10-percents.png){width="81%"}
+
+![](../images/percentage-interest/percent-game-345-full-in-10-percents.png){width="68%"}
+
+This picture shows 10 orange parts. Each part is 10% of 345. Using 10 such parts it fills the bar and the number is also 345.
 
 [Link](https://snap.berkeley.edu/project?username=atchudhan17&projectname=Fraction2Percent%20remix%20remix) for the project
 
@@ -44,8 +54,10 @@ This picture shows 10 yellow parts. Each part is 10% of 345. Using 10 such parts
 
 **Simple interest** is the extra money you have to pay when you borrow money. It\'s like paying a fixed fee every year for using someone else\'s money. The amount you pay depends on how much you borrow and the percentage rate you\'re charged. Every year, you pay the same amount of interest, and it doesn't change until you finish paying back the money.
 
-Let's see a project from scratch. The principal amount is visualized as a rectangle of height as the principal amount. The interest amount is also seen as a rectangle on top of the principal amount. This project was designed as a little game where the user has to guess the rate of interest from the picture.
+Let's see a project from scratch. The amount with interest is visualized as a rectangle for each year, and the principal amount as a horizontal line. The part of the rectangle above the line is the interest. This project was designed as a little game where the user has to guess the rate of interest from the picture.
 
-![](../images/percentage-interest/simple-interest-guess-rate.png){width="80%"}
+![](../images/percentage-interest/code-simple-interest-guess-rate.png){width="81%"}
 
-The above picture shows the principal amount in blue color and interest amount in red color. We can see that every year the same amount increases. By observing the picture the rate can be guessed from the given range.
+![](../images/percentage-interest/simple-interest-guess-rate.png){width="75%"}
+
+The above picture shows the principal amount as an orange line and the amount with interest as blue bars. We can see that every year the same amount is added. By observing the picture the rate can be guessed from the given range, here 5% to 20%.

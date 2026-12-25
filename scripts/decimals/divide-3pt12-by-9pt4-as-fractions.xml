@@ -1,0 +1,1 @@
+<script app="Snap! 12.4, https://snap.berkeley.edu" version="2"><block s="clear"></block><custom-block s="write math %s size %n width %n at %l"><l>3.12/9.4 = 312/100 x 10/94 = 312/94 x 1/10</l><l>20</l><l/><block s="reportNewList"><list><l>-220</l><l>40</l></list></block></custom-block></script>

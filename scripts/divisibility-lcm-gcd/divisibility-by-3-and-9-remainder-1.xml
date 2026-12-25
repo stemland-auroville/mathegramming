@@ -1,0 +1,1 @@
+<script app="Snap! 12.4, https://snap.berkeley.edu" version="2"><custom-block s="show divisibility %n by %s step %s pause %n secs at %l clear stage %b"><l>111</l><l>3</l><l>3</l><l>1.5</l><l/><block s="reportBoolean"><l><bool>true</bool></l></block></custom-block></script>
