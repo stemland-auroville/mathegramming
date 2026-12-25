@@ -292,10 +292,7 @@ window.Quarto = {
   <li><a href="#what-is-bujha-koti-karna" id="toc-what-is-bujha-koti-karna" class="nav-link active" data-scroll-target="#what-is-bujha-koti-karna"><span class="header-section-number">12.1</span> What is <em>bujha, koti, karna</em>?</a></li>
   <li><a href="#why-was-karna-called-surd" id="toc-why-was-karna-called-surd" class="nav-link" data-scroll-target="#why-was-karna-called-surd"><span class="header-section-number">12.2</span> Why was <em>karna</em> called <em>surd</em>?</a></li>
   <li><a href="#looking-at-sqrt2" id="toc-looking-at-sqrt2" class="nav-link" data-scroll-target="#looking-at-sqrt2"><span class="header-section-number">12.3</span> Looking at <span class="math inline">\(\sqrt{2}\)</span></a></li>
-  <li><a href="#drawing-surds" id="toc-drawing-surds" class="nav-link" data-scroll-target="#drawing-surds"><span class="header-section-number">12.4</span> Drawing Surds</a>
-  <ul class="collapse">
-  <li><a href="#note-on-snapping-in-polypad" id="toc-note-on-snapping-in-polypad" class="nav-link" data-scroll-target="#note-on-snapping-in-polypad"><span class="header-section-number">12.4.1</span> Note on snapping in Polypad</a></li>
-  </ul></li>
+  <li><a href="#drawing-surds" id="toc-drawing-surds" class="nav-link" data-scroll-target="#drawing-surds"><span class="header-section-number">12.4</span> Drawing Surds</a></li>
   <li><a href="#approximate-value-of-surds" id="toc-approximate-value-of-surds" class="nav-link" data-scroll-target="#approximate-value-of-surds"><span class="header-section-number">12.5</span> Approximate value of Surds</a></li>
   </ul>
 </nav>
@@ -324,7 +321,9 @@ window.Quarto = {
 
 <section id="what-is-bujha-koti-karna" class="level2" data-number="12.1">
 <h2 data-number="12.1" class="anchored" data-anchor-id="what-is-bujha-koti-karna"><span class="header-section-number">12.1</span> What is <em>bujha, koti, karna</em>?</h2>
-<p>We saw Baudhayana -800 C.E. worked on sulba sutras. One of the things he presented is the Baudhayana-Pythaogrean Theorem which allows for finding the <em>diagonal</em> of a rectangle (<em>karna</em> say <em>c</em>) as the square root of the sum of the squares of the two sides (<em>bhuja</em> or <em>base say b</em> and <em>koti</em> or <em>height</em> say <em>a</em>). We can also look at it as a triangle with sides <em>bhuja</em> and <em>koti</em> and <em>karna</em> is the <em>hypotenuse</em>. <img src="../images/surds/karna-of-rectangle-formula.png" class="img-fluid" style="width:27.0%"></p>
+<p>We saw Baudhayana -800 C.E. worked on sulba sutras. One of the things he presented is the Baudhayana-Pythaogrean Theorem which allows for finding the <em>diagonal</em> of a rectangle (<em>karna</em> say <em>c</em>) as the square root of the sum of the squares of the two sides (<em>bhuja</em> or <em>base say b</em> and <em>koti</em> or <em>height</em> say <em>a</em>). We can also look at it as a triangle with sides <em>bhuja</em> and <em>koti</em> and <em>karna</em> is the <em>hypotenuse</em>.</p>
+<p><img src="../images/surds/code-karna-of-rectangle-formula.png" class="img-fluid" style="width:78.0%"></p>
+<p><img src="../images/surds/karna-of-rectangle-formula.png" class="img-fluid" style="width:65.0%"></p>
 <p><span class="math inline">\(c\  = \ \sqrt{a^{2} + b^{2}}\)</span></p>
 <p><span class="math display">\[karna = \sqrt{koti^{2} + bujha^{2}}\]</span></p>
 <p>We have also looked at a special cases of whole number triples such as (3, 4, 5), (5, 12, 13), (8, 17,15) and how to generate these.</p>
@@ -345,14 +344,19 @@ window.Quarto = {
 <section id="looking-at-sqrt2" class="level2" data-number="12.3">
 <h2 data-number="12.3" class="anchored" data-anchor-id="looking-at-sqrt2"><span class="header-section-number">12.3</span> Looking at <span class="math inline">\(\sqrt{2}\)</span></h2>
 <p>Baudhayana stated that if a <em>square is constructed with the diagonal</em> of a square then the area of this new square would be twice the area of the original square. This is shown in the next figure:</p>
-<p><img src="../images/surds/right-triangle-1-1-root2.png" class="img-fluid" style="width:35.0%"> <img src="../images/surds/square-on-diagonal-root2-construction.png" class="img-fluid" style="width:60.0%"></p>
+<p><img src="../images/surds/code-right-triangle-1-1-root2.png" class="img-fluid" style="width:78.0%"></p>
+<p><img src="../images/surds/right-triangle-1-1-root2.png" class="img-fluid" style="width:76.0%"></p>
+<p><img src="../images/surds/code-square-on-diagonal-root2-construction.png" class="img-fluid" style="width:78.0%"></p>
+<p><img src="../images/surds/square-on-diagonal-root2-construction.png" class="img-fluid" style="width:57.0%"></p>
 <p>You can create your own squares of different length and create the diagonal squares using perpendicular at a point and the length of the diagonal. <span class="math inline">\(\sqrt{2}\)</span> is a side of a square whose area is 2. The expression <span class="math inline">\(\sqrt{2}\ ^{2}\)</span> is the question - what is the area of square with a side of a square whose area is 2. The answer is obviously 2 or <span class="math inline">\(\sqrt{2}\ ^{2}\)</span>=2.</p>
 <p>A popular expression used is the the square of a square root cancel out. Does this make sense from the above example of <span class="math inline">\(\sqrt{2}\)</span>?</p>
 <p>What would be the approximate length of <span class="math inline">\(\sqrt{2}\)</span>? We know <span class="math inline">\(\sqrt{1} &lt; \sqrt{2} &lt; \sqrt{4}\)</span> i.e.&nbsp;<span class="math inline">\(1 &lt; \sqrt{2} &lt; 2\)</span>. Let us attempt to construct a square with an area of 2 of length between 1 and 2.</p>
-<p><span class="math inline">\(1.1^{2} = 1.21\)</span> (As <span class="math inline">\(11^{2} = 121\)</span>)<img src="../images/surds/square-1pt4-equals-1pt96-area.png" class="img-fluid" style="width:55.0%"><img src="../images/surds/square-1pt4-equals-1pt96-area-copy.png" class="img-fluid" style="width:55.0%"></p>
+<p><span class="math inline">\(1.1^{2} = 1.21\)</span> (As <span class="math inline">\(11^{2} = 121\)</span>)</p>
 <p><span class="math inline">\(1.2^{2} = 1.44\)</span> (As <span class="math inline">\(12^{2} = 144\)</span>)</p>
 <p><span class="math inline">\(1.3^{2} = 1.69\)</span> (As <span class="math inline">\(13^{2} = 169\)</span>)</p>
 <p><span class="math inline">\(1.4^{2} = 1.96\)</span> (As <span class="math inline">\(14^{2} = 196\)</span>)</p>
+<p><img src="../images/surds/code-square-1pt4-equals-1pt96-area.png" class="img-fluid" style="width:77.0%"></p>
+<p><img src="../images/surds/square-1pt4-equals-1pt96-area.png" class="img-fluid" style="width:65.0%"></p>
 <p><span class="math inline">\(1.5^{2}\)</span> crosses 2 and the length is between 1.4 and 1.5.</p>
 <p>In India it was stated that these lengths could be drawn accurately e.g.&nbsp;as a diagonal of a square of size 1, but not measured accurately!</p>
 <p>The measurement would always be approximate e.g.&nbsp;see attempting to get a square of area 2 with decimal numbers. In this case with 1 decimal place I got 1.4. This will give a square of area 1.96 which has a small part or <em>ansha</em> that is left from reaching 2.</p>
@@ -363,7 +367,8 @@ window.Quarto = {
 <section id="drawing-surds" class="level2" data-number="12.4">
 <h2 data-number="12.4" class="anchored" data-anchor-id="drawing-surds"><span class="header-section-number">12.4</span> Drawing Surds</h2>
 <p>Let’s look at how easy it is to draw surds. The simplest, and yet tedious way is to keep drawing triangles with <em>koti</em> as 1 and the <em>bujha</em> as the last drawn <em>karna</em> as shown below:</p>
-<p><img src="../images/surds/spiral-root2-root3-root4-number-line.png" class="img-fluid" style="width:100.0%"></p>
+<p><img src="../images/surds/code-spiral-root2-root3-root4-number-line.png" class="img-fluid" style="width:81.0%"></p>
+<p><img src="../images/surds/spiral-root2-root3-root4-number-line.png" class="img-fluid" style="width:78.0%"></p>
 <p>We know that the <em>karna</em> of the 1x1 triangle (square) =<span class="math inline">\(\sqrt{{1^{2} + 1^{2}}_{}} = \sqrt{2}\)</span></p>
 <p>Draw an arc with this <em>karna</em> till it cuts the horizontal line and becomes the new <em>bujha</em></p>
 <p>Using <span class="math inline">\(\sqrt{2}\)</span> as the <em>bujha</em> (base) and koti (height)=1⇒<em>karna</em>=<span class="math inline">\(\sqrt{{{\sqrt{2}}^{2} + 1^{2}}_{}} = \sqrt{2 + 1} = \sqrt{3}\)</span></p>
@@ -372,7 +377,8 @@ window.Quarto = {
 <p>We also notice that at every perfect square number e.g.&nbsp;4, 9, 16 the result will be a natural number 2, 3, 4, etc and not a <em>surd</em>.</p>
 <p>We obviously need a faster way to draw the result. But, we notice, that when a number lies between two perfect squares we can start with the lower perfect square allowing a faster way to draw the target. The best technique is to write the target number as a sum of perfect squares e.g.&nbsp;for <span class="math inline">\(\sqrt{40}\)</span> we can take the closest square number <span class="math inline">\(\sqrt{36} = 6\)</span> and express</p>
 <p><span class="math inline">\(\sqrt{40} = \sqrt{36 + 4}\)</span>.</p>
-<p><img src="../images/surds/draw-root40-from-6-and-2.png" class="img-fluid" style="width:35.0%"></p>
+<p><img src="../images/surds/code-draw-root40-from-6-and-2.png" class="img-fluid" style="width:78.0%"></p>
+<p><img src="../images/surds/draw-root40-from-6-and-2.png" class="img-fluid" style="width:62.0%"></p>
 <p>We point out a common confusion. Please note: <span class="math inline">\(\sqrt{\mathbf{36 + 4}}\mathbf{} \neq \sqrt{\mathbf{36}}\mathbf{+}\sqrt{\mathbf{4}}\)</span></p>
 <p>The <em>left side is a triangle</em> (rectangle) shows above with the squre root of the numbers being the <em>bujha</em> and <em>koti</em> and the result the <em>karna</em>,</p>
 <p>the <em>right side is just two straight lines</em> in the same direction adding up to 8 i.e <span class="math inline">\(\sqrt{36} + \sqrt{4}\)</span> = 6+2 = 8</p>
@@ -381,20 +387,17 @@ window.Quarto = {
 <p><a href="https://polypad.amplify.com/p/m1uApMLRxP7HIA">Example 1</a> <span class="math inline">\(\sqrt{113} = \sqrt{100 + 9 + 4} = \sqrt{10^{2} + 3^{2} + 2^{2}}\)</span></p>
 <p>Get <span class="math inline">\(\sqrt{109} = \sqrt{100 + 9}\)</span> i.e.&nbsp;bujha=10 (<span class="math inline">\(\sqrt{100}\)</span>), koti=3⇒karna=<span class="math inline">\(\sqrt{109}\)</span></p>
 <p>Get <span class="math inline">\(\sqrt{113} = \sqrt{109 + 4}\)</span> i.e.&nbsp;bujha=<span class="math inline">\(\sqrt{109}\)</span> (above), koti=2⇒karna=<span class="math inline">\(\sqrt{113}\)</span></p>
-<p><img src="../images/surds/draw-root113-from-10-3-2.png" class="img-fluid" style="width:74.0%"></p>
+<p><img src="../images/surds/code-draw-root113-from-10-3-2.png" class="img-fluid" style="width:78.0%"></p>
+<p><img src="../images/surds/draw-root113-from-10-3-2.png" class="img-fluid" style="width:75.0%"></p>
 <p>Once you draw these you can also measure the value, as 100&lt;113&lt;121 we do expect the number to be between 10 and 11 as we see above.</p>
 <p><a href="https://polypad.amplify.com/p/zJpaRJwCGJkiA">Example 2</a> <span class="math inline">\(\sqrt{69} = \sqrt{64 + 4 + 1} = \sqrt{8^{2} + 2^{2} + 1^{2}}\)</span></p>
 <p>Get <span class="math inline">\(\sqrt{68} = \sqrt{64 + 4}\)</span> i.e.&nbsp;bujha=8 (<span class="math inline">\(\sqrt{64}\)</span>), koti=2(<span class="math inline">\(\sqrt{4}\)</span>)⇒karna=<span class="math inline">\(\sqrt{68}\)</span></p>
 <p>Get <span class="math inline">\(\sqrt{69} = \sqrt{68 + 1}\)</span> i.e.&nbsp;bujha=<span class="math inline">\(\sqrt{68}\)</span> (above), koti=1(<span class="math inline">\(\sqrt{1}\)</span>)⇒karna=<span class="math inline">\(\sqrt{69}\)</span></p>
-<p><img src="../images/surds/draw-root69-from-8-2-1.png" class="img-fluid" style="width:69.0%"></p>
+<p><img src="../images/surds/code-draw-root69-from-8-2-1.png" class="img-fluid" style="width:78.0%"></p>
+<p><img src="../images/surds/draw-root69-from-8-2-1.png" class="img-fluid" style="width:74.0%"></p>
 <p><a href="https://polypad.amplify.com/p/JbOfVzgHhXf9SQ">Example 3</a>: <span class="math inline">\(\sqrt{142} = \sqrt{121 + 16 + 4 + 1} = \sqrt{11^{2} + 4^{2} + 2^{2} + 1^{2}}\)</span></p>
-<p><img src="../images/surds/draw-root142-from-11-4-2-1.png" class="img-fluid" style="width:79.0%"></p>
-<section id="note-on-snapping-in-polypad" class="level3" data-number="12.4.1">
-<h3 data-number="12.4.1" class="anchored" data-anchor-id="note-on-snapping-in-polypad"><span class="header-section-number">12.4.1</span> Note on snapping in Polypad</h3>
-<p><img src="../images/surds/polypad-settings-snapping.png" class="img-fluid" style="width:18.0%"></p>
-<p>Polypad has grids on my default. The default is to select points on the grid or snap to the grip. This is of course not possible for true surds which will not be whole numbers fitting on the grid, so you need to turn the snapping off. Go to the settings tab and turn on authoring mode and then turn off Snapping.</p>
-<p>You should then be able to do the projects as described above in Polypad.</p>
-</section>
+<p><img src="../images/surds/code-draw-root142-from-11-4-2-1.png" class="img-fluid" style="width:78.0%"></p>
+<p><img src="../images/surds/draw-root142-from-11-4-2-1.png" class="img-fluid" style="width:75.0%"></p>
 </section>
 <section id="approximate-value-of-surds" class="level2" data-number="12.5">
 <h2 data-number="12.5" class="anchored" data-anchor-id="approximate-value-of-surds"><span class="header-section-number">12.5</span> Approximate value of Surds</h2>
@@ -420,7 +423,8 @@ window.Quarto = {
 <p>Where <span class="math inline">\(s\)</span> is a number &lt; 1 as</p>
 <p>If ~ <span class="math inline">\(2a \approx 2x15 = 30\)</span> had been added to 225 we would have got <span class="math inline">\(s \approx 1\)</span>.</p>
 <p>As in picture below we can take a linear approximation, which simply means we can use the rule of three to find <span class="math inline">\(s\)</span></p>
-<p><img src="../images/surds/linear-approximation-root-225-to-256.png" class="img-fluid" style="width:54.0%"></p>
+<p><img src="../images/surds/code-linear-approximation-root-225-to-256.png" class="img-fluid" style="width:79.0%"></p>
+<p><img src="../images/surds/linear-approximation-root-225-to-256.png" class="img-fluid" style="width:67.0%"></p>
 <p>(<em>pramana, pramanaphala, iccha, icchaphala</em>)</p>
 <p>(30,1,20,?)</p>
 <p><span class="math display">\[s \approx \frac{20}{30} = \frac{2}{3} = 0.66\]</span></p>
