@@ -46,7 +46,7 @@ To this when we add the $\frac{3}{4}$ we already had to get $\frac{11}{4}$.
 
 A short cut for the *improper numerator is to multiply the denominator with the whole and add the numerator*. The *denominator* represents the *kind of piece and does not change*.
 
-Can you make a project with your own numbers in polypad to understand and practice this shortcut in polypad?
+Can you make a script with your own numbers in Snap! to understand and practice this shortcut? Use the block draw fraction with a mixed number such as 2 3/4 and count the pieces.
 
 We use mixed fractions when we want to understand the number. We use improper fractions when we want to do operations with them.
 
@@ -96,13 +96,13 @@ Similarly ⅓ is divided into 7 pieces each then each piece is also 1/21 size an
 
 These are called equivalent fractions as the size gets smaller, but the number of pieces selected also increases leaving the fraction unchanged.
 
-Equivalent fractions are built into polypad, explore this and also explore with the Snap project with random fractions and their equivalent fractions. [Here is an example](https://snap.berkeley.edu/snap/snap.html#present:Username=sribhavania1&ProjectName=CompareFraction):
+Here is an example of the equivalent fractions of ⅔:
 
 ![](../images/fractions/code-equivalent-fractions-of-2by3.png){width="75%"}
 
 ![](../images/fractions/equivalent-fractions-of-2by3.png){width="76%"}
 
-You can repeatedly copy the fractions and click on the split feature.
+Change the fraction in the script to see the equivalent fractions of your own fraction.
 
 This is of course the idea of finding the smallest denominator that is a multiple of both the denominators. This is referred to as the least common multiple (LCM) of the denominators. Invariably, this requires factorization and the need to know divisibility rules.
 
@@ -120,7 +120,7 @@ With a whole number multiplied by a fraction doesn't this look very much like co
 
 What if the numerator is not one e.g. in ⅔ the numerator is 2. What would be ⅔ of 12. This is 2 out of every 3. As there are 4 3s in 12 we get 2x4=8 i.e. 12\*⅔ = 8. This is same as multiplying 12 with 2 and dividing by 3 or 24 pieces of ⅓.
 
-Take the next few questions and see if you can visualize them in polypad.
+Take the next few questions and see if you can visualize them in Snap! with the block draw fraction. For the first question type 8 x 1/2.
 
 1.  Nila had 8 idlis. She gives half of the idlis to her best friend, Surya. How many idlis does Surya get?
 
@@ -136,7 +136,7 @@ What about fractions multiplied by fractions? We ask a similar question what is 
 
 *Visualization using whole as circle*
 
-Here is a [project with the visualization](http://polypad.org/7VWMak2Xf8dp0Q) given below:
+The visualization is given below:
 
 1)  For $\frac{1}{3} \times \frac{1}{4}$ We can take a ⅓ and divide it into 4 pieces and select one of these pieces.
 
@@ -172,11 +172,11 @@ Remembering that multiplication is area we can see that even if the pieces are f
 
 ![](../images/fractions/multiply-11-by-half-strips.png){width="75%"}
 
-As can be seen the result of multiplying 11 by a ½ are 11 pieces of ½ =11/2 =5-½. You can explore other fraction to whole number multiplication in [this project](https://polypad.amplify.com/p/8Qw0dvee6x4T8Q#solids).
+As can be seen the result of multiplying 11 by a ½ are 11 pieces of ½ =11/2 =5-½.
 
 **Square visualization**
 
-When multiplying fraction by fraction with area method we can use the area method. Let's look at the visualization of fraction multiplication with squares. We have created this module in Snap. This module is not automatically available in polypad, but you can create it by hand in polypad as in [this project.](https://polypad.amplify.com/p/YGllnLccZgwgw)
+When multiplying fraction by fraction with area method we can use the area method. Let's look at the visualization of fraction multiplication with squares. We have created this module in Snap.
 
 In the square visualization of a fraction module, a square is divided into equal parts corresponding to the denominator, and numerator number of parts that are shaded. The other two inputs x, y represent the left top point of the square.
 

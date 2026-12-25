@@ -100,9 +100,7 @@ Can you see that this works because with each x10 the ones-\>tens, tens-\>hundre
 
 \
 
-![](../images/four-operations/polypad-screen-place-value-blocks.png){width="70%"}
-
-If you do not use this you yet should make your own projects to convince yourself of these. Explore the numbers section of polypad and create your own number and your own visualization for multiplying by 10.
+If you do not use this you yet should make your own projects to convince yourself of these. In Snap! use the block show dienes with your own number, such as 57, and then with the number multiplied by 10, which is 570. Compare the two pictures.
 
 ### Two-digit multiplication
 
@@ -244,7 +242,7 @@ A better estimate is 40x80=3200 , 37 goes up by +3 and 88 goes down by -8 (error
 
 *Projects with Snap*
 
-As promised we have modules for numbers and multiplication with Snap as well. A programming language helps generalize the specific examples we worked with using Polypad above.
+As promised we have modules for numbers and multiplication with Snap as well. A programming language helps generalize the specific examples we worked with above.
 
 ![](../images/four-operations/code-number-grid-35x27.png){width="76%"}
 
@@ -314,7 +312,7 @@ MMDCLXIV+DCLXVI = MMCCCXXX
 
 2664 +666 = 3330
 
-Multiply 65x53=3445 and compare the efficiency of multiplication between Roman numerals and the Indian decimal system. The **romanMultiTable** is a command block that uses the **romanMulti** (reporter that returns a table with decimal numbers shown below in brackets) and **deci2roman** (reporter that converts it into roman numerals) and creates a table of roman numeral multiplications. Here is an example [snap project](https://snap.berkeley.edu/project?username=atchudhan17&projectname=romanMultiplication) that does the multiplication in roman numerals for you.
+Multiply 65x53=3445 and compare the efficiency of multiplication between Roman numerals and the Indian decimal system. The **romanMultiTable** is a command block that uses the **romanMulti** (reporter that returns a table with decimal numbers shown below in brackets) and **deci2roman** (reporter that converts it into roman numerals) and creates a table of roman numeral multiplications.
 
 ![](../images/four-operations/code-roman-multiplication-65x53.png){width="64%"}
 
@@ -362,7 +360,7 @@ You can directly divide in place and write each digit on top of the correspondin
 
 10 ones give 5 ones each.\
 \
-Can you do inplace division with numbers in the tables from 1-10? If not, can you see where you are confused and what project you can make in polypad to help you remove the confusion?
+Can you do inplace division with numbers in the tables from 1-10? If not, can you see where you are confused and what script you can make in Snap! to help you remove the confusion?
 
 #### Multiplication and its two division stories
 

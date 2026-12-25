@@ -2,7 +2,7 @@
 
 ## Divisibility Rules
 
-Divisibility rules allow us to see patterns to determine if a number is divisible by smaller numbers. We will look at the divisibility of 2, 3, 4, 5, 7, 9, 10, 11 (Many look for the prime number divisibility, but this is not necessary for fractions). Here is the polypad [project](http://polypad.org/lyhQycKH5ifQw) with the visuals for you to work with specific numbers.
+Divisibility rules allow us to see patterns to determine if a number is divisible by smaller numbers. We will look at the divisibility of 2, 3, 4, 5, 7, 9, 10, 11 (Many look for the prime number divisibility, but this is not necessary for fractions).
 
 ### Divisibility Rule for 2, 5, 10
 
@@ -195,7 +195,7 @@ The light rows are divisible by 7 by design and so is the 5x7.
 
 What is left 3x47-6x5 needs to be divisible by 7. 3 is not divisible by 7 so the length needs to be divisible by 7.
 
-Reorganizing -6x5=-3x(-2x5) implies that this length is 47-2x5 needs to be divisible by 7. As 37 is not divisible by 7 ⇒ 475 is not divisible by 7. You can play with this [project](https://polypad.amplify.com/p/wb3KfRKHLELWcQ) here.
+Reorganizing -6x5=-3x(-2x5) implies that this length is 47-2x5 needs to be divisible by 7. As 37 is not divisible by 7 ⇒ 475 is not divisible by 7.
 
 You can generalize this algebraically. Represent a number *n =* 10*y+x*.
 
@@ -243,7 +243,7 @@ For addition and subtraction of fractions we need the fractions to be the same s
 
 However, quite often there are common factors and knowing the smallest denominator allows numbers to stay small and allows easier calculations. The lowest common multiple (LCM) refers to the smallest (lowest) number that both numbers (common) have in their tables (multiple). The largest factor that was common is termed as the greatest common divisor (GCD).
 
-Explore polypad for the prime factor circles take numbers 12 and 18.
+Explore the prime factor circles in Snap! with the block show factor circles. Take the numbers 12 and 18, and then try your own numbers.
 
 ![](../images/divisibility-lcm-gcd/code-factor-circles-lcm-gcd-12-and-18.png){width="79%"}
 
@@ -265,7 +265,7 @@ We can see here that in the right side we have done the same calculation and the
 
 Hence, the Big X and small x shifts to the factorization part with smaller numbers.
 
-You can play with polypad to visualize these. It allows for splitting fractions till they are the same size. You can also switch off "unit fractions" to display the net fractions. You can merge fractions when the denominator is the same and then again turn off "unit fractions" to see the sum.
+You can play with the block draw fraction in Snap! to visualize these. First type the sum, such as 5/12 + 7/18. Then split the pieces of each fraction till they are the same size, by typing 3/3 x 5/12 and 2/2 x 7/18. When the denominator is the same you can add the pieces: 15/36 + 14/36. Change the numbers in the script to try your own fractions.
 
 ![](../images/divisibility-lcm-gcd/code-add-unlike-fractions-circles-steps.png){width="78%"}
 
@@ -279,7 +279,7 @@ Similarly, in subtraction too you need to subtract the pieces of the same size. 
 
 $$\frac{13}{18} - \frac{- 4}{15},\ \ \frac{- 8}{18} - \frac{13}{24},\ \frac{3}{4} - \frac{1}{8}$$
 
-Use the above method to solve the following. What kinds of fractions can you create a project in polypad? You can go up to a denominator of 60.
+Use the above method to solve the following. What kinds of fractions can you show with a script in Snap!? You can go up to a denominator of 60.
 
 There are many other situations where GCD and LCM can be used where there can be common factors.
 
@@ -316,7 +316,3 @@ If we took the common height=2 (1/6 of the optimal)
 then the breath=12 (6x larger than optimal breath) and length=18 (6x larger than optimal length)
 
 This gives a volume of 6x higher than the optimal volume (LCM).
-
-You can create your own polypad project for looking at GCD and LCM as common height and smallest volume explore polypad [project](http://polypad.org/Drp7eQnE40JuzQ).
-
-Play with the snap [project](https://snap.berkeley.edu/project?username=ilakyaarasi&projectname=Lcm%2cGcd%20volume) for looking at the smallest volume.

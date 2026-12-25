@@ -22,8 +22,6 @@ We can extend this further and imagine the next (smaller) digit to the right is 
 
 The, next (smaller) digit to the right is $\frac{1}{10}$ of a hundredth = $\frac{1}{10}$x$\frac{1}{100}$=$\frac{1}{1000}$ one part out of thousand of one called **thousandth**.
 
-You can see the [project](http://polypad.org/0LOMZxPciSN3Gg) to and explore if you can make a hundredth , or if combining 10 tenths does give a one and so on.
-
 The power of extending the decimal system is that we can use all the operations as we did before just retaining the appropriate location of the decimal point.
 
 ## Visualization for decimals
@@ -34,7 +32,7 @@ For most of you decimals are not actually new and you have also seen it as part 
 
 ![](../images/decimals/ruler-lengths-3pt6-and-5pt2.png){width="69%"}
 
-Use polypad to draw and measure your own lines.
+Use the block show decimal in Snap! to draw your own lines. Change the numbers in the script, for example to 4.7, and measure the lines.
 
 Next you may be familiar with graph sheets. Graph sheets are great to see the solid squares as wholes or ones. Each whole is divided vertically and horizontally into 10 pieces giving a 100 small squares within one whole square. Of course, in a graph sheet the solid line are 1 cm apart and the thin lines are $\frac{1}{10}$ cm (1 mm) apart.
 
@@ -42,7 +40,7 @@ Next you may be familiar with graph sheets. Graph sheets are great to see the so
 
 ![](../images/decimals/graph-paper-tenths-and-hundredths.png){width="40%"}
 
-The first graph paper shows 0.1, one vertical strip when a whole is divided by 10. A horizontal strip, or any 10 small (0.01) squares, would also be 0.1. The second shows 2.3, which covers two full squares as well as three vertical 0.1. The third shows 1.54, which has 1 full square, 5 vertical 0.1 and 4 small or 0.01 squares. You can create your own shapes and play with up to two digits using area with a virtual graph sheet with the same link given above.
+The first graph paper shows 0.1, one vertical strip when a whole is divided by 10. A horizontal strip, or any 10 small (0.01) squares, would also be 0.1. The second shows 2.3, which covers two full squares as well as three vertical 0.1. The third shows 1.54, which has 1 full square, 5 vertical 0.1 and 4 small or 0.01 squares. You can create your own shapes and play with up to two digits using area with a virtual graph sheet.
 
 The addition of two decimal numbers (with two decimal digits) is then just a matter of counting all the squares covered by the two shapes together. As already mentioned, 10x0.01=0.1 and 10x0.1=1. See if you can make your own projects to add numbers.
 
@@ -59,8 +57,6 @@ For 2.5, split length between 2 and 3 in 10 pieces, 2.5 is at the fifth division
 For 2.54, zoom in and split the length between 2.5 and 2.6 in 10 pieces, 2.54 is at the fourth division.
 
 For 2.547, zoom in and split the length between 2.54 and 2.55 in 10 pieces, 2.547 is the seventh division.
-
-The snap! Project is also available [here](https://snap.berkeley.edu/snap/snap.html#present:Username=sanjeevranganathan&ProjectName=shownumber_v9). An equivalent polypad project is also available at this [Link](http://polypad.org/yo7gHYLDOiCkGQ). Play with the snap project and get an hang of the different decimal numbers.
 
 ## Leading and Trailing zeros with decimal point
 
@@ -156,7 +152,7 @@ We can see that the decimal point moves to the right by 1 digit. In fact, the de
 
 Let's attempt to understand the multiplication of decimal numbers works visually.
 
-We will use the number grid we used before along with the number line with 10 divisions to represent one digit of decimal (and width of 10 to match the number grid). You can play with the polypad project and change the numbers and check your understanding. We will take 2.9x1.3.
+We will use the number grid we used before along with the number line with 10 divisions to represent one digit of decimal (and width of 10 to match the number grid). You can play with the draw number grid script below and change the numbers and check your understanding. We will take 2.9x1.3.
 
 While this resembles the grid we saw earlier, it is more convenient in showing
 
@@ -226,9 +222,9 @@ $\frac{1}{5} = \ \frac{1x2}{5x2} = \frac{2}{10} = 0.2$ one fifth of 10 is 2 so 2
 
 $\frac{1}{8} = \ \frac{1x125}{8x125} = \frac{125}{1000} = 0.125$ as 125 thousandth is 0.125
 
-Here is an image of one exploration. Use this project and explore further.
+Explore further with the block draw fraction in Snap!. Set the label to decimal and it writes the decimal on each piece, such as 0.125 for 1/8.
 
-A nice way to visualize fraction to decimal is to divide the perimeter of a circle into 100 parts and see where the base fractions from ½ to 1/10 fit. In polypad all fractions are available as their decimal counter parts as well as their decimal and percentage (looked at later). This only gives the additional part as some fractions may not fit perfectly into two decimal digits.
+A nice way to visualize fraction to decimal is to divide the perimeter of a circle into 100 parts and see where the base fractions from ½ to 1/10 fit. The block draw fraction can label the pieces as a fraction, a decimal or a percentage (looked at later). This only gives the additional part as some fractions may not fit perfectly into two decimal digits.
 
 The second way is to do long division while keeping the place-value of digit being derived in mind.
 

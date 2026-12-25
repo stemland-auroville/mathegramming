@@ -110,9 +110,9 @@ the *right side is just two straight lines* in the same direction adding up to 8
 
 The karna is a short cut and will be less than the two sides added to each other.
 
-Let's work with examples in polypad to experience this better.
+Let's work with examples to experience this better.
 
-[Example 1](https://polypad.amplify.com/p/m1uApMLRxP7HIA) $\sqrt{113} = \sqrt{100 + 9 + 4} = \sqrt{10^{2} + 3^{2} + 2^{2}}$
+Example 1 $\sqrt{113} = \sqrt{100 + 9 + 4} = \sqrt{10^{2} + 3^{2} + 2^{2}}$
 
 Get $\sqrt{109} = \sqrt{100 + 9}$ i.e. bujha=10 ($\sqrt{100}$), koti=3⇒karna=$\sqrt{109}$
 
@@ -124,7 +124,7 @@ Get $\sqrt{113} = \sqrt{109 + 4}$ i.e. bujha=$\sqrt{109}$ (above), koti=2⇒karn
 
 Once you draw these you can also measure the value, as 100\<113\<121 we do expect the number to be between 10 and 11 as we see above.
 
-[Example 2](https://polypad.amplify.com/p/zJpaRJwCGJkiA) $\sqrt{69} = \sqrt{64 + 4 + 1} = \sqrt{8^{2} + 2^{2} + 1^{2}}$
+Example 2 $\sqrt{69} = \sqrt{64 + 4 + 1} = \sqrt{8^{2} + 2^{2} + 1^{2}}$
 
 Get $\sqrt{68} = \sqrt{64 + 4}$ i.e. bujha=8 ($\sqrt{64}$), koti=2($\sqrt{4}$)⇒karna=$\sqrt{68}$
 
@@ -134,7 +134,7 @@ Get $\sqrt{69} = \sqrt{68 + 1}$ i.e. bujha=$\sqrt{68}$ (above), koti=1($\sqrt{1}
 
 ![](../images/surds/draw-root69-from-8-2-1.png){width="74%"}
 
-[Example 3](https://polypad.amplify.com/p/JbOfVzgHhXf9SQ): $\sqrt{142} = \sqrt{121 + 16 + 4 + 1} = \sqrt{11^{2} + 4^{2} + 2^{2} + 1^{2}}$
+Example 3: $\sqrt{142} = \sqrt{121 + 16 + 4 + 1} = \sqrt{11^{2} + 4^{2} + 2^{2} + 1^{2}}$
 
 ![](../images/surds/code-draw-root142-from-11-4-2-1.png){width="78%"}
 

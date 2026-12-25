@@ -48,8 +48,6 @@ As you keep adding percentages, it will fill the gap. Use the sum so far, writte
 
 This picture shows 10 orange parts. Each part is 10% of 345. Using 10 such parts it fills the bar and the number is also 345.
 
-[Link](https://snap.berkeley.edu/project?username=atchudhan17&projectname=Fraction2Percent%20remix%20remix) for the project
-
 ## Simple Interest:
 
 **Simple interest** is the extra money you have to pay when you borrow money. It\'s like paying a fixed fee every year for using someone else\'s money. The amount you pay depends on how much you borrow and the percentage rate you\'re charged. Every year, you pay the same amount of interest, and it doesn't change until you finish paying back the money.

@@ -38,31 +38,37 @@ We will distinguish between the symbol minus which is an *operator* from a *nega
 
 ## Integer as Tokens: Addition
 
-Have you played the game Othello? There are tokens (game counters) of two colors. If you take say the black color as positive then you can take the white color as negative. Polypad has rectangles with two colors and with +1 and -1 written inside to represent tokens.
+Have you played the game Othello? There are tokens (game counters) of two colors. If you take say one color as positive then you can take the other color as negative. Here the red tokens (with a + sign) are positive and the black tokens (with a - sign) are negative.
 
-First we can look at positive numbers as we already know them. Take addition of integers with tokens, if we take positive tokens and add to it positive tokens we get more positive tokens e.g. 5 and 3 gives 5+3=8. Polypad allows you to overlap tokens to be added/combined together.
+First we can look at positive numbers as we already know them. Take addition of integers with tokens, if we take positive tokens and add to it positive tokens we get more positive tokens e.g. 5 and 3 gives 5+3=8.
 
-![](../images/integers/tokens-add-5-plus-3-combining.png){width="47%"} ![](../images/integers/tokens-add-5-plus-3-partly-combined.png){width="22%"} ![](../images/integers/tokens-add-5-plus-3-result-8.png){width="12%"}
+![](../images/integers/code-tokens-add-5-plus-3.png){width="74%"}
+
+![](../images/integers/tokens-add-5-plus-3.mp4){width="70%"}
 
 If we take negative tokens and add to it negative tokens we get more negative tokens. -5+(-3)=-8.
 
-![](../images/integers/tokens-add-neg5-plus-neg3-combining.png){width="52%"} ![](../images/integers/tokens-add-neg5-plus-neg3-partly-combined.png){width="24%"} ![](../images/integers/tokens-add-neg5-plus-neg3-result-neg8.png){width="13%"}
+![](../images/integers/code-tokens-add-neg5-plus-neg3.png){width="76%"}
+
+![](../images/integers/tokens-add-neg5-plus-neg3.mp4){width="70%"}
 
 If we have a combination of positive and negative tokens we can see that the common number cancel out (become zero) leaving the difference or the gap between the two. The larger of the two are left.
 
-![](../images/integers/tokens-add-5-plus-neg3-all-steps.png){width="48%"}
+![](../images/integers/code-tokens-add-5-plus-neg3.png){width="75%"}
+
+![](../images/integers/tokens-add-5-plus-neg3.mp4){width="70%"}
 
 5+(-3) = 2.
 
-![](../images/integers/tokens-add-5-plus-neg3-first-zero-pair.png){width="47%"}![](../images/integers/tokens-add-5-plus-neg3-remaining-zero-pairs.png){width="42%"}
+You can see how the positive and negative tokens combine to give zeros.
 
-You can experiment with the polypad project above. Polypad not only uses two different colors, but also states +1 and -1 for clarity in the tokens. You can see how the positive and negative tokens combine to give zeros.
+Here is another example with more negative tokens than positive tokens. In -8+3 the 3 positive tokens and 3 of the negative tokens cancel out, leaving 5 negative tokens i.e. -8+3=-5.
 
-Further a convenient bucket of zero is available that allows you to see the positive and negative numbers separately without combining and yet shows the final result. This is convenient to see the many cancellations or zeros created when a positive and negative number are combined.
+![](../images/integers/code-tokens-add-neg8-plus-3.png){width="74%"}
 
-![](../images/integers/bucket-add-neg8-plus-3-start.png){width="28%"}![](../images/integers/bucket-add-neg8-plus-3-dropping-in.png){width="29%"}![](../images/integers/bucket-add-neg8-plus-3-result-neg5.png){width="26%"}
+![](../images/integers/tokens-add-neg8-plus-3.mp4){width="70%"}
 
-Why the bucket of zero? The bucket of zero creates many pairs of zeros (both positive and negative tokens). We will use this feature to derive some rules for subtraction soon.
+A positive token and a negative token together are a zero pair. We will use zero pairs to derive some rules for subtraction soon.
 
 We can **summarize** this with three rules of addition of Bhramagupta written in terms of wealth and loan.
 
@@ -88,7 +94,13 @@ Deriving rules for many (8) possibilities of subtraction are more interesting as
 
 But what if you subtract 7 from 3 or 3-7. Without integers we would have thought this is not possible, what about now? You can see there are no 7 positive tokens to remove from just 3 positive tokens. In this case, you can add zero pairs (positive and negative together) and not change the number. Here you need to add 4 zero pairs to remove 7 positive tokens leaving behind negative 4 tokens i.e. 3-7=-4.
 
-![](../images/integers/tokens-subtract-7-minus-3.png){width="40%"} ![](../images/integers/tokens-subtract-3-minus-7-zero-pairs.png){width="36%"}
+![](../images/integers/code-tokens-subtract-7-minus-3.png){width="73%"}
+
+![](../images/integers/tokens-subtract-7-minus-3.mp4){width="70%"}
+
+![](../images/integers/code-tokens-subtract-3-minus-7.png){width="73%"}
+
+![](../images/integers/tokens-subtract-3-minus-7.mp4){width="70%"}
 
 You can also see is when you have -7-(-3), it is as easy as removing 3 negative tokens from 7 negative tokens leaving 4 negative tokens. Something, many children find quite difficult and confusing.
 
@@ -96,7 +108,9 @@ Can you make other such questions with positive and negative numbers and derive 
 
 Did you get all 8 rules depending on which numbers were bigger. Can you synthesize it or make it smaller? One possibility of making the rules more concise is to convert the subtraction rules by changing flipping sign to a addition rule. How? Let us take the same example we started with of 3-7 and added 4 zero pairs. Another way to thing about the problem is that when I need to remove 7 tokens it is like adding a negative 7 token.
 
-![](../images/integers/tokens-3-minus-7-as-3-plus-neg7.png){width="36%"}-
+![](../images/integers/code-tokens-3-minus-7-by-flip.png){width="76%"}
+
+![](../images/integers/tokens-3-minus-7-by-flip.mp4){width="70%"}
 
 We synthesize two rules of subtraction, with the understanding that if a loan is cancelled it is like having more wealth and if we are to remove wealth it is like adding a loan.
 
@@ -114,43 +128,47 @@ In the example of 3-7 we can look at it as 3+(-7)=-4 reduce it to the addition r
 
 **Snap modules**
 
-We can look at a few snap project visualizations as well as the modules available for you. You can see that we have changed the visualization from the +1, -1 buckets to just + and - symbols in different colors. You can similarly be creative and have your own visualizations in time.
+We can look at a few snap project visualizations as well as the modules available for you. The block show integers made the pictures above. Type a question and it draws the tokens and works it out step by step. You can similarly be creative and have your own visualizations in time.
 
 Let's see snap projects
 
-![](../images/integers/snap-tokens-7-and-neg3.png){width="41%"}
+![](../images/integers/code-tokens-7-and-neg3.png){width="73%"}
 
-Here, -3 is represented using the blue colored tokens (also with a negative sign within) and positive number 7 is represented using the orange tokens (also with a positive sign within).
+![](../images/integers/tokens-7-and-neg3.png){width="46%"}
 
-The integer token module takes the location (star_x and start_y) to start drawing and the values as positive or negative tokens. Below is an example of two integers -8 and 4.
+Here, -3 is represented using the black tokens (also with a negative sign within) and positive number 7 is represented using the red tokens (also with a positive sign within).
 
-![](../images/integers/snap-tokens-neg8-and-4.png){width="53%"}![](../images/integers/code-tokens-neg8-and-4.png){width="39%"}
+The inputs of show integers are the question, the step and the pause between the steps. Step 0 shows only the question. Below is an example of two integers -8 and 4.
+
+![](../images/integers/code-tokens-neg8-and-4.png){width="72%"}
+
+![](../images/integers/tokens-neg8-and-4.png){width="55%"}
 
 E.g. integer addition using tokens
 
-An additional module is also available to show what happens when the positive and negative numbers are added. Let's take an example of when we add the -8+4. Four pairs of the positive and negative tokens will get cancelled. For the sum of integers using tokens, we remove the zeros and take the remaining as answers.
+With auto as the step, the same block shows what happens when the positive and negative numbers are added. Let's take an example of when we add the -8+4. Four pairs of the positive and negative tokens will get cancelled. For the sum of integers using tokens, we remove the zeros and take the remaining as answers.
 
-![](../images/integers/snap-tokens-neg8-plus-4-zeros-removed.png){width="58%"}
+![](../images/integers/code-tokens-neg8-plus-4.png){width="74%"}
 
-Here we have 4 zeros and an *a* and *b* variable with the result.
+![](../images/integers/tokens-neg8-plus-4.mp4){width="70%"}
 
-![](../images/integers/code-number-of-zeros.png){width="64%"}
+Here we have 4 zero pairs and the result is -4.
 
 Can you think of some animations you can do to bring the two numbers together and then use the zeros animation to show them combining? What kind of projects can you think of with integer addition in these ways?
 
-Here is a link to the the project that shows random positive and negative numbers being added:\
+When there are not enough tokens to remove, the block first adds zero pairs (pairs of positive and negative tokens). To remove 5 from 0 it adds 5 zero pairs.
 
-The same module is used to print the tokens with start_x, start_y and values as inputs. To add the zeros (pair of positive and negative tokens) another module is used to print the pair of tokens. Then to remove the tokens, a module called remove integers which takes the x and y coordinates and a value to remove the integers.
+![](../images/integers/code-five-zero-pairs.png){width="71%"}
 
-![](../images/integers/snap-five-zero-pairs.png){width="34%"}![](../images/integers/code-five-zero-pairs.png){width="52%"}
+![](../images/integers/five-zero-pairs.png){width="51%"}
 
-"No of zeros" module will print the pair of zeros according to the first integer. We pass the value of the first integer in the argument 'a'. As it decides inside the function, which pair should be used.
-
-![](../images/integers/snap-tokens-removed-neg5-and-4.png){width="31%"}![](../images/integers/code-remove-tokens-neg5-and-4.png){width="54%"}
-
-"remove integers" prints the costumes of the integers with a cross on it to show that it is removed.
+Each zero pair is worth 0, so adding zero pairs does not change the number. When the 5 positive tokens are removed, 5 negative tokens are left i.e. 0-5=-5.
 
 How about -8 - 4 i.e. remove four from negative eight. Since there are no positive tokens to remove you need to add zeros (equal positive and negative tokens) to have enough tokens to remove. In this case 4 zeros can be added and then the positive four tokens can be removed leaving 12 negative tokens.
+
+![](../images/integers/code-tokens-subtract-neg8-minus-4.png){width="74%"}
+
+![](../images/integers/tokens-subtract-neg8-minus-4.mp4){width="70%"}
 
 What kind of projects can you think of that you can create using the integer modules?
 
@@ -165,7 +183,9 @@ Once we are comfortable with integers and their basic addition and subtraction w
 
 On the number line the positive numbers are to the right of zero and negative numbers are to the left of zero.
 
-.![](../images/integers/number-line-neg6-to-6.png){width="81%"}
+![](../images/integers/code-number-line-neg6-to-6.png){width="74%"}
+
+![](../images/integers/number-line-neg6-to-6.png){width="81%"}
 
 Why a second method you may wonder?
 
@@ -177,7 +197,9 @@ Why a second method you may wonder?
 
 A number itself represents a location of how many steps are taken from 0 to the right when it is positive and to the left when it is negative e.g. 3 and -5
 
-![](../images/integers/number-line-3-and-neg5.png){width="100%"}
+![](../images/integers/code-number-line-3-and-neg5.png){width="71%"}
+
+![](../images/integers/number-line-3-and-neg5.png){width="38%"}
 
 Let us look at operations between numbers.
 
@@ -185,15 +207,21 @@ Let us look at operations between numbers.
 
 Addition of two numbers say 3+5 can be seen as steps to get a number attached to the end of the other. You start with the number 3 defined as three steps to the right of 0 and then taking 5 more steps to the right. This gives the location of 8 as the result.
 
-![](../images/integers/number-line-add-3-plus-5.png){width="100%"}
+![](../images/integers/code-number-line-add-3-plus-5.png){width="72%"}
+
+![](../images/integers/number-line-add-3-plus-5.png){width="57%"}
 
 When a negative number is added, say 3+(-5) we start at 3 and then take steps for (-5) i.e. 5 steps to the left from 3. This gives us a result of -2.
 
-![](../images/integers/number-line-add-3-plus-neg5.png){width="61%"}
+![](../images/integers/code-number-line-add-3-plus-neg5.png){width="73%"}
+
+![](../images/integers/number-line-add-3-plus-neg5.png){width="38%"}
 
 A negative number added to a negative number e.g. -2 +(- 2) first goes to -2 with two steps to the left and then again two more steps left -4 as shown below.
 
-![](../images/integers/number-line-add-neg2-plus-neg2.png){width="61%"}
+![](../images/integers/code-number-line-add-neg2-plus-neg2.png){width="74%"}
+
+![](../images/integers/number-line-add-neg2-plus-neg2.png){width="31%"}
 
 ## Integer Number line: Subtraction
 
@@ -201,13 +229,17 @@ Subtraction on the number line can be seen as changing direction of the steps of
 
 Hence, 3-5 is like flipping the direction of 5 (right) to -5 (left). This makes you reach -2.
 
-![](../images/integers/number-line-subtract-3-minus-5.png){width="58%"}
+![](../images/integers/code-number-line-subtract-3-minus-5.png){width="78%"}
+
+![](../images/integers/number-line-subtract-3-minus-5.png){width="38%"}
 
 Even though 5 is positive (steps to the right), when subtracting the direction 5 changes to left.
 
 Next, 3-(-5) is like flipping direction of -5 (left) to 5 (right). This makes you reach 8.
 
-![](../images/integers/number-line-subtract-3-minus-neg5.png){width="65%"}
+![](../images/integers/code-number-line-subtract-3-minus-neg5.png){width="67%"}
+
+![](../images/integers/number-line-subtract-3-minus-neg5.png){width="57%"}
 
 Another fun way to look at subtraction is a **target game**. Say, *a-b* can be looked at as the starting point *b* and the number of steps needed to get to target *a*. Take 5-3, here the starting point is 3 and target is 5 so 2 steps to the right or 2. Take 3-(-5), here starting point is -5 and the target is 3. How will you get from -5 to 3, by passing 5 right to reach 0 and then 3 more so total of 8.
 
@@ -249,49 +281,65 @@ Positive times negative = negative and
 
 3 x (-2)= 0 - 3 - 3 = -6
 
-![](../images/integers/number-line-multiply-neg3x2.png){width="100%"}
+![](../images/integers/code-number-line-multiply-3xneg2.png){width="68%"}
+
+![](../images/integers/number-line-multiply-3xneg2.png){width="44%"}
 
 Negative times negative = positive
 
-![](../images/integers/number-line-multiply-neg-times-neg.png){width="76%"}
+![](../images/integers/code-number-line-multiply-neg-times-neg.png){width="76%"}
+
+![](../images/integers/number-line-multiply-neg-times-neg.png){width="44%"}
 
 Multiplying with a positive number does not change sign so
 
 Negative times positive = negative
 
-![](../images/integers/number-line-multiply-neg-times-pos.png){width="77%"}
+![](../images/integers/code-number-line-multiply-neg-times-pos.png){width="78%"}
+
+![](../images/integers/number-line-multiply-neg-times-pos.png){width="44%"}
 
 and of course as always
 
 Positive times positive = positive
 
-![](../images/integers/number-line-multiply-pos-times-pos.png){width="82%"}
+![](../images/integers/code-number-line-multiply-pos-times-pos.png){width="74%"}
+
+![](../images/integers/number-line-multiply-pos-times-pos.png){width="44%"}
 
 Again, ***in multiplication if only one number is negative the product is negative.***
 
 What could be the other visualization? We could think of a staircase that goes up (positive) or down (negative) and moving forward (positive) or backward (negative) on this staircase to show multiplication.
 
-In snap we have a module of a sprite that can climb up and down something like a staircase to help you visualize this concept and create projects. If you create a staircase (in purple) that is going up. Then this represents the "step-height" (height/step) representing the first number. If the staircase goes up then the height/step is positive, else if the staircase goes down then the height/step is negative.
+In snap we have a module of a sprite that can climb up and down something like a staircase to help you visualize this concept and create projects. If you create a staircase that is going up. Then this represents the "step-height" (height/step) representing the first number. If the staircase goes up then the height/step is positive, else if the staircase goes down then the height/step is negative.
 
 The second number represents going forward or backward on this staircase. If the second number being multiplied is also positive then I go "forward" as many steps
 
 e.g. 5x3 is a height/step is 5 (upward staircase) and you take 3 steps forward. From (center) 0 and the object moves to a height of 15 up (positive).
 
-![](../images/integers/staircase-multiply-5x3.png){width="52%"}
+![](../images/integers/code-staircase-multiply-5x3.png){width="72%"}
+
+![](../images/integers/staircase-multiply-5x3.mp4){width="50%"}
 
 Note: We have used two different directions step-height (up/down) and number of steps (right/left) for a visualization.
 
 How about 5x-3=-15. If the second number being multiplied is negative then I go "backward" that many steps e.g. is 3 steps backward from 0 this gives me the final height which is -15.
 
-![](../images/integers/staircase-multiply-5xneg3.png){width="60%"}
+![](../images/integers/code-staircase-multiply-5xneg3.png){width="73%"}
+
+![](../images/integers/staircase-multiply-5xneg3.mp4){width="50%"}
 
 If the first number was negative then the "step-height" (height/step) is negative i.e. the staircase is going down e.g. -3x4. The second number (4) being multiplied is positive then I go "forward" that many (4) steps, this gives the final height as -12 as seen below.
 
-![](../images/integers/staircase-multiply-neg3x4.png){width="58%"}
+![](../images/integers/code-staircase-multiply-neg3x4.png){width="73%"}
+
+![](../images/integers/staircase-multiply-neg3x4.mp4){width="50%"}
 
 If the second number being multiplied is negative then I go "backward" that many steps e.g. -3x-4 is 4 steps backward this gives me the final height which is 12.
 
-![](../images/integers/staircase-multiply-neg3xneg4.png){width="55%"}
+![](../images/integers/code-staircase-multiply-neg3xneg4.png){width="73%"}
+
+![](../images/integers/staircase-multiply-neg3xneg4.mp4){width="50%"}
 
 Here is an example of a project which is a game, where you can move the sprite using the four arrow buttons, to move up, down, left and right. Using that we moved one step on the top which is 5.
 

@@ -1,0 +1,1 @@
+<script app="Snap! 12.4, https://snap.berkeley.edu" version="2"><custom-block s="show integers %s step %s pause %n secs subtract by %s show %s size %n at %l clear stage %b"><l>3 - 7</l><l>auto</l><l>1.5</l><l>take away</l><l>tokens</l><l>20</l><l/><block s="reportBoolean"><l><bool>true</bool></l></block></custom-block></script>
