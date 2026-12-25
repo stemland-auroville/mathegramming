@@ -24,9 +24,7 @@ Only the HTML edition is set up. A PDF edition still needs a format entry in `_q
 
 ## Deploy
 
-The website is published with [GitHub Pages](https://pages.github.com/) from the `gh-pages` branch. Run these from the repository root. You need push access to `stemland-auroville/mathegramming`, and the published site is public.
-
-1. Commit and push the source:
+The website is published with [GitHub Pages](https://pages.github.com/) from the `gh-pages` branch. A GitHub Actions workflow (`.github/workflows/publish.yml`) builds and publishes it on every push to `main`, except pushes that change only `README.md`. The published site is public.
 
 ```bash
 git add -A
@@ -40,13 +38,13 @@ git commit -m "Update book"
 git push origin main
 ```
 
-2. Render and publish the website:
+Progress and errors are shown in the repository's **Actions** tab, where the **Publish book** workflow can also be run by hand.
+
+To publish from your own computer instead:
 
 ```bash
 quarto publish gh-pages
 ```
-
-Quarto builds the book, pushes it to the `gh-pages` branch and asks you to confirm. Run the same commands for every update.
 
 The site address is <https://stemland-auroville.github.io/mathegramming/>, unless the organisation uses a custom domain. If it does not appear after a few minutes, open the repository's **Settings → Pages** and set the source to the `gh-pages` branch, `/ (root)`. A private repository needs a paid GitHub plan for Pages.
 
