@@ -1,7 +1,7 @@
 # Rule of three, ratio, proportion {#sec-rule-of-three}
 
 ```{=html}
-<style>.blue{color:#0000FF} .red{color:#CC0000}</style>
+<style>.blue{color:#0000FF} .orange{color:#EB8200}</style>
 ```
 
 ## Trirashika or the rule of three
@@ -14,39 +14,39 @@ In Indian Knowledge systems, we look at applying math in real life. The method w
 
 Take a simple example:
 
-If [5 pens]{.blue} are [Rs.50]{.red} what is the [price]{.red} of [8 pens]{.blue} *(at the same rate)*?
+If [5 pens]{.blue} are [Rs.50]{.orange} what is the [price]{.orange} of [8 pens]{.blue} *(at the same rate)*?
 
-[5 pens]{.blue} is [known]{.blue} or [*pramana*]{.blue} and [Rs.50]{.red} is [known result/fruit]{.red} or [*pramanaphala*]{.red}.
+[5 pens]{.blue} is [known]{.blue} or [*pramana*]{.blue} and [Rs.50]{.orange} is [known result/fruit]{.orange} or [*pramanaphala*]{.orange}.
 
-[8 pens]{.blue} is [wished]{.blue} or [*iccha*]{.blue} and cost of these pens is [wished result/fruit]{.red} or [*icchaphala*]{.red}.
+[8 pens]{.blue} is [wished]{.blue} or [*iccha*]{.blue} and cost of these pens is [wished result/fruit]{.orange} or [*icchaphala*]{.orange}.
 
 Notice [*pramana*]{.blue} and [*iccha*]{.blue} are the **same kind** and have the **same units** and
 
-[*pramanaphala*]{.red} and [*icchaphala*]{.red} are the **same kind** and have the **same units** .
+[*pramanaphala*]{.orange} and [*icchaphala*]{.orange} are the **same kind** and have the **same units** .
 
 This is written in the following order:
 
-([*pramana*]{.blue}, [*pramanaphala*]{.red}, [*iccha*]{.blue}, [*icchaphala?*]{.red})
+([*pramana*]{.blue}, [*pramanaphala*]{.orange}, [*iccha*]{.blue}, [*icchaphala?*]{.orange})
 
 We will color code the same kind as:
 
-([*pramana*]{.blue}, [*pramanaphala*]{.red}, [*iccha*]{.blue}, [*icchaphala?*]{.red})
+([*pramana*]{.blue}, [*pramanaphala*]{.orange}, [*iccha*]{.blue}, [*icchaphala?*]{.orange})
 
-([*known*]{.blue}, [*known fruit*]{.red}, [*wished*]{.blue}, [*wished fruit?*]{.red})
+([*known*]{.blue}, [*known fruit*]{.orange}, [*wished*]{.blue}, [*wished fruit?*]{.orange})
 
-([5]{.blue}, [50]{.red}, [8]{.blue}, [?]{.red})
+([5]{.blue}, [50]{.orange}, [8]{.blue}, [?]{.orange})
 
 You can translate to your local language. In Tamil this translates to:
 
-([*தெரிந்த*]{.blue}, [*தெரிந்த பலன்*]{.red}, [*இச்சை*]{.blue}, [*இச்சை பலன்*]{.red})
+([*தெரிந்த*]{.blue}, [*தெரிந்த பலன்*]{.orange}, [*இச்சை*]{.blue}, [*இச்சை பலன்*]{.orange})
 
-We will use the original names [*pramana*]{.blue}, [*pramanaphala*]{.red}, [*iccha*]{.blue}, [*icchaphala*]{.red}. Please find the equivalent in your local language that appeals to you.
+We will use the original names [*pramana*]{.blue}, [*pramanaphala*]{.orange}, [*iccha*]{.blue}, [*icchaphala*]{.orange}. Please find the equivalent in your local language that appeals to you.
 
 It is important that we get comfortable with being able to identify each element and write the above order correctly (don't worry the "answer" at this stage). Questions may be framed in different ways, so you can look for:
 
-1)  what is asked this is [*icchaphala*]{.red}
+1)  what is asked this is [*icchaphala*]{.orange}
 
-2)  what is given of the same kind or same unit as [*icchaphala*]{.red} is [*pramanaphala*]{.red}.
+2)  what is given of the same kind or same unit as [*icchaphala*]{.orange} is [*pramanaphala*]{.orange}.
 
 3)  what was given for the pramanaphala is [*pramana*]{.blue}.
 
@@ -72,35 +72,35 @@ Let us see other examples and see if you can identify and write in the correct o
 
 I hope you noticed that sometimes the order in which the words come in the question is the same order as what you need and sometimes it is not. Let us review the questions above with their answers.
 
-1)  If [3 people]{.blue} eat [18 iddlies]{.red} then [5 people]{.blue} will eat [how many iddlies]{.red}? ([3]{.blue},[18]{.red},[5]{.blue},[?]{.red})
+1)  If [3 people]{.blue} eat [18 iddlies]{.orange} then [5 people]{.blue} will eat [how many iddlies]{.orange}? ([3]{.blue},[18]{.orange},[5]{.blue},[?]{.orange})
 
-2)  If [6 laddus]{.blue} are [₹18]{.red} then [how much]{.red} do [8 laddus]{.blue} [cost]{.red}? ([6]{.blue},[18]{.red},[8]{.blue},[?]{.red})
+2)  If [6 laddus]{.blue} are [₹18]{.orange} then [how much]{.orange} do [8 laddus]{.blue} [cost]{.orange}? ([6]{.blue},[18]{.orange},[8]{.blue},[?]{.orange})
 
-3)  If [10 L]{.blue} of milk, [₹400]{.red}, then [60 L]{.blue} will [cost how much]{.red}? ([10]{.blue},[400]{.red},[60]{.blue},[?]{.red})
+3)  If [10 L]{.blue} of milk, [₹400]{.orange}, then [60 L]{.blue} will [cost how much]{.orange}? ([10]{.blue},[400]{.orange},[60]{.blue},[?]{.orange})
 
-4)  If [50 pencil boxes]{.blue} are [₹200]{.red}, then [100 boxes]{.blue} will [cost how much]{.red}? ([50]{.blue},[200]{.red},[100]{.blue},[?]{.red})
+4)  If [50 pencil boxes]{.blue} are [₹200]{.orange}, then [100 boxes]{.blue} will [cost how much]{.orange}? ([50]{.blue},[200]{.orange},[100]{.blue},[?]{.orange})
 
-5)  If a person takes [100 breaths]{.red} in [3 mins]{.blue}, then [how many breaths]{.red} will they take in [7 mins]{.blue}?
+5)  If a person takes [100 breaths]{.orange} in [3 mins]{.blue}, then [how many breaths]{.orange} will they take in [7 mins]{.blue}?
 
-> ([3]{.blue},[100]{.red},[7]{.blue},[?]{.red})
+> ([3]{.blue},[100]{.orange},[7]{.blue},[?]{.orange})
 
-6)  In [₹80]{.red} I buy [9 mangos]{.blue}, then [how much]{.red} will [27 mangoes]{.blue} [cost]{.red}? ([9]{.blue},[80]{.red},[27]{.blue},[?]{.red})
+6)  In [₹80]{.orange} I buy [9 mangos]{.blue}, then [how much]{.orange} will [27 mangoes]{.blue} [cost]{.orange}? ([9]{.blue},[80]{.orange},[27]{.blue},[?]{.orange})
 
-7)  If [10 pens]{.blue} cost [₹50]{.red}, then [50 pens]{.blue} will [cost how much]{.red}? ([10]{.blue},[50]{.red},[50]{.blue},[?]{.red})
+7)  If [10 pens]{.blue} cost [₹50]{.orange}, then [50 pens]{.blue} will [cost how much]{.orange}? ([10]{.blue},[50]{.orange},[50]{.blue},[?]{.orange})
 
-8)  If [4 boxes]{.blue} of apples cost [₹500]{.red} then [how much]{.red} will [1 box]{.blue} [cost]{.red}? ([4]{.blue},[500]{.red},[1]{.blue},[?]{.red})
+8)  If [4 boxes]{.blue} of apples cost [₹500]{.orange} then [how much]{.orange} will [1 box]{.blue} [cost]{.orange}? ([4]{.blue},[500]{.orange},[1]{.blue},[?]{.orange})
 
-### Finding [*icchaphala*]{.red} for direct proportion
+### Finding [*icchaphala*]{.orange} for direct proportion
 
 As the cost of pens increases as the number of pens increases this is called direct proportion.
 
 Lets look back at the first question
 
-If [5 pens]{.blue} are [Rs.50]{.red} what is the [price]{.red} of [8 pens]{.blue} *(at the same rate)*?
+If [5 pens]{.blue} are [Rs.50]{.orange} what is the [price]{.orange} of [8 pens]{.blue} *(at the same rate)*?
 
-([*pramana*]{.blue}, [*pramanaphala*]{.red}, [*iccha*]{.blue}, [*icchaphala*]{.red})
+([*pramana*]{.blue}, [*pramanaphala*]{.orange}, [*iccha*]{.blue}, [*icchaphala*]{.orange})
 
-([*5*]{.blue}, [*50*]{.red}, [*8*]{.blue}, [*?*]{.red})
+([*5*]{.blue}, [*50*]{.orange}, [*8*]{.blue}, [*?*]{.orange})
 
 Rule of 3 is stated as we **multiply the middle two and divide by the first**.
 
@@ -114,9 +114,9 @@ $$\textcolor{#CC0000}{icchaphala} = \frac{\textcolor{#CC0000}{pramanaphala}\  \t
 
 Let's take a question where the order of numbers in the question needs to be reorganized for our order.
 
-If [6 mangoes]{.red} is [Rs.40]{.blue}, [how many mangoes]{.red} can you get for [Rs.60]{.blue}?
+If [6 mangoes]{.orange} is [Rs.40]{.blue}, [how many mangoes]{.orange} can you get for [Rs.60]{.blue}?
 
-([40]{.blue}, [6]{.red}, [60]{.blue}, [?]{.red})
+([40]{.blue}, [6]{.orange}, [60]{.blue}, [?]{.orange})
 
 $$\frac{60 \times 6}{40}\  = \ 9$$
 
@@ -148,9 +148,9 @@ Once a given ratio is known then if any one of the two quantities is known the o
 
 We can apply the rule of 3
 
-([*pramana*]{.blue}, [*pramanaphala*]{.red}, [*iccha*]{.blue}, [*icchaphala*]{.red})
+([*pramana*]{.blue}, [*pramanaphala*]{.orange}, [*iccha*]{.blue}, [*icchaphala*]{.orange})
 
-([*3*]{.blue}, [*4*]{.red}, [*42*]{.blue}, [*?*]{.red})
+([*3*]{.blue}, [*4*]{.orange}, [*42*]{.blue}, [*?*]{.orange})
 
 $\frac{42 \times 4}{3}\  = \ 56$L
 
@@ -174,7 +174,7 @@ This ratio of ***known result*** is to ***known*** is called the **slope (m)** a
 
 Let's see a Snap! project on time, speed and distance.
 
-![](../images/rule-of-three/code-speed-graph-choose-speed.png){width="79%"}
+![](../images/rule-of-three/code-speed-graph-choose-speed.png){width="78%"}
 
 ![](../images/rule-of-three/speed-graph-choose-speed.png){width="58%"}
 
@@ -252,7 +252,7 @@ The rule of three for inverse proportion gives the same answer from a known pair
 
 ![](../images/rule-of-three/workers-days-enter-answer.png){width="59%"}
 
-![](../images/rule-of-three/code-axes-with-major-and-minor-steps.png){width="79%"}
+![](../images/rule-of-three/code-axes-with-major-and-minor-steps.png){width="77%"}
 
 ![](../images/rule-of-three/axes-with-major-and-minor-steps.png){width="57%"}
 
@@ -270,6 +270,6 @@ For any number up to 100, show factors draws all the ways to make the number as 
 
 Plotting these pairs gives the inverse proportion curve, here for a total of 12. For a different total the curve will be different.
 
-![](../images/rule-of-three/code-workers-days-project.png){width="79%"}
+![](../images/rule-of-three/code-workers-days-project.png){width="81%"}
 
 plot trace lets you move along the curve with the mouse or the arrow keys and shows the workers and days at each point. Click to stop.

@@ -42,7 +42,7 @@ Baudhayana stated that if a *square is constructed with the diagonal* of a squar
 
 ![](../images/surds/code-right-triangle-1-1-root2.png){width="78%"}
 
-![](../images/surds/right-triangle-1-1-root2.png){width="76%"}
+![](../images/surds/right-triangle-1-1-root2.png){width="62%"}
 
 ![](../images/surds/code-square-on-diagonal-root2-construction.png){width="78%"}
 
@@ -118,9 +118,9 @@ Let's work with examples to experience this better.
 
 Example 1 $\sqrt{113} = \sqrt{100 + 9 + 4} = \sqrt{10^{2} + 3^{2} + 2^{2}}$
 
-Get $\sqrt{109} = \sqrt{100 + 9}$ i.e. bujha=10 ($\sqrt{100}$), koti=3⇒[karna=$\sqrt{109}$]{.violet}
+Get $\sqrt{109} = \sqrt{100 + 9}$ i.e. bujha=10 ($\sqrt{100}$), [koti=3]{.violet}⇒[karna=$\sqrt{109}$]{.violet}
 
-Get $\sqrt{113} = \sqrt{109 + 4}$ i.e. [bujha=$\sqrt{109}$]{.violet} (above), koti=2⇒[karna=$\sqrt{113}$]{.azure}
+Get $\sqrt{113} = \sqrt{109 + 4}$ i.e. [bujha=$\sqrt{109}$]{.violet} (above), [koti=2]{.azure}⇒[karna=$\sqrt{113}$]{.azure}
 
 ![](../images/surds/code-draw-root113-from-10-3-2.png){width="78%"}
 
@@ -130,9 +130,9 @@ Once you draw these you can also measure the value, as 100\<113\<121 we do expec
 
 Example 2 $\sqrt{69} = \sqrt{64 + 4 + 1} = \sqrt{8^{2} + 2^{2} + 1^{2}}$
 
-Get $\sqrt{68} = \sqrt{64 + 4}$ i.e. bujha=8 ($\sqrt{64}$), koti=2($\sqrt{4}$)⇒[karna=$\sqrt{68}$]{.violet}
+Get $\sqrt{68} = \sqrt{64 + 4}$ i.e. bujha=8 ($\sqrt{64}$), [koti=2($\sqrt{4}$)]{.violet}⇒[karna=$\sqrt{68}$]{.violet}
 
-Get $\sqrt{69} = \sqrt{68 + 1}$ i.e. [bujha=$\sqrt{68}$]{.violet} (above), koti=1($\sqrt{1}$)⇒[karna=$\sqrt{69}$]{.azure}
+Get $\sqrt{69} = \sqrt{68 + 1}$ i.e. [bujha=$\sqrt{68}$]{.violet} (above), [koti=1($\sqrt{1}$)]{.azure}⇒[karna=$\sqrt{69}$]{.azure}
 
 ![](../images/surds/code-draw-root69-from-8-2-1.png){width="78%"}
 

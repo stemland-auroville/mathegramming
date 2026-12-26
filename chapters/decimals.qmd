@@ -188,11 +188,13 @@ Give more example and something to play with and practice along the lines of the
 
 Division being the complement of multiplication we are looking at finding what is the width given a length which will give the corresponding area. The visualization follows the long division of seeing how many wholes, how many tenths, how many hundreds, etc in the number. Each corresponding adds a row. Take an example of 4.7÷1.3.
 
-We need the area of 4.7 with one side fixed at 1.3. We keep asking the question of the area being less than or equal to 4.7 - for each digit as - how many rows of ones can we fit and get 3 (area 3.9), then how many rows of tenth can I fit and get 6 (area goes up to 3.9+0.78 = 4.68), then how many rows of hundredth can I fit and get 1 (area goes up to 3.9+.78+.013=4.693) and so on till we reach 4.7. We can see in the picture that the y axis uses the idea of splitting the next place value row as 1/10 of the current row.
+We need the area of 4.7 with one side fixed at 1.3. We keep asking the question of the area being less than or equal to 4.7 - for each digit as - how many rows of [ones]{.orange} can we fit and get [3]{.orange} (area [3.9]{.orange}), then how many rows of [tenth]{.blue} can I fit and get [6]{.blue} (area goes up to [3.9]{.orange}+[0.78]{.blue} = 4.68), then how many rows of [hundredth]{.green} can I fit and get [1]{.green} (area goes up to [3.9]{.orange}+[.78]{.blue}+[.013]{.green}=4.693) and so on till we reach 4.7. We can see in the picture that the y axis uses the idea of splitting the next place value row as 1/10 of the current row.
 
-![](../images/decimals/divide-4pt7-by-1pt3-area.png){width="43%"}
+![](../images/decimals/code-divide-4pt7-by-1pt3-area.png){width="77%"}
 
-Extend [this](http://polypad.org/4XYyg8DfqKFtw) project for division of your own. How do you codify it in snap?
+![](../images/decimals/divide-4pt7-by-1pt3-area.png){width="66%"}
+
+Change the numbers in the draw number grid script above for division of your own. How do you codify it in snap?
 
 As the decimal system is an efficient system. It is quite easy to do division with decimal numbers. See below:
 

@@ -58,19 +58,19 @@ So 50% percent is half of the original quantity. Hence it is divided by 2($100/5
 
 ![](../images/percentage-interest/code-percent-game-398-after-50-percent.png){width="76%"}
 
-![](../images/percentage-interest/percent-game-398-after-50-percent.png){width="55%"}
+![](../images/percentage-interest/percent-game-398-after-50-percent.png){width="63%"}
 
 The target number is 236, using the 50 percent of 398 now 199 is achieved.
 
 ![](../images/percentage-interest/code-percent-game-398-near-target.png){width="82%"}
 
-![](../images/percentage-interest/percent-game-398-near-target.png){width="59%"}
+![](../images/percentage-interest/percent-game-398-near-target.png){width="69%"}
 
 As you keep adding percentages, it will fill the gap. Use the sum so far, written beside the bar, to get close to the target.
 
 ![](../images/percentage-interest/code-percent-game-345-full-in-10-percents.png){width="81%"}
 
-![](../images/percentage-interest/percent-game-345-full-in-10-percents.png){width="68%"}
+![](../images/percentage-interest/percent-game-345-full-in-10-percents.png){width="65%"}
 
 This picture shows 10 orange parts. Each part is 10% of 345. Using 10 such parts it fills the bar and the number is also 345.
 
