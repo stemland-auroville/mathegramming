@@ -1,5 +1,9 @@
 # Number systems
 
+```{=html}
+<style>.blue{color:#1978DC}</style>
+```
+
 ## Decimal Number System
 
 The decimal number system is unique among all number systems that existed in the world. This has made calculations very efficient. See the table below:
@@ -50,9 +54,9 @@ Let's take the three most important rules for Roman numerals:
 
 Let's see what we notice by looking at the numbers from 1 to 20:
 
-I, II, III, **IV**, V, VI, VII, VIII, **IX**, X, XI, XII, XIII, XIV, XV, XVI, XVII, **XVIII**, XIX, XX
+I, II, III, [**IV**]{.blue}, V, VI, VII, VIII, [**IX**]{.blue}, X, XI, XII, XIII, XIV, XV, XVI, XVII, **XVIII**, XIX, XX
 
-What can you see? You can go up to III symbols and then you need to subtract from the next higher symbol. Also, **5 symbols** were used to represent some numbers up to 20.
+What can you see? You can go up to III symbols and then you need to [subtract]{.blue} from the next higher symbol. Also, **5 symbols** were used to represent some numbers up to 20.
 
 Using the rules (and symbols above) how will we write 49?
 

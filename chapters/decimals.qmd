@@ -1,5 +1,9 @@
 # Decimals (less than 1)
 
+```{=html}
+<style>.blue{color:#1978DC} .orange{color:#EB8200} .green{color:#1E961E} .darkred{color:#980000}</style>
+```
+
 ## Right extending the place-value system
 
 We have seen the Indian (Arabic) number system has place value and how it allowed for efficient computation across the world. Each of the digits say the ones takes values 0, 1,\...9 and then bundles 10 to increment the next digit. Each digit to the left is 10 times bigger than the one to its right. This place-value system had ones, we bundled 10 of ones to get tens, bundled 10 of tens to get hundreds, bundled 10 of hundreds to get thousands as we moved further left.
@@ -10,9 +14,9 @@ It is time to **extend the place-value system** to the right by dividing by 10 e
 
 ![](../images/decimals/place-value-hundreds-to-tenths.png){width="60%"}
 
-We see in the figure the familiar tens and ones. They are followed by a tenth, which is $\frac{1}{10}$ of a one, and a hundredth, which is $\frac{1}{10}$ of a tenth. Each place value is 10 times the previous place value as we go left alternating between a square, a strip 1/10 the size of the square, and again a square 1/10 of the strip and of 1/100 the previous square.
+We see in the figure the familiar tens and ones. They are followed by a tenth, which is $\frac{1}{10}$ of a one, and a hundredth, which is $\frac{1}{10}$ of a tenth. Each place value is 10 times the previous place value as we go left alternating between a [square]{.green}, a [strip]{.blue} 1/10 the size of the square, and again a [square]{.orange} [1/10]{.blue} of the strip and of [1/100]{.green} the previous square.
 
-If we extend the logic further we can see the next digit to the right of ones will be a strip $\frac{1}{10}$ of a one called a **tenth.** A tenth is 1 piece out of ten pieces or divided by 10. As squares and strips repeat in order to identify which digit is ones place, a decimal point is placed to the right of the ones. After the decimal point the fractional part begins.
+If we extend the logic further we can see the next digit to the right of ones will be a [strip]{.blue} $\frac{1}{10}$ of a [one]{.orange} called a [**tenth.**]{.blue} A tenth is 1 piece out of ten pieces or divided by 10. As squares and strips repeat in order to identify which digit is ones place, a decimal point is placed to the right of the ones. After the decimal point the fractional part begins.
 
 Hence, a tenth is written as 0.1 (zero as there are no ones) and represents fraction $\frac{1}{10}$. Similar to decimal addition 0.1+0.1 = 0.2 two tenth or $\frac{2}{10}$, adding another 0.1 gives 0.3 or three tenth. What will happen when we add 0.9+0.1 we get ten tenths i.e. $\frac{10}{10}$ which is 1.
 
@@ -64,7 +68,7 @@ In a whole number the *leading zeros* or zeros before the whole number e.g. 009=
 
 *Trailing zeros* in whole numbers e.g. 900 were important because they represented place value of ones and tens (that again had no value) giving the digit 9 a place value of hundred. Now that we understand the reference is the decimal point zeros to the left of the decimal point with a number before them changes the place value of those digits and are important.
 
-However, the place-value of digits **after the decimal point** are referenced from the decimal point each being 1/10th of the previous. Hence, *leading zeros* before a digit after decimal point e.g. in 0.002 the two 0 give 2 a place value of thousandth i.e. 2/1000 and change the value of the 2. However, *trailing zeros* after the last digit after decimal point e.g. 0.400 is the same as 0.4 as the digit 4 has a place-value of a tenth i.e. 4/10 with respect to the decimal value and are independent of the fact that there are no hundredth or thousandth.
+However, the place-value of digits **after the decimal point** are referenced from the decimal point each being 1/10th of the previous. Hence, *leading zeros* before a digit after decimal point e.g. in 0.[00]{.darkred}2 the two [0]{.darkred} give 2 a place value of thousandth i.e. 2/1000 and change the value of the 2. However, *trailing zeros* after the last digit after decimal point e.g. 0.4[00]{.darkred} is the same as 0.4 as the digit 4 has a place-value of a tenth i.e. 4/10 with respect to the decimal value and are independent of the fact that there are no hundredth or thousandth.
 
 ### How do we say a decimal number 24.45
 
@@ -88,9 +92,9 @@ Both numbers are the same, however, the convention is to explicitly show "0" to 
 
 As already shown in the visual example addition in decimal number follows the same pattern as regular decimal numbers. The important thing is the line up the decimal point so it determines the appropriate place-value of the digits. After this addition is carried out as usual. If the number of digits after decimal point of one number is longer than the other then appropriate number of trailing zeros can be added. As shown in the section before this does not change the number. The regular addition and bundling to "carry" to the next digit proceeds as usual.
 
-3.4 + 2.32 → 3.40 + 2.32 = 5.72
+[3]{.orange}.[4]{.blue} + [2]{.orange}.[3]{.blue}[2]{.green} → [3]{.orange}.[4]{.blue}[0]{.green} + [2]{.orange}.[3]{.blue}[2]{.green} = [5]{.orange}.[7]{.blue}[2]{.green}
 
-4.03 + 3.1 → 4.03 + 3.10 = 7.13
+[4]{.orange}.[0]{.blue}[3]{.green} + [3]{.orange}.[1]{.blue} → [4]{.orange}.[0]{.blue}[3]{.green} + [3]{.orange}.[1]{.blue}[0]{.green} = [7]{.orange}.[1]{.blue}[3]{.green}
 
 ![](../images/decimals/code-add-3pt4-plus-2pt32-tiles.png){width="75%"}
 
@@ -102,9 +106,9 @@ You can add trailing zeros if the number of digits are not the same.
 
 Subtraction in decimal number follows the same pattern as regular decimal numbers. The important thing is the line up the decimal point so it determines the appropriate place-value of the digits. After this subtraction is carried out as usual. If the number of digits after decimal point of one number is longer than the other then appropriate number of trailing zeros can be added. As shown in the section before this does not change the number. The regular subtraction and unbundling or "borrow" from the digit to the left also proceeds as usual.
 
-3.4 - 2.32 → 3.40 - 2.32 = 1.08
+[3]{.orange}.[4]{.blue} - [2]{.orange}.[3]{.blue}[2]{.green} → [3]{.orange}.[4]{.blue}[0]{.green} - [2]{.orange}.[3]{.blue}[2]{.green} = [1]{.orange}.[0]{.blue}[8]{.green}
 
-4.03 - 3.1 → 4.03 - 3.10 = 0.93
+[4]{.orange}.[0]{.blue}[3]{.green} - [3]{.orange}.[1]{.blue} → [4]{.orange}.[0]{.blue}[3]{.green} - [3]{.orange}.[1]{.blue}[0]{.green} = [0]{.orange}.[9]{.blue}[3]{.green}
 
 ![](../images/decimals/code-subtract-3pt40-minus-2pt32-tiles.png){width="75%"}
 

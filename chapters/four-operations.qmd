@@ -1,5 +1,9 @@
 # The four operations
 
+```{=html}
+<style>.blue{color:#1978DC} .orange{color:#EB8200} .darkred{color:#980000}</style>
+```
+
 ## Efficient arithmetic with decimals
 
 In the Indian system you straight away start with place value e.g. Aryabhata's Ganita 2 listed
@@ -340,7 +344,7 @@ When, 1210 being divided by 2 there are not enough thousands and 1 thousand rema
 
 These 12 hundreds are shared among two people with 6 hundreds each. There are no hundreds remaining to combine with the tens and there is only 1 ten.
 
-In the tens place again this 1 ten cannot be divided into two people and the tens place is 0. This 0 in the tens place is missed by some children because they are unable to keep track of the place value.
+In the tens place again this 1 ten cannot be divided into two people and the tens place is 0. This [0]{.blue} in the tens place is missed by some children because they are unable to keep track of the place value.
 
 Then this 1 ten becomes 10 ones, which is equally divided into 5 ones each.
 
@@ -388,96 +392,96 @@ Indeed it is useful to note that every multiplication story has two division sto
 
 &nbsp;
 
-1)  Speed (km/h) x time (h) = distance (km): 40 km/h x 5 h = 200 km
+1)  [Speed (km/h)]{.darkred} x [time (h)]{.blue} = [distance (km)]{.orange}: [40 km/h]{.darkred} x [5 h]{.blue} = [200 km]{.orange}
 
-Multiplication (M): 40 km/h x 5 h = ? km. If a scooter is traveling at 40 km/h, how much distance does it cover in 5 hours.
+Multiplication (M): [40 km/h]{.darkred} x [5 h]{.blue} = [? km]{.orange}. If a scooter is traveling at [40 km/h]{.darkred}, how much [distance]{.orange} does it cover in [5 hours]{.blue}.
 
 There are two hidden division (D) stories in this multiplication story:
 
-a)  40 km/h x ? h = 200 km.
+a)  [40 km/h]{.darkred} x [? h]{.blue} = [200 km]{.orange}.
 
-How much time does it take for a scooter traveling at 40 km/h to cover 200 km?
+How much [time]{.blue} does it take for a scooter traveling at [40 km/h]{.darkred} to cover [200 km]{.orange}?
 
-b)  ? km/h x 5 h = 200 km.
+b)  [? km/h]{.darkred} x [5 h]{.blue} = [200 km]{.orange}.
 
-If a scooter covers 200 km in 5 h what is it's speed?
+If a scooter covers [200 km]{.orange} in [5 h]{.blue} what is it's [speed]{.darkred}?
 
-Do you notice what happens to the units? The hr in km/h gets cancelled with the h in time leaving only the unit of distance km?
+Do you notice what happens to the units? The hr in [km/h]{.darkred} gets cancelled with the [h]{.blue} in [time]{.blue} leaving only the unit of [distance]{.orange} [km]{.orange}?
 
 Can you review the units of the multiplication and see that they work out to the right?
 
 Write multiplication (M) and two division (D) stories for each of the situations. Can you make some projects on the same?
 
-2\) density (kg/m\^3) x volume (m\^3) = mass (kg): 7800 kg/m\^3 x 2 m\^3 = 15600 kg
+2\) [density (kg/m\^3)]{.darkred} x [volume (m\^3)]{.blue} = [mass (kg)]{.orange}: [7800 kg/m\^3]{.darkred} x [2 m\^3]{.blue} = [15600 kg]{.orange}
 
-M: The density of iron is 7800 kg/m\^3, what will be the mass (in kg) for the volume of a 2 m\^3?
+M: The [density]{.darkred} of iron is [7800 kg/m\^3]{.darkred}, what will be the [mass (in kg)]{.orange} for the [volume]{.blue} of a [2 m\^3]{.blue}?
 
-D: The density of iron is 7800 kg/m\^3, what is the volume (in m\^3) for a mass of 15,600 kg?
+D: The [density]{.darkred} of iron is [7800 kg/m\^3]{.darkred}, what is the [volume (in m\^3)]{.blue} for a [mass]{.orange} of [15,600 kg]{.orange}?
 
-D: If the volume of 2 m\^3 of iron has a mass of 15600 kg, what is the density?
+D: If the [volume]{.blue} of [2 m\^3]{.blue} of iron has a [mass]{.orange} of [15600 kg]{.orange}, what is the [density]{.darkred}?
 
-3\) mass (kg) x acceleration (m/s\^2) = force (kg m/s\^2): 10 kg x 8 m/s\^2 = 80 kg m/s\^2
+3\) [mass (kg)]{.darkred} x [acceleration (m/s\^2)]{.blue} = [force (kg m/s\^2)]{.orange}: [10 kg]{.darkred} x [8 m/s\^2]{.blue} = [80 kg m/s\^2]{.orange}
 
-M: What is the force (in kg m/s\^2) that produces an acceleration of 8 m/s\^2 on a 10 kg mass?
+M: What is the [force (in kg m/s\^2)]{.orange} that produces an [acceleration]{.blue} of [8 m/s\^2]{.blue} on a [10 kg mass]{.darkred}?
 
-D: When a force of 80 kg m/s\^2 acts on a 10 kg mass what is the acceleration produced?
+D: When a [force]{.orange} of [80 kg m/s\^2]{.orange} acts on a [10 kg mass]{.darkred} what is the [acceleration]{.blue} produced?
 
-D: A force of 80 kg m/s\^2 produces an acceleration of 8 m/s\^2 on an object. What is its mass?
+D: A [force]{.orange} of [80 kg m/s\^2]{.orange} produces an [acceleration]{.blue} of [8 m/s\^2]{.blue} on an object. What is its [mass]{.darkred}?
 
-4\) friction co-efficient x Fnorm (N) = friction force (N): 0.5 x 20 N = 10 N
+4\) [friction co-efficient]{.darkred} x [Fnorm (N)]{.blue} = [friction force (N)]{.orange}: [0.5]{.darkred} x [20 N]{.blue} = [10 N]{.orange}
 
-M: When an object with normal force 20 N object is dragged on wood with a friction coefficient of 0.5 what is the frictional force?
+M: When an object with [normal force]{.blue} [20 N]{.blue} object is dragged on wood with a [friction coefficient]{.darkred} of [0.5]{.darkred} what is the [frictional force]{.orange}?
 
-D: The friction coefficient of wood is 0.5, if the frictional force on an object is 10 N what was it's normal force (Fnorm in N)?
+D: The [friction coefficient]{.darkred} of wood is [0.5]{.darkred}, if the [frictional force]{.orange} on an object is [10 N]{.orange} what was it's [normal force (Fnorm in N)]{.blue}?
 
-D: An object with normal force of 20 N experiences a frictional force of 10 N on wood. What is the friction coefficient of wood?
+D: An object with [normal force]{.blue} of [20 N]{.blue} experiences a [frictional force]{.orange} of [10 N]{.orange} on wood. What is the [friction coefficient]{.darkred} of wood?
 
-5\) wavelength (m) x frequency (Hz,1/s) = wave speed (m/s): 18 m x 19 (1/s) = 342 m/s
+5\) [wavelength (m)]{.darkred} x [frequency (Hz,1/s)]{.blue} = [wave speed (m/s)]{.orange}: [18 m]{.darkred} x [19 (1/s)]{.blue} = [342 m/s]{.orange}
 
-M: A sound wave with frequency of 19 Hz (1/s) has a wavelength of 18 m. What is the speed of sound?
+M: A sound wave with [frequency]{.blue} of [19 Hz (1/s)]{.blue} has a [wavelength]{.darkred} of [18 m]{.darkred}. What is the [speed]{.orange} of sound?
 
-D: A sound wave with speed of 342 m/s has a frequency of 19 Hz. What is its wavelength?
+D: A sound wave with [speed]{.orange} of [342 m/s]{.orange} has a [frequency]{.blue} of [19 Hz]{.blue}. What is its [wavelength]{.darkred}?
 
-D: A sound wave with speed of 342 m/s has a wavelength of 18 m. What is its frequency?
+D: A sound wave with [speed]{.orange} of [342 m/s]{.orange} has a [wavelength]{.darkred} of [18 m]{.darkred}. What is its [frequency]{.blue}?
 
-6\) current (A) x time (h) = charge (Ah): 20 A x 10 h = 200 Ah
+6\) [current (A)]{.darkred} x [time (h)]{.blue} = [charge (Ah)]{.orange}: [20 A]{.darkred} x [10 h]{.blue} = [200 Ah]{.orange}
 
-M: A charged battery provides 20 A for 10 h. What was its charge in Ah?
+M: A charged battery provides [20 A]{.darkred} for [10 h]{.blue}. What was its [charge in Ah]{.orange}?
 
-D: If a battery of charge 200 Ah gives 20 A of current how long in h will it last?
+D: If a battery of [charge 200 Ah]{.orange} gives [20 A]{.darkred} of [current]{.darkred} how long in [h]{.blue} will it last?
 
-D: If a battery of charge 200 Ah lasts for 10 h how much current was being used in A?
+D: If a battery of [charge 200 Ah]{.orange} lasts for [10 h]{.blue} how much [current]{.darkred} was being used in [A]{.darkred}?
 
-7\) voltage (V) x charge (Ah) = energy (VAh): 4 V x 5 Ah = 20 VAh
+7\) [voltage (V)]{.darkred} x [charge (Ah)]{.blue} = [energy (VAh)]{.orange}: [4 V]{.darkred} x [5 Ah]{.blue} = [20 VAh]{.orange}
 
-M: A cellphone battery has a voltage of 4 V and a charge capacity of 5 Ah. What is its energy?
+M: A cellphone battery has a [voltage]{.darkred} of [4 V]{.darkred} and a [charge]{.blue} capacity of [5 Ah]{.blue}. What is its [energy]{.orange}?
 
-D: The energy of a battery is 20 VAh, if the voltage is 4V what is its charge capacity in Ah?
+D: The [energy]{.orange} of a battery is [20 VAh]{.orange}, if the [voltage]{.darkred} is [4V]{.darkred} what is its [charge]{.blue} capacity in [Ah]{.blue}?
 
-D: The energy of a battery is 20 VAh, if the charge capacity is 5 Ah what is it's voltage?
+D: The [energy]{.orange} of a battery is [20 VAh]{.orange}, if the [charge]{.blue} capacity is [5 Ah]{.blue} what is it's [voltage]{.darkred}?
 
-8\) voltage (V) x current (A) = power (VA): 24 V x 1 A = 24 VA
+8\) [voltage (V)]{.darkred} x [current (A)]{.blue} = [power (VA)]{.orange}: [24 V]{.darkred} x [1 A]{.blue} = [24 VA]{.orange}
 
-M: A superfan uses an internal voltage of 24 V and a current of 1 A. What is the power it uses?
+M: A superfan uses an internal [voltage]{.darkred} of [24 V]{.darkred} and a [current]{.blue} of [1 A]{.blue}. What is the [power]{.orange} it uses?
 
-D: A superfan uses a power of 24 VA. If the internal voltage is 24V what is the current it takes?
+D: A superfan uses a [power]{.orange} of [24 VA]{.orange}. If the internal [voltage]{.darkred} is [24V]{.darkred} what is the [current]{.blue} it takes?
 
-D: A superfan uses a power of 24 VA. If it takes 1 A of current what is its internal voltage?
+D: A superfan uses a [power]{.orange} of [24 VA]{.orange}. If it takes [1 A]{.blue} of [current]{.blue} what is its internal [voltage]{.darkred}?
 
-9\) power (VA) x time (h) = energy (VAh): 24 VA x 8 h = 192 VAh
+9\) [power (VA)]{.darkred} x [time (h)]{.blue} = [energy (VAh)]{.orange}: [24 VA]{.darkred} x [8 h]{.blue} = [192 VAh]{.orange}
 
-M: A superfan uses the power of 24 VA. How much energy (in VAh) does it use in 8 h?
+M: A superfan uses the [power]{.darkred} of [24 VA]{.darkred}. How much [energy (in VAh)]{.orange} does it use in [8 h]{.blue}?
 
-D: A superfan takes a power of 24 VA in how much time (in h) will it use the energy of 152 VAh?
+D: A superfan takes a [power]{.darkred} of [24 VA]{.darkred} in how much [time (in h)]{.blue} will it use the [energy]{.orange} of [192 VAh]{.orange}?
 
-D: A superfan uses 152 VAh in 8 h what is the power it takes in VA?
+D: A superfan uses [192 VAh]{.orange} in [8 h]{.blue} what is the [power]{.darkred} it takes in [VA]{.darkred}?
 
-10\) current (A) x resistance (ohm, V/A)= voltage (V): 6 (ohm,V/A) x 2 A = 12 V
+10\) [current (A)]{.darkred} x [resistance (ohm, V/A)]{.blue}= [voltage (V)]{.orange}: [6 (ohm,V/A)]{.blue} x [2 A]{.darkred} = [12 V]{.orange}
 
-M: A 6 ohm resistor takes 2 A of current. What is the voltage across the resistor?
+M: A [6 ohm resistor]{.blue} takes [2 A]{.darkred} of [current]{.darkred}. What is the [voltage]{.orange} across the resistor?
 
-D: When 12 V is applied across a 6 ohm resistor, what is the current?
+D: When [12 V]{.orange} is applied across a [6 ohm resistor]{.blue}, what is the [current]{.darkred}?
 
-D: When 12 V is applied across a resistor it gives a current of 2 A. What is the value of the resistor?
+D: When [12 V]{.orange} is applied across a resistor it gives a [current]{.darkred} of [2 A]{.darkred}. What is the value of the [resistor]{.blue}?
 
 Do you use units of Joule, Watt, Columb, ohm when you learned electronics? Does using the units above help make more sense instead of using the names of people as units?

@@ -40,7 +40,9 @@ The circle shows one part out of 2, 3, 4 and so on up to 12. The left circle nam
 
 : {tbl-colwidths="[10,42,30,18]" .align-middle}
 
-To change a fraction to a percentage, multiply it by 100. When the denominator divides 100, everything cancels and the percentage is a whole number.
+To change a fraction to a percentage, multiply it by 100. When the denominator divides 100, everything cancels and the percentage is a whole number. 
+
+There are a few ways to remember this. Half of 100 is 50 so $\frac{1}{2}$=50%. Further as 2x5=10, dividing by 2 gives 5 i.e. $\frac{1}{2}$=50% and dividing by 5 gives 2 i.e. $\frac{1}{5}$=20%. A quarter $\frac{1}{4}$=25% is also well known. Half of that $\frac{1}{8}$=25/2=12.5%. This is also a good combination i.e. $\frac{1}{8}$=12.5% and $\frac{1}{12.5}$=8%, hence, $\frac{1}{12}$ is a little more than 8% ≈8.3%. Next 1/3 gives the same digits 33.3%, and 1/6 gives the digits 1 followed by 6 i.e. 16.6%. 1/7 is an intersting fraction as it gives a pattern than repeats itself 14.2857142857...14 is double of 7, 28 double of 14. 1/9 maps to 11.11% and 1/11 maps to 9%.
 
 Let's take a rope of some length, then divide it into 100 equal parts. The ratio of 1 piece to the whole rope is 1% of the rope, the ratio of 10 pieces to the whole rope is 10% of the rope, the ratio of 50 pieces to the whole rope is 50% of the rope.
 

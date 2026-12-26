@@ -1,5 +1,9 @@
 # Squares, cubes and roots
 
+```{=html}
+<style>.blue{color:#1978DC} .orange{color:#EB8200} .green{color:#1E961E} .purple{color:#6E3CBE} .red{color:#E11919}</style>
+```
+
 ## Squares
 
 The square of a number is the **area of a square** (shape) with the given number **as a side**. Square of 8 is then the area of a square with a side of 8 i.e. 8x8=64.
@@ -39,26 +43,26 @@ You can of course make a project out of it that lets people practice with square
 A square root is the side of a square for which the area is given i.e. square root of 64 is 8. This is written as $\sqrt{64} = 8$.
 
 +-----------------------------------+---------------------------------:+
-| $1^{2}$                           | **1**                            |
+| $\textcolor{#1978DC}{1^{2}}$      | [**1**]{.blue}                   |
 +-----------------------------------+----------------------------------+
-| $2^{2}$                           | **4**                            |
+| $\textcolor{#E11919}{2^{2}}$      | [**4**]{.red}                    |
 +-----------------------------------+----------------------------------+
-| $3^{2}$                           | **9**                            |
+| $\textcolor{#6E3CBE}{3^{2}}$      | [**9**]{.purple}                 |
 +-----------------------------------+----------------------------------+
-| $4^{2}$                           | 1**6**                           |
+| $\textcolor{#1E961E}{4^{2}}$      | 1[**6**]{.green}                 |
 +-----------------------------------+----------------------------------+
 | $5^{2}$                           | 2**5**                           |
 +-----------------------------------+----------------------------------+
-| $6^{2}$                           | 3**6**                           |
+| $\textcolor{#1E961E}{6^{2}}$      | 3[**6**]{.green}                 |
 +-----------------------------------+----------------------------------+
-| $7^{2}$                           | 4**9**                           |
+| $\textcolor{#6E3CBE}{7^{2}}$      | 4[**9**]{.purple}                |
 +-----------------------------------+----------------------------------+
-| $8^{2}$                           | 6**4**                           |
+| $\textcolor{#E11919}{8^{2}}$      | 6[**4**]{.red}                   |
 +-----------------------------------+----------------------------------+
-| $9^{2}$                           | 8**1**                           |
+| $\textcolor{#1978DC}{9^{2}}$      | 8[**1**]{.blue}                  |
 +-----------------------------------+----------------------------------+
 
-If we observe the square we notice that the **units place of the result** is determined only by the **units place of the number squared.** The ones place have corresponding pairs that end with **1**, **4**, **9**, **6** possible corresponding to (1,9), (2,8), (3,7), (4,6), 5 is unique mapping to 5, and 0 is unique mapping to 0.
+If we observe the square we notice that the **units place of the result** is determined only by the **units place of the number squared.** The ones place have corresponding pairs that end with [**1**]{.blue}, [**4**]{.red}, [**9**]{.purple}, [**6**]{.green} possible corresponding to ([1,9]{.blue}), ([2,8]{.red}), ([3,7]{.purple}), ([4,6]{.green}), 5 is unique mapping to 5, and 0 is unique mapping to 0.
 
 +-----------------------------------+---------------------------------:+
 | $10^{2}$                          | **1,**00                         |
@@ -84,9 +88,9 @@ We also notice that the **hundred of the result** is always more than the hundre
 
 This allows a quick way to find the square root of a perfect square number \< 10000.
 
-Take the result 7744→ **77**,44. The hundreds **77**,00 lies between **64**,00 and **81**,00 indicating that the tens of the square root is **8**.
+Take the result 7744→ **77**,4[4]{.red}. The hundreds **77**,00 lies between **64**,00 and **81**,00 indicating that the tens of the square root is **8**.
 
-The units place is 4→(2,8) indicating units place of the square root is either 2 or 8.
+The units place is [4]{.red}→([2,8]{.red}) indicating units place of the square root is either 2 or 8.
 
 To choose between 82 or 88 recall the short cut for squaring a number ending with 5. 85 is a number is the middle of 82 and 88.
 
@@ -186,7 +190,7 @@ The third row is 72 multiplied by the tens digit 4 and shifted by two digits.
 
 The columns are added up to give the result.
 
-We will later explore how this method works when we encounter algebra. However, we can get a visual glimpse of the method below with $23^{3}$. The 2 tens cube creates the 8 thousand, the 3 ones creates 27 ones, there are three of the 20x3x3=180, or 3x180=540, similarly there are three of 20x20x3=1200, or 3x1200=3600.
+We will later explore how this method works when we encounter algebra. However, we can get a visual glimpse of the method below with $23^{3}$. The 2 tens cube creates the [8 thousand]{.purple}, the 3 ones creates [27 ones]{.orange}, there are [three]{.blue} of the [20x3x3=180]{.blue}, or [3x180=540]{.blue}, similarly there are [three]{.green} of [20x20x3=1200]{.green}, or [3x1200=3600]{.green}.
 
 ![](../images/squares-cubes-roots/code-cube-of-23-opened.png){width="66%"}
 
@@ -244,11 +248,11 @@ Cube root can be found in three simple steps.
 
 Lets take a perfect cube 74088 as an example.
 
-Step 1: Convert it to thousands i.e. **74**,08**8**.
+Step 1: Convert it to thousands i.e. [**74**]{.purple},08[**8**]{.orange}.
 
-Step 2: Find the tens of the square root smaller and closest to the thousands. In this case **74→4 (64)**.
+Step 2: Find the tens of the square root smaller and closest to the thousands. In this case **[74]{.purple}→[4]{.blue} [(64)]{.purple}**.
 
-Step 3: Find the ones of the square root that gives the ones of the cube. In this case **8→2**.
+Step 3: Find the ones of the square root that gives the ones of the cube. In this case [**8→2**]{.orange}.
 
 In this way we can quickly find the cube roots of numbers \< 1,000,000.
 

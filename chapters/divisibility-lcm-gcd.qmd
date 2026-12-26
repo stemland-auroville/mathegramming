@@ -1,5 +1,9 @@
 # Divisibility, LCM and GCD
 
+```{=html}
+<style>.blue{color:#1978DC} .orange{color:#EB8200} .green{color:#1E961E}</style>
+```
+
 ## Divisibility Rules
 
 Divisibility rules allow us to see patterns to determine if a number is divisible by smaller numbers. We will look at the divisibility of 2, 3, 4, 5, 7, 9, 10, 11 (Many look for the prime number divisibility, but this is not necessary for fractions).
@@ -189,29 +193,29 @@ This rule is a little more involved to demonstrate. Let's look at this visually 
 
 ![](../images/divisibility-lcm-gcd/divisibility-by-7-number-475.png){width="83%"}
 
-We can see the if we take rows of 7 to be divisible by 7. Out of 10 - 3 rows are left for the 10's, 100's, etc. For ones, I need to add 6 rows of zeros i.e. six rows of 1 and -1.
+We can see the if we take [rows of 7]{.green} to be divisible by 7. Out of 10 - 3 rows are left for the 10's, 100's, etc. For ones, I need to add 6 rows of zeros i.e. six rows of [1]{.orange} and -1.
 
-The light rows are divisible by 7 by design and so is the 5x7.
+The [light rows are divisible by 7]{.green} by design and [so is the 5x7]{.orange}.
 
-What is left 3x47-6x5 needs to be divisible by 7. 3 is not divisible by 7 so the length needs to be divisible by 7.
+What is left 3x[4]{.green}[7]{.blue}-6x5 needs to be divisible by 7. 3 is not divisible by 7 so the length needs to be divisible by 7.
 
 Reorganizing -6x5=-3x(-2x5) implies that this length is 47-2x5 needs to be divisible by 7. As 37 is not divisible by 7 ⇒ 475 is not divisible by 7.
 
-You can generalize this algebraically. Represent a number *n =* 10*y+x*.
+You can generalize this algebraically. Represent a number *n =* 10[*y*]{.blue}*+*[*x*]{.orange}.
 
-*x* = the units digit and *y* = digits other than the units digit.
+[*x* = the units digit]{.orange} and [*y* = digits other than the units digit]{.blue}.
 
-E.g for *n*=496=490 + 6, *y*=49 and *x*=6.
+E.g for *n*=[49]{.blue}[6]{.orange}=[49]{.blue}0 + [6]{.orange}, [*y*=49]{.blue} and [*x*=6]{.orange}.
 
 For *n to be* divisible by 7:
 
-*n* = 10*y*+*x* = 7*y* + 3*y* + 7*x* - 6*x*
+*n* = 10[*y*]{.blue}+[*x*]{.orange} = 7[*y*]{.blue} + 3[*y*]{.blue} + 7[*x*]{.orange} - 6[*x*]{.orange}
 
-= 7*y* + 7*x* + 3y - 6x (rearranging)
+= 7[*y*]{.blue} + 7[*x*]{.orange} + 3[y]{.blue} - 6[x]{.orange} (rearranging)
 
-= 7(*y*+*x*) \[is divisible by 7\] + 3(*y*-2*x*) \[needs to be divisible by 7\]
+= 7([*y*]{.blue}+[*x*]{.orange}) \[is divisible by 7\] + 3([*y*]{.blue}-2[*x*]{.orange}) \[needs to be divisible by 7\]
 
-y-2x should be 0 or divisible by 7.
+[y]{.blue}-2[x]{.orange} should be 0 or divisible by 7.
 
 Take n=254\
 254 = 10(25)+4\

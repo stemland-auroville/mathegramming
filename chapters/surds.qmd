@@ -1,5 +1,9 @@
 # Surds (karna) {#sec-surds}
 
+```{=html}
+<style>.pink{color:#DC2864} .azure{color:#0F6EF0} .violet{color:#A03CC8}</style>
+```
+
 ## What is *bujha, koti, karna*?
 
 We saw Baudhayana -800 C.E. worked on sulba sutras. One of the things he presented is the Baudhayana-Pythaogrean Theorem which allows for finding the *diagonal* of a rectangle (*karna* say *c*) as the square root of the sum of the squares of the two sides (*bhuja* or *base say b* and *koti* or *height* say *a*). We can also look at it as a triangle with sides *bhuja* and *koti* and *karna* is the *hypotenuse*.
@@ -82,13 +86,13 @@ Let's look at how easy it is to draw surds. The simplest, and yet tedious way is
 
 ![](../images/surds/spiral-root2-root3-root4-number-line.png){width="78%"}
 
-We know that the *karna* of the 1x1 triangle (square) =$\sqrt{{1^{2} + 1^{2}}_{}} = \sqrt{2}$
+We know that the [*karna*]{.violet} of the 1x1 triangle (square) =[$\sqrt{{1^{2} + 1^{2}}_{}} = \sqrt{2}$]{.violet}
 
 Draw an arc with this *karna* till it cuts the horizontal line and becomes the new *bujha*
 
-Using $\sqrt{2}$ as the *bujha* (base) and koti (height)=1⇒*karna*=$\sqrt{{{\sqrt{2}}^{2} + 1^{2}}_{}} = \sqrt{2 + 1} = \sqrt{3}$
+[Using $\sqrt{2}$ as the *bujha* (base) and koti (height)=1⇒*karna*=$\sqrt{{{\sqrt{2}}^{2} + 1^{2}}_{}} = \sqrt{2 + 1} = \sqrt{3}$]{.azure}
 
-Using $\sqrt{3}$ the bujha (base) and koti (height)=1⇒karna=$\sqrt{{{\sqrt{3}}^{2} + 1^{2}}_{}} = \sqrt{3 + 1} = \sqrt{4}(also\  = 2$)
+[Using $\sqrt{3}$ the bujha (base) and koti (height)=1⇒karna=$\sqrt{{{\sqrt{3}}^{2} + 1^{2}}_{}} = \sqrt{3 + 1} = \sqrt{4}(also\  = 2$)]{.pink}
 
 We can continue again and again to get $\sqrt{5},\ \sqrt{6},\ \sqrt{7},\ \sqrt{8},\ \sqrt{9}( = 3),\sqrt{10}$ and so on.
 
