@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-9ab1e802fcc5a5a6562897c68c24e72e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -318,6 +318,7 @@ window.Quarto = {
 </header>
 
 
+<style>.blue{color:#1978DC} .orange{color:#EB8200} .green{color:#1E961E} .purple{color:#6E3CBE} .red{color:#E11919}</style>
 <section id="squares" class="level2" data-number="5.1">
 <h2 data-number="5.1" class="anchored" data-anchor-id="squares"><span class="header-section-number">5.1</span> Squares</h2>
 <p>The square of a number is the <strong>area of a square</strong> (shape) with the given number <strong>as a side</strong>. Square of 8 is then the area of a square with a side of 8 i.e.&nbsp;8x8=64.</p>
@@ -349,44 +350,44 @@ window.Quarto = {
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><span class="math inline">\(1^{2}\)</span></td>
-<td style="text-align: right;"><strong>1</strong></td>
+<td><span class="math inline">\(\textcolor{#1978DC}{1^{2}}\)</span></td>
+<td style="text-align: right;"><span class="blue"><strong>1</strong></span></td>
 </tr>
 <tr class="even">
-<td><span class="math inline">\(2^{2}\)</span></td>
-<td style="text-align: right;"><strong>4</strong></td>
+<td><span class="math inline">\(\textcolor{#E11919}{2^{2}}\)</span></td>
+<td style="text-align: right;"><span class="red"><strong>4</strong></span></td>
 </tr>
 <tr class="odd">
-<td><span class="math inline">\(3^{2}\)</span></td>
-<td style="text-align: right;"><strong>9</strong></td>
+<td><span class="math inline">\(\textcolor{#6E3CBE}{3^{2}}\)</span></td>
+<td style="text-align: right;"><span class="purple"><strong>9</strong></span></td>
 </tr>
 <tr class="even">
-<td><span class="math inline">\(4^{2}\)</span></td>
-<td style="text-align: right;">1<strong>6</strong></td>
+<td><span class="math inline">\(\textcolor{#1E961E}{4^{2}}\)</span></td>
+<td style="text-align: right;">1<span class="green"><strong>6</strong></span></td>
 </tr>
 <tr class="odd">
 <td><span class="math inline">\(5^{2}\)</span></td>
 <td style="text-align: right;">2<strong>5</strong></td>
 </tr>
 <tr class="even">
-<td><span class="math inline">\(6^{2}\)</span></td>
-<td style="text-align: right;">3<strong>6</strong></td>
+<td><span class="math inline">\(\textcolor{#1E961E}{6^{2}}\)</span></td>
+<td style="text-align: right;">3<span class="green"><strong>6</strong></span></td>
 </tr>
 <tr class="odd">
-<td><span class="math inline">\(7^{2}\)</span></td>
-<td style="text-align: right;">4<strong>9</strong></td>
+<td><span class="math inline">\(\textcolor{#6E3CBE}{7^{2}}\)</span></td>
+<td style="text-align: right;">4<span class="purple"><strong>9</strong></span></td>
 </tr>
 <tr class="even">
-<td><span class="math inline">\(8^{2}\)</span></td>
-<td style="text-align: right;">6<strong>4</strong></td>
+<td><span class="math inline">\(\textcolor{#E11919}{8^{2}}\)</span></td>
+<td style="text-align: right;">6<span class="red"><strong>4</strong></span></td>
 </tr>
 <tr class="odd">
-<td><span class="math inline">\(9^{2}\)</span></td>
-<td style="text-align: right;">8<strong>1</strong></td>
+<td><span class="math inline">\(\textcolor{#1978DC}{9^{2}}\)</span></td>
+<td style="text-align: right;">8<span class="blue"><strong>1</strong></span></td>
 </tr>
 </tbody>
 </table>
-<p>If we observe the square we notice that the <strong>units place of the result</strong> is determined only by the <strong>units place of the number squared.</strong> The ones place have corresponding pairs that end with <strong>1</strong>, <strong>4</strong>, <strong>9</strong>, <strong>6</strong> possible corresponding to (1,9), (2,8), (3,7), (4,6), 5 is unique mapping to 5, and 0 is unique mapping to 0.</p>
+<p>If we observe the square we notice that the <strong>units place of the result</strong> is determined only by the <strong>units place of the number squared.</strong> The ones place have corresponding pairs that end with <span class="blue"><strong>1</strong></span>, <span class="red"><strong>4</strong></span>, <span class="purple"><strong>9</strong></span>, <span class="green"><strong>6</strong></span> possible corresponding to (<span class="blue">1,9</span>), (<span class="red">2,8</span>), (<span class="purple">3,7</span>), (<span class="green">4,6</span>), 5 is unique mapping to 5, and 0 is unique mapping to 0.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -433,8 +434,8 @@ window.Quarto = {
 </table>
 <p>We also notice that the <strong>hundred of the result</strong> is always more than the hundred of the <strong>tens place of the number squared</strong>.</p>
 <p>This allows a quick way to find the square root of a perfect square number &lt; 10000.</p>
-<p>Take the result 7744→ <strong>77</strong>,44. The hundreds <strong>77</strong>,00 lies between <strong>64</strong>,00 and <strong>81</strong>,00 indicating that the tens of the square root is <strong>8</strong>.</p>
-<p>The units place is 4→(2,8) indicating units place of the square root is either 2 or 8.</p>
+<p>Take the result 7744→ <strong>77</strong>,4<span class="red">4</span>. The hundreds <strong>77</strong>,00 lies between <strong>64</strong>,00 and <strong>81</strong>,00 indicating that the tens of the square root is <strong>8</strong>.</p>
+<p>The units place is <span class="red">4</span>→(<span class="red">2,8</span>) indicating units place of the square root is either 2 or 8.</p>
 <p>To choose between 82 or 88 recall the short cut for squaring a number ending with 5. 85 is a number is the middle of 82 and 88.</p>
 <p><span class="math inline">\(85^{2} = 72,25\)</span> where 72=8x(8+1).</p>
 <p>As the given number is &gt; 72,25 and hence the result is the larger number 88.</p>
@@ -609,7 +610,7 @@ window.Quarto = {
 <p>The second row is 72 multiplied by the ones digit 6 and shifted by one digit.</p>
 <p>The third row is 72 multiplied by the tens digit 4 and shifted by two digits.</p>
 <p>The columns are added up to give the result.</p>
-<p>We will later explore how this method works when we encounter algebra. However, we can get a visual glimpse of the method below with <span class="math inline">\(23^{3}\)</span>. The 2 tens cube creates the 8 thousand, the 3 ones creates 27 ones, there are three of the 20x3x3=180, or 3x180=540, similarly there are three of 20x20x3=1200, or 3x1200=3600.</p>
+<p>We will later explore how this method works when we encounter algebra. However, we can get a visual glimpse of the method below with <span class="math inline">\(23^{3}\)</span>. The 2 tens cube creates the <span class="purple">8 thousand</span>, the 3 ones creates <span class="orange">27 ones</span>, there are <span class="blue">three</span> of the <span class="blue">20x3x3=180</span>, or <span class="blue">3x180=540</span>, similarly there are <span class="green">three</span> of <span class="green">20x20x3=1200</span>, or <span class="green">3x1200=3600</span>.</p>
 <p><img src="../images/squares-cubes-roots/code-cube-of-23-opened.png" class="img-fluid" style="width:66.0%"></p>
 <p><video src="../images/squares-cubes-roots/cube-of-23-opened.mp4" class="img-fluid" style="width:70.0%" controls=""><a href="../images/squares-cubes-roots/cube-of-23-opened.mp4">Video</a></video></p>
 <p><img src="../images/squares-cubes-roots/code-cube-shortcut-23.png" class="img-fluid" style="width:59.0%"></p>
@@ -674,9 +675,9 @@ window.Quarto = {
 </table>
 <p>Cube root can be found in three simple steps.</p>
 <p>Lets take a perfect cube 74088 as an example.</p>
-<p>Step 1: Convert it to thousands i.e.&nbsp;<strong>74</strong>,08<strong>8</strong>.</p>
-<p>Step 2: Find the tens of the square root smaller and closest to the thousands. In this case <strong>74→4 (64)</strong>.</p>
-<p>Step 3: Find the ones of the square root that gives the ones of the cube. In this case <strong>8→2</strong>.</p>
+<p>Step 1: Convert it to thousands i.e.&nbsp;<span class="purple"><strong>74</strong></span>,08<span class="orange"><strong>8</strong></span>.</p>
+<p>Step 2: Find the tens of the square root smaller and closest to the thousands. In this case <strong><span class="purple">74</span>→<span class="blue">4</span> <span class="purple">(64)</span></strong>.</p>
+<p>Step 3: Find the ones of the square root that gives the ones of the cube. In this case <span class="orange"><strong>8→2</strong></span>.</p>
 <p>In this way we can quickly find the cube roots of numbers &lt; 1,000,000.</p>
 <p>Cubes and cube roots are used in many regular shapes for volumes like cubes and spheres.</p>
 

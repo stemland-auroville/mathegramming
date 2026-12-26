@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-9ab1e802fcc5a5a6562897c68c24e72e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -324,6 +324,7 @@ window.Quarto = {
 </header>
 
 
+<style>.blue{color:#1978DC} .orange{color:#EB8200} .darkred{color:#980000}</style>
 <section id="efficient-arithmetic-with-decimals" class="level2" data-number="4.1">
 <h2 data-number="4.1" class="anchored" data-anchor-id="efficient-arithmetic-with-decimals"><span class="header-section-number">4.1</span> Efficient arithmetic with decimals</h2>
 <p>In the Indian system you straight away start with place value e.g.&nbsp;Aryabhata’s Ganita 2 listed</p>
@@ -576,7 +577,7 @@ window.Quarto = {
 <p>The process of long division looks at one digit at a time and reviews if there are enough of a digit in a place value to give an equal number and what is left.</p>
 <p>When, 1210 being divided by 2 there are not enough thousands and 1 thousand remaining is converted into 10 hundreds along with the 2 hundreds available in the original number this becomes 12 hundreds.</p>
 <p>These 12 hundreds are shared among two people with 6 hundreds each. There are no hundreds remaining to combine with the tens and there is only 1 ten.</p>
-<p>In the tens place again this 1 ten cannot be divided into two people and the tens place is 0. This 0 in the tens place is missed by some children because they are unable to keep track of the place value.</p>
+<p>In the tens place again this 1 ten cannot be divided into two people and the tens place is 0. This <span class="blue">0</span> in the tens place is missed by some children because they are unable to keep track of the place value.</p>
 <p>Then this 1 ten becomes 10 ones, which is equally divided into 5 ones each.</p>
 <p>As the leading 0 does not change the number it is dropped and many children know they can take two digits instead of 1 when they start the division process, but many did not know why.</p>
 <p>The essence is to <em>retain</em> the place value during division. Of course, for a divide by 2, you don’t need long division.</p>
@@ -605,57 +606,57 @@ Can you do inplace division with numbers in the tables from 1-10? If not, can yo
 </ol>
 <p>&nbsp;</p>
 <ol type="1">
-<li>Speed (km/h) x time (h) = distance (km): 40 km/h x 5 h = 200 km</li>
+<li><span class="darkred">Speed (km/h)</span> x <span class="blue">time (h)</span> = <span class="orange">distance (km)</span>: <span class="darkred">40 km/h</span> x <span class="blue">5 h</span> = <span class="orange">200 km</span></li>
 </ol>
-<p>Multiplication (M): 40 km/h x 5 h = ? km. If a scooter is traveling at 40 km/h, how much distance does it cover in 5 hours.</p>
+<p>Multiplication (M): <span class="darkred">40 km/h</span> x <span class="blue">5 h</span> = <span class="orange">? km</span>. If a scooter is traveling at <span class="darkred">40 km/h</span>, how much <span class="orange">distance</span> does it cover in <span class="blue">5 hours</span>.</p>
 <p>There are two hidden division (D) stories in this multiplication story:</p>
 <ol type="a">
-<li>40 km/h x ? h = 200 km.</li>
+<li><span class="darkred">40 km/h</span> x <span class="blue">? h</span> = <span class="orange">200 km</span>.</li>
 </ol>
-<p>How much time does it take for a scooter traveling at 40 km/h to cover 200 km?</p>
+<p>How much <span class="blue">time</span> does it take for a scooter traveling at <span class="darkred">40 km/h</span> to cover <span class="orange">200 km</span>?</p>
 <ol start="2" type="a">
-<li>? km/h x 5 h = 200 km.</li>
+<li><span class="darkred">? km/h</span> x <span class="blue">5 h</span> = <span class="orange">200 km</span>.</li>
 </ol>
-<p>If a scooter covers 200 km in 5 h what is it’s speed?</p>
-<p>Do you notice what happens to the units? The hr in km/h gets cancelled with the h in time leaving only the unit of distance km?</p>
+<p>If a scooter covers <span class="orange">200 km</span> in <span class="blue">5 h</span> what is it’s <span class="darkred">speed</span>?</p>
+<p>Do you notice what happens to the units? The hr in <span class="darkred">km/h</span> gets cancelled with the <span class="blue">h</span> in <span class="blue">time</span> leaving only the unit of <span class="orange">distance</span> <span class="orange">km</span>?</p>
 <p>Can you review the units of the multiplication and see that they work out to the right?</p>
 <p>Write multiplication (M) and two division (D) stories for each of the situations. Can you make some projects on the same?</p>
-<p>2) density (kg/m^3) x volume (m^3) = mass (kg): 7800 kg/m^3 x 2 m^3 = 15600 kg</p>
-<p>M: The density of iron is 7800 kg/m^3, what will be the mass (in kg) for the volume of a 2 m^3?</p>
-<p>D: The density of iron is 7800 kg/m^3, what is the volume (in m^3) for a mass of 15,600 kg?</p>
-<p>D: If the volume of 2 m^3 of iron has a mass of 15600 kg, what is the density?</p>
-<p>3) mass (kg) x acceleration (m/s^2) = force (kg m/s^2): 10 kg x 8 m/s^2 = 80 kg m/s^2</p>
-<p>M: What is the force (in kg m/s^2) that produces an acceleration of 8 m/s^2 on a 10 kg mass?</p>
-<p>D: When a force of 80 kg m/s^2 acts on a 10 kg mass what is the acceleration produced?</p>
-<p>D: A force of 80 kg m/s^2 produces an acceleration of 8 m/s^2 on an object. What is its mass?</p>
-<p>4) friction co-efficient x Fnorm (N) = friction force (N): 0.5 x 20 N = 10 N</p>
-<p>M: When an object with normal force 20 N object is dragged on wood with a friction coefficient of 0.5 what is the frictional force?</p>
-<p>D: The friction coefficient of wood is 0.5, if the frictional force on an object is 10 N what was it’s normal force (Fnorm in N)?</p>
-<p>D: An object with normal force of 20 N experiences a frictional force of 10 N on wood. What is the friction coefficient of wood?</p>
-<p>5) wavelength (m) x frequency (Hz,1/s) = wave speed (m/s): 18 m x 19 (1/s) = 342 m/s</p>
-<p>M: A sound wave with frequency of 19 Hz (1/s) has a wavelength of 18 m. What is the speed of sound?</p>
-<p>D: A sound wave with speed of 342 m/s has a frequency of 19 Hz. What is its wavelength?</p>
-<p>D: A sound wave with speed of 342 m/s has a wavelength of 18 m. What is its frequency?</p>
-<p>6) current (A) x time (h) = charge (Ah): 20 A x 10 h = 200 Ah</p>
-<p>M: A charged battery provides 20 A for 10 h. What was its charge in Ah?</p>
-<p>D: If a battery of charge 200 Ah gives 20 A of current how long in h will it last?</p>
-<p>D: If a battery of charge 200 Ah lasts for 10 h how much current was being used in A?</p>
-<p>7) voltage (V) x charge (Ah) = energy (VAh): 4 V x 5 Ah = 20 VAh</p>
-<p>M: A cellphone battery has a voltage of 4 V and a charge capacity of 5 Ah. What is its energy?</p>
-<p>D: The energy of a battery is 20 VAh, if the voltage is 4V what is its charge capacity in Ah?</p>
-<p>D: The energy of a battery is 20 VAh, if the charge capacity is 5 Ah what is it’s voltage?</p>
-<p>8) voltage (V) x current (A) = power (VA): 24 V x 1 A = 24 VA</p>
-<p>M: A superfan uses an internal voltage of 24 V and a current of 1 A. What is the power it uses?</p>
-<p>D: A superfan uses a power of 24 VA. If the internal voltage is 24V what is the current it takes?</p>
-<p>D: A superfan uses a power of 24 VA. If it takes 1 A of current what is its internal voltage?</p>
-<p>9) power (VA) x time (h) = energy (VAh): 24 VA x 8 h = 192 VAh</p>
-<p>M: A superfan uses the power of 24 VA. How much energy (in VAh) does it use in 8 h?</p>
-<p>D: A superfan takes a power of 24 VA in how much time (in h) will it use the energy of 152 VAh?</p>
-<p>D: A superfan uses 152 VAh in 8 h what is the power it takes in VA?</p>
-<p>10) current (A) x resistance (ohm, V/A)= voltage (V): 6 (ohm,V/A) x 2 A = 12 V</p>
-<p>M: A 6 ohm resistor takes 2 A of current. What is the voltage across the resistor?</p>
-<p>D: When 12 V is applied across a 6 ohm resistor, what is the current?</p>
-<p>D: When 12 V is applied across a resistor it gives a current of 2 A. What is the value of the resistor?</p>
+<p>2) <span class="darkred">density (kg/m^3)</span> x <span class="blue">volume (m^3)</span> = <span class="orange">mass (kg)</span>: <span class="darkred">7800 kg/m^3</span> x <span class="blue">2 m^3</span> = <span class="orange">15600 kg</span></p>
+<p>M: The <span class="darkred">density</span> of iron is <span class="darkred">7800 kg/m^3</span>, what will be the <span class="orange">mass (in kg)</span> for the <span class="blue">volume</span> of a <span class="blue">2 m^3</span>?</p>
+<p>D: The <span class="darkred">density</span> of iron is <span class="darkred">7800 kg/m^3</span>, what is the <span class="blue">volume (in m^3)</span> for a <span class="orange">mass</span> of <span class="orange">15,600 kg</span>?</p>
+<p>D: If the <span class="blue">volume</span> of <span class="blue">2 m^3</span> of iron has a <span class="orange">mass</span> of <span class="orange">15600 kg</span>, what is the <span class="darkred">density</span>?</p>
+<p>3) <span class="darkred">mass (kg)</span> x <span class="blue">acceleration (m/s^2)</span> = <span class="orange">force (kg m/s^2)</span>: <span class="darkred">10 kg</span> x <span class="blue">8 m/s^2</span> = <span class="orange">80 kg m/s^2</span></p>
+<p>M: What is the <span class="orange">force (in kg m/s^2)</span> that produces an <span class="blue">acceleration</span> of <span class="blue">8 m/s^2</span> on a <span class="darkred">10 kg mass</span>?</p>
+<p>D: When a <span class="orange">force</span> of <span class="orange">80 kg m/s^2</span> acts on a <span class="darkred">10 kg mass</span> what is the <span class="blue">acceleration</span> produced?</p>
+<p>D: A <span class="orange">force</span> of <span class="orange">80 kg m/s^2</span> produces an <span class="blue">acceleration</span> of <span class="blue">8 m/s^2</span> on an object. What is its <span class="darkred">mass</span>?</p>
+<p>4) <span class="darkred">friction co-efficient</span> x <span class="blue">Fnorm (N)</span> = <span class="orange">friction force (N)</span>: <span class="darkred">0.5</span> x <span class="blue">20 N</span> = <span class="orange">10 N</span></p>
+<p>M: When an object with <span class="blue">normal force</span> <span class="blue">20 N</span> object is dragged on wood with a <span class="darkred">friction coefficient</span> of <span class="darkred">0.5</span> what is the <span class="orange">frictional force</span>?</p>
+<p>D: The <span class="darkred">friction coefficient</span> of wood is <span class="darkred">0.5</span>, if the <span class="orange">frictional force</span> on an object is <span class="orange">10 N</span> what was it’s <span class="blue">normal force (Fnorm in N)</span>?</p>
+<p>D: An object with <span class="blue">normal force</span> of <span class="blue">20 N</span> experiences a <span class="orange">frictional force</span> of <span class="orange">10 N</span> on wood. What is the <span class="darkred">friction coefficient</span> of wood?</p>
+<p>5) <span class="darkred">wavelength (m)</span> x <span class="blue">frequency (Hz,1/s)</span> = <span class="orange">wave speed (m/s)</span>: <span class="darkred">18 m</span> x <span class="blue">19 (1/s)</span> = <span class="orange">342 m/s</span></p>
+<p>M: A sound wave with <span class="blue">frequency</span> of <span class="blue">19 Hz (1/s)</span> has a <span class="darkred">wavelength</span> of <span class="darkred">18 m</span>. What is the <span class="orange">speed</span> of sound?</p>
+<p>D: A sound wave with <span class="orange">speed</span> of <span class="orange">342 m/s</span> has a <span class="blue">frequency</span> of <span class="blue">19 Hz</span>. What is its <span class="darkred">wavelength</span>?</p>
+<p>D: A sound wave with <span class="orange">speed</span> of <span class="orange">342 m/s</span> has a <span class="darkred">wavelength</span> of <span class="darkred">18 m</span>. What is its <span class="blue">frequency</span>?</p>
+<p>6) <span class="darkred">current (A)</span> x <span class="blue">time (h)</span> = <span class="orange">charge (Ah)</span>: <span class="darkred">20 A</span> x <span class="blue">10 h</span> = <span class="orange">200 Ah</span></p>
+<p>M: A charged battery provides <span class="darkred">20 A</span> for <span class="blue">10 h</span>. What was its <span class="orange">charge in Ah</span>?</p>
+<p>D: If a battery of <span class="orange">charge 200 Ah</span> gives <span class="darkred">20 A</span> of <span class="darkred">current</span> how long in <span class="blue">h</span> will it last?</p>
+<p>D: If a battery of <span class="orange">charge 200 Ah</span> lasts for <span class="blue">10 h</span> how much <span class="darkred">current</span> was being used in <span class="darkred">A</span>?</p>
+<p>7) <span class="darkred">voltage (V)</span> x <span class="blue">charge (Ah)</span> = <span class="orange">energy (VAh)</span>: <span class="darkred">4 V</span> x <span class="blue">5 Ah</span> = <span class="orange">20 VAh</span></p>
+<p>M: A cellphone battery has a <span class="darkred">voltage</span> of <span class="darkred">4 V</span> and a <span class="blue">charge</span> capacity of <span class="blue">5 Ah</span>. What is its <span class="orange">energy</span>?</p>
+<p>D: The <span class="orange">energy</span> of a battery is <span class="orange">20 VAh</span>, if the <span class="darkred">voltage</span> is <span class="darkred">4V</span> what is its <span class="blue">charge</span> capacity in <span class="blue">Ah</span>?</p>
+<p>D: The <span class="orange">energy</span> of a battery is <span class="orange">20 VAh</span>, if the <span class="blue">charge</span> capacity is <span class="blue">5 Ah</span> what is it’s <span class="darkred">voltage</span>?</p>
+<p>8) <span class="darkred">voltage (V)</span> x <span class="blue">current (A)</span> = <span class="orange">power (VA)</span>: <span class="darkred">24 V</span> x <span class="blue">1 A</span> = <span class="orange">24 VA</span></p>
+<p>M: A superfan uses an internal <span class="darkred">voltage</span> of <span class="darkred">24 V</span> and a <span class="blue">current</span> of <span class="blue">1 A</span>. What is the <span class="orange">power</span> it uses?</p>
+<p>D: A superfan uses a <span class="orange">power</span> of <span class="orange">24 VA</span>. If the internal <span class="darkred">voltage</span> is <span class="darkred">24V</span> what is the <span class="blue">current</span> it takes?</p>
+<p>D: A superfan uses a <span class="orange">power</span> of <span class="orange">24 VA</span>. If it takes <span class="blue">1 A</span> of <span class="blue">current</span> what is its internal <span class="darkred">voltage</span>?</p>
+<p>9) <span class="darkred">power (VA)</span> x <span class="blue">time (h)</span> = <span class="orange">energy (VAh)</span>: <span class="darkred">24 VA</span> x <span class="blue">8 h</span> = <span class="orange">192 VAh</span></p>
+<p>M: A superfan uses the <span class="darkred">power</span> of <span class="darkred">24 VA</span>. How much <span class="orange">energy (in VAh)</span> does it use in <span class="blue">8 h</span>?</p>
+<p>D: A superfan takes a <span class="darkred">power</span> of <span class="darkred">24 VA</span> in how much <span class="blue">time (in h)</span> will it use the <span class="orange">energy</span> of <span class="orange">192 VAh</span>?</p>
+<p>D: A superfan uses <span class="orange">192 VAh</span> in <span class="blue">8 h</span> what is the <span class="darkred">power</span> it takes in <span class="darkred">VA</span>?</p>
+<p>10) <span class="darkred">current (A)</span> x <span class="blue">resistance (ohm, V/A)</span>= <span class="orange">voltage (V)</span>: <span class="blue">6 (ohm,V/A)</span> x <span class="darkred">2 A</span> = <span class="orange">12 V</span></p>
+<p>M: A <span class="blue">6 ohm resistor</span> takes <span class="darkred">2 A</span> of <span class="darkred">current</span>. What is the <span class="orange">voltage</span> across the resistor?</p>
+<p>D: When <span class="orange">12 V</span> is applied across a <span class="blue">6 ohm resistor</span>, what is the <span class="darkred">current</span>?</p>
+<p>D: When <span class="orange">12 V</span> is applied across a resistor it gives a <span class="darkred">current</span> of <span class="darkred">2 A</span>. What is the value of the <span class="blue">resistor</span>?</p>
 <p>Do you use units of Joule, Watt, Columb, ohm when you learned electronics? Does using the units above help make more sense instead of using the names of people as units?</p>
 
 

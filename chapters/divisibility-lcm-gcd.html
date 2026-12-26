@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-9ab1e802fcc5a5a6562897c68c24e72e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -325,6 +325,7 @@ window.Quarto = {
 </header>
 
 
+<style>.blue{color:#1978DC} .orange{color:#EB8200} .green{color:#1E961E}</style>
 <section id="divisibility-rules" class="level2" data-number="8.1">
 <h2 data-number="8.1" class="anchored" data-anchor-id="divisibility-rules"><span class="header-section-number">8.1</span> Divisibility Rules</h2>
 <p>Divisibility rules allow us to see patterns to determine if a number is divisible by smaller numbers. We will look at the divisibility of 2, 3, 4, 5, 7, 9, 10, 11 (Many look for the prime number divisibility, but this is not necessary for fractions).</p>
@@ -481,18 +482,18 @@ Take 4725→472-2x5= 472-10= 462→46-2x4= 46-4 ⇒ 42 is divisible by 7.</p>
 <p><img src="../images/divisibility-lcm-gcd/divisibility-by-7-number-475-split.png" class="img-fluid" style="width:88.0%"></p>
 <p><img src="../images/divisibility-lcm-gcd/code-divisibility-by-7-number-475.png" class="img-fluid" style="width:69.0%"></p>
 <p><img src="../images/divisibility-lcm-gcd/divisibility-by-7-number-475.png" class="img-fluid" style="width:83.0%"></p>
-<p>We can see the if we take rows of 7 to be divisible by 7. Out of 10 - 3 rows are left for the 10’s, 100’s, etc. For ones, I need to add 6 rows of zeros i.e.&nbsp;six rows of 1 and -1.</p>
-<p>The light rows are divisible by 7 by design and so is the 5x7.</p>
-<p>What is left 3x47-6x5 needs to be divisible by 7. 3 is not divisible by 7 so the length needs to be divisible by 7.</p>
+<p>We can see the if we take <span class="green">rows of 7</span> to be divisible by 7. Out of 10 - 3 rows are left for the 10’s, 100’s, etc. For ones, I need to add 6 rows of zeros i.e.&nbsp;six rows of <span class="orange">1</span> and -1.</p>
+<p>The <span class="green">light rows are divisible by 7</span> by design and <span class="orange">so is the 5x7</span>.</p>
+<p>What is left 3x<span class="green">4</span><span class="blue">7</span>-6x5 needs to be divisible by 7. 3 is not divisible by 7 so the length needs to be divisible by 7.</p>
 <p>Reorganizing -6x5=-3x(-2x5) implies that this length is 47-2x5 needs to be divisible by 7. As 37 is not divisible by 7 ⇒ 475 is not divisible by 7.</p>
-<p>You can generalize this algebraically. Represent a number <em>n =</em> 10<em>y+x</em>.</p>
-<p><em>x</em> = the units digit and <em>y</em> = digits other than the units digit.</p>
-<p>E.g for <em>n</em>=496=490 + 6, <em>y</em>=49 and <em>x</em>=6.</p>
+<p>You can generalize this algebraically. Represent a number <em>n =</em> 10<span class="blue"><em>y</em></span><em>+</em><span class="orange"><em>x</em></span>.</p>
+<p><span class="orange"><em>x</em> = the units digit</span> and <span class="blue"><em>y</em> = digits other than the units digit</span>.</p>
+<p>E.g for <em>n</em>=<span class="blue">49</span><span class="orange">6</span>=<span class="blue">49</span>0 + <span class="orange">6</span>, <span class="blue"><em>y</em>=49</span> and <span class="orange"><em>x</em>=6</span>.</p>
 <p>For <em>n to be</em> divisible by 7:</p>
-<p><em>n</em> = 10<em>y</em>+<em>x</em> = 7<em>y</em> + 3<em>y</em> + 7<em>x</em> - 6<em>x</em></p>
-<p>= 7<em>y</em> + 7<em>x</em> + 3y - 6x (rearranging)</p>
-<p>= 7(<em>y</em>+<em>x</em>) [is divisible by 7] + 3(<em>y</em>-2<em>x</em>) [needs to be divisible by 7]</p>
-<p>y-2x should be 0 or divisible by 7.</p>
+<p><em>n</em> = 10<span class="blue"><em>y</em></span>+<span class="orange"><em>x</em></span> = 7<span class="blue"><em>y</em></span> + 3<span class="blue"><em>y</em></span> + 7<span class="orange"><em>x</em></span> - 6<span class="orange"><em>x</em></span></p>
+<p>= 7<span class="blue"><em>y</em></span> + 7<span class="orange"><em>x</em></span> + 3<span class="blue">y</span> - 6<span class="orange">x</span> (rearranging)</p>
+<p>= 7(<span class="blue"><em>y</em></span>+<span class="orange"><em>x</em></span>) [is divisible by 7] + 3(<span class="blue"><em>y</em></span>-2<span class="orange"><em>x</em></span>) [needs to be divisible by 7]</p>
+<p><span class="blue">y</span>-2<span class="orange">x</span> should be 0 or divisible by 7.</p>
 <p>Take n=254<br>
 254 = 10(25)+4<br>
 = 7(25) +3(25) + 7(4) -6(4)<br>
