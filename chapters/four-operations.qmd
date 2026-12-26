@@ -1,7 +1,7 @@
 # The four operations
 
 ```{=html}
-<style>.blue{color:#1978DC} .orange{color:#EB8200} .darkred{color:#980000}</style>
+<style>.blue{color:#1978DC} .orange{color:#EB8200} .green{color:#1E961E} .purple{color:#6E3CBE} .darkred{color:#980000}</style>
 ```
 
 ## Efficient arithmetic with decimals
@@ -82,15 +82,15 @@ Another way to look at multiplication is the area of a rectangle with the two si
 
 ### Multiplication by 10
 
-The decimal system allows for efficient calculations including large numbers and multiplication of numbers. Of course, since the system is decimal i.e. sets of 10, multiplication with 10s is trivial. If we multiply a number with 10 the ones become 10s, 10s become 100s, 100s become 1000s and so on.
+The decimal system allows for efficient calculations including large numbers and multiplication of numbers. Of course, since the system is decimal i.e. sets of 10, multiplication with 10s is trivial. If we multiply a number with 10 the [ones]{.orange} become [10s]{.blue}, [10s]{.blue} become [100s]{.green}, [100s]{.green} become [1000s]{.purple} and so on.
 
 ![](../images/four-operations/code-multiply-by-10-place-value-blocks.png){width="81%"}
 
 ![](../images/four-operations/multiply-by-10-place-value-blocks.png){width="49%"}
 
-Take the example of 432x10
+Take the example of [4]{.green}[3]{.blue}[2]{.orange}x10
 
-2-\>20, 30-\>300, 400-\>4000. Resulting in 4320.
+[2]{.orange}-\>[20]{.blue}, [30]{.blue}-\>[300]{.green}, [400]{.green}-\>[4000]{.purple}. Resulting in [4]{.purple}[3]{.green}[2]{.blue}[0]{.orange}.
 
 How do you multiply by 10? Do you just put a zero at the end of the number you already have? Or do you put a whole row of zeros and then move to the next digit when they multiply a number with zeros at the end?
 
@@ -110,7 +110,7 @@ If you do not use this you yet should make your own projects to convince yoursel
 
 Multiplication can be visualized as the area of a rectangle with the two sides corresponding to the two numbers being multiplies. Let's also explore two-digit multiplication, say 23x46.
 
-As shown in the picture below the scale is put in the top (23) and left (46). The area of the rectangle within in the product. This corresponds to the tensxtens=hundreds, tensxones=tens, onesxones=ones. The hundreds are shown in green, the tens in blue and the ones in orange.
+As shown in the picture below the scale is put in the top ([2]{.blue}[3]{.orange}) and left ([4]{.blue}[6]{.orange}). The area of the rectangle within in the product. This corresponds to the [tens]{.blue}x[tens]{.blue}=[hundreds]{.green}, [tens]{.blue}x[ones]{.orange}=[tens]{.blue}, [ones]{.orange}x[ones]{.orange}=[ones]{.orange}. The [hundreds]{.green} are shown in [green]{.green}, the [tens]{.blue} in [blue]{.blue} and the [ones]{.orange} in [orange]{.orange}.
 
 This pattern is quite useful and will be used again and again in the future (in algebra, decimals, etc).
 
@@ -118,11 +118,11 @@ This pattern is quite useful and will be used again and again in the future (in 
 
 ![](../images/four-operations/multiply-23x46-grid-and-partial-products.png){width="81%"}
 
-This also shows us why we start from the one's multiplication carrying it over to be added to the tens place giving the 138 in the first row. The second row is the multiplication of the 40 with the 23 which is why it has a 0 in the ones place as talked about before and finally all the numbers are added together.
+This also shows us why we start from the one's multiplication carrying it over to be added to the tens place giving the [1]{.green}[3]{.blue}[8]{.orange} in the first row. The second row is the multiplication of the 40 with the 23 which is why it has a 0 in the ones place as talked about before and finally all the numbers are added together.
 
 *Bounds for 2 digit multiplication*
 
-While multiplying right to left is efficient (as it takes care of the bundling/carry) to multiply and get the exact result, if all you wanted was an approximation of the numbers to check if your answer makes sense, you can round numbers say to the closest 10. If both numbers are rounded lower then it will be a lower bound i.e. the green hundreds in the picture and the result is more than it. This may be enough for numbers that have units place as 1 or 2. If both are rounded higher then it will be an upper bound e.g. for numbers that have their units place 8,9.
+While multiplying right to left is efficient (as it takes care of the bundling/carry) to multiply and get the exact result, if all you wanted was an approximation of the numbers to check if your answer makes sense, you can round numbers say to the closest 10. If both numbers are rounded lower then it will be a lower bound i.e. the [green hundreds]{.green} in the picture and the result is more than it. This may be enough for numbers that have units place as 1 or 2. If both are rounded higher then it will be an upper bound e.g. for numbers that have their units place 8,9.
 
 #### Approximate values for 2 digit multiplication
 
@@ -188,7 +188,7 @@ Shortcuts give speed, but if you don't understand how they work then they also b
 
 ![](../images/four-operations/multiply-ending-in-5-25x35-and-35x35.png){width="100%"}
 
-Do you see that the *sum* shows the number of 50s. If the number of 50s is add e.g. 2+3=5 then 4 of the 50s can be combined to give 4/2=2 hundreds. One 50 is added to the 25 to give 75 in the ones and tens place.
+Do you see that the *sum* shows the number of [50s]{.blue}. If the number of [50s]{.blue} is add e.g. [2+3=5]{.blue} then [4]{.blue} of the [50s]{.blue} can be combined to give 4/2=[2 hundreds]{.green}. [One 50]{.blue} is added to the [25]{.orange} to give 75 in the ones and tens place.
 
 Can you make estimates of the following numbers? How close did you get?
 
@@ -340,13 +340,13 @@ Long division and retaining the place value of the digits. Take a simple example
 
 The process of long division looks at one digit at a time and reviews if there are enough of a digit in a place value to give an equal number and what is left.
 
-When, 1210 being divided by 2 there are not enough thousands and 1 thousand remaining is converted into 10 hundreds along with the 2 hundreds available in the original number this becomes 12 hundreds.
+When, [1]{.purple}[2]{.green}[1]{.blue}[0]{.orange} being divided by 2 there are not enough [thousands]{.purple} and [1 thousand]{.purple} remaining is converted into [10 hundreds]{.green} along with the [2 hundreds]{.green} available in the original number this becomes [12 hundreds]{.green}.
 
-These 12 hundreds are shared among two people with 6 hundreds each. There are no hundreds remaining to combine with the tens and there is only 1 ten.
+These [12 hundreds]{.green} are shared among two people with [6 hundreds]{.green} each. There are no [hundreds]{.green} remaining to combine with the [tens]{.blue} and there is only [1 ten]{.blue}.
 
-In the tens place again this 1 ten cannot be divided into two people and the tens place is 0. This [0]{.blue} in the tens place is missed by some children because they are unable to keep track of the place value.
+In the [tens]{.blue} place again this [1 ten]{.blue} cannot be divided into two people and the [tens]{.blue} place is [0]{.blue}. This [0]{.blue} in the tens place is missed by some children because they are unable to keep track of the place value.
 
-Then this 1 ten becomes 10 ones, which is equally divided into 5 ones each.
+Then this [1 ten]{.blue} becomes [10 ones]{.orange}, which is equally divided into [5 ones]{.orange} each.
 
 As the leading 0 does not change the number it is dropped and many children know they can take two digits instead of 1 when they start the division process, but many did not know why.
 
@@ -356,13 +356,13 @@ You can directly divide in place and write each digit on top of the correspondin
 
 ![](../images/four-operations/code-in-place-division-1210-by-2.png){width="64%"}
 
-![](../images/four-operations/in-place-division-1210-by-2.png){width="25%"}
+![](../images/four-operations/in-place-division-1210-by-2.png){width="12%"}
 
-12 hundreds gives 6 hundreds.
+[12 hundreds]{.green} gives [6 hundreds]{.green}.
 
-1 ten gives no tens and is unbundled and becomes 10 ones.
+[1 ten]{.blue} gives no [tens]{.blue} and is unbundled and becomes [10 ones]{.orange}.
 
-10 ones give 5 ones each.\
+[10 ones]{.orange} give [5 ones]{.orange} each.\
 \
 Can you do inplace division with numbers in the tables from 1-10? If not, can you see where you are confused and what script you can make in Snap! to help you remove the confusion?
 

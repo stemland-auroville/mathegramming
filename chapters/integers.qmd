@@ -1,5 +1,9 @@
 # Integers {#sec-integers}
 
+```{=html}
+<style>.red{color:#E11919;font-weight:700} .black{color:#000;font-weight:700}</style>
+```
+
 What do you think of positive and negative numbers?
 
 One way to think of them is as a peg and a hole. If the hole is considered negative then the peg can be placed on it and close it giving zero. Here are some other examples of where we see positive, negative numbers and their zeros:
@@ -38,15 +42,15 @@ We will distinguish between the symbol minus which is an *operator* from a *nega
 
 ## Integer as Tokens: Addition
 
-Have you played the game Othello? There are tokens (game counters) of two colors. If you take say one color as positive then you can take the other color as negative. Here the red tokens (with a + sign) are positive and the black tokens (with a - sign) are negative.
+Have you played the game Othello? There are tokens (game counters) of two colors. If you take say one color as positive then you can take the other color as negative. Here the [red]{.red} tokens (with a + sign) are [positive]{.red} and the [black]{.black} tokens (with a - sign) are [negative]{.black}.
 
-First we can look at positive numbers as we already know them. Take addition of integers with tokens, if we take positive tokens and add to it positive tokens we get more positive tokens e.g. 5 and 3 gives 5+3=8.
+First we can look at positive numbers as we already know them. Take addition of integers with tokens, if we take positive tokens and add to it positive tokens we get more positive tokens e.g. [5]{.red} and [3]{.red} gives [5]{.red}+[3]{.red}=[8]{.red}.
 
 ![](../images/integers/code-tokens-add-5-plus-3.png){width="74%"}
 
 ![](../images/integers/tokens-add-5-plus-3.mp4){width="70%"}
 
-If we take negative tokens and add to it negative tokens we get more negative tokens. -5+(-3)=-8.
+If we take negative tokens and add to it negative tokens we get more negative tokens. [-5]{.black}+[(-3)]{.black}=[-8]{.black}.
 
 ![](../images/integers/code-tokens-add-neg5-plus-neg3.png){width="76%"}
 
@@ -58,25 +62,25 @@ If we have a combination of positive and negative tokens we can see that the com
 
 ![](../images/integers/tokens-add-5-plus-neg3.mp4){width="70%"}
 
-5+(-3) = 2.
+[5]{.red}+[(-3)]{.black} = [2]{.red}.
 
-You can see how the positive and negative tokens combine to give zeros.
+You can see how the [positive]{.red} and [negative]{.black} tokens combine to give zeros.
 
-Here is another example with more negative tokens than positive tokens. In -8+3 the 3 positive tokens and 3 of the negative tokens cancel out, leaving 5 negative tokens i.e. -8+3=-5.
+Here is another example with more negative tokens than positive tokens. In [-8]{.black}+[3]{.red} the [3 positive]{.red} tokens and [3]{.black} of the [negative]{.black} tokens cancel out, leaving [5 negative]{.black} tokens i.e. [-8]{.black}+[3]{.red}=[-5]{.black}.
 
 ![](../images/integers/code-tokens-add-neg8-plus-3.png){width="74%"}
 
 ![](../images/integers/tokens-add-neg8-plus-3.mp4){width="70%"}
 
-A positive token and a negative token together are a zero pair. We will use zero pairs to derive some rules for subtraction soon.
+A [positive]{.red} token and a [negative]{.black} token together are a zero pair. We will use zero pairs to derive some rules for subtraction soon.
 
 We can **summarize** this with three rules of addition of Bhramagupta written in terms of wealth and loan.
 
-***wealth and wealth is more wealth***
+***[wealth]{.red} and [wealth]{.red} is more [wealth]{.red}***
 
-***loan and loan is more loan***
+***[loan]{.black} and [loan]{.black} is more [loan]{.black}***
 
-***wealth and loan is the gap/difference***
+***[wealth]{.red} and [loan]{.black} is the gap/difference***
 
 These are the 3 rules for addition. You can create the summary in your local language. In Tamil for example this will be
 
@@ -92,7 +96,7 @@ Of course, equal number of wealth and loan cancels out leaving zero. Also adding
 
 Deriving rules for many (8) possibilities of subtraction are more interesting as they not only involve the positive and negative and minus symbol, but result is determined by how big or small the numbers are. Take for example the subtraction of two positive numbers e.g. 3 from 7 or 7-3, this you already know is 7-3=4.
 
-But what if you subtract 7 from 3 or 3-7. Without integers we would have thought this is not possible, what about now? You can see there are no 7 positive tokens to remove from just 3 positive tokens. In this case, you can add zero pairs (positive and negative together) and not change the number. Here you need to add 4 zero pairs to remove 7 positive tokens leaving behind negative 4 tokens i.e. 3-7=-4.
+But what if you subtract 7 from 3 or 3-7. Without integers we would have thought this is not possible, what about now? You can see there are no [7 positive]{.red} tokens to remove from just [3 positive]{.red} tokens. In this case, you can add zero pairs ([positive]{.red} and [negative]{.black} together) and not change the number. Here you need to add 4 zero pairs to remove [7 positive]{.red} tokens leaving behind [negative 4]{.black} tokens i.e. [3]{.red}-[7]{.red}=[-4]{.black}.
 
 ![](../images/integers/code-tokens-subtract-7-minus-3.png){width="73%"}
 
@@ -102,7 +106,7 @@ But what if you subtract 7 from 3 or 3-7. Without integers we would have thought
 
 ![](../images/integers/tokens-subtract-3-minus-7.mp4){width="70%"}
 
-You can also see is when you have -7-(-3), it is as easy as removing 3 negative tokens from 7 negative tokens leaving 4 negative tokens. Something, many children find quite difficult and confusing.
+You can also see is when you have [-7]{.black}-[(-3)]{.black}, it is as easy as removing [3 negative]{.black} tokens from [7 negative]{.black} tokens leaving [4 negative]{.black} tokens. Something, many children find quite difficult and confusing.
 
 Can you make other such questions with positive and negative numbers and derive the rules yourself?
 
@@ -114,9 +118,9 @@ Did you get all 8 rules depending on which numbers were bigger. Can you synthesi
 
 We synthesize two rules of subtraction, with the understanding that if a loan is cancelled it is like having more wealth and if we are to remove wealth it is like adding a loan.
 
-- **Subtracting loan is like adding wealth**
+- **Subtracting [loan]{.black} is like adding [wealth]{.red}**
 
-- **Subtracting wealth is adding loan.**
+- **Subtracting [wealth]{.red} is adding [loan]{.black}.**
 
 You can create the summary in your local language. In Tamil for example this will be
 
@@ -124,7 +128,7 @@ You can create the summary in your local language. In Tamil for example this wil
 
 பணத்தை நீக்குவது கடனை சேர்ப்பது
 
-In the example of 3-7 we can look at it as 3+(-7)=-4 reduce it to the addition rule of *wealth and loan is gap*. Here the gap is negative 4 tokens.
+In the example of [3]{.red}-[7]{.red} we can look at it as [3]{.red}+[(-7)]{.black}=[-4]{.black} reduce it to the addition rule of *[wealth]{.red} and [loan]{.black} is gap*. Here the gap is [negative 4]{.black} tokens.
 
 **Snap modules**
 
@@ -136,9 +140,9 @@ Let's see snap projects
 
 ![](../images/integers/tokens-7-and-neg3.png){width="46%"}
 
-Here, -3 is represented using the black tokens (also with a negative sign within) and positive number 7 is represented using the red tokens (also with a positive sign within).
+Here, [-3]{.black} is represented using the [black]{.black} tokens (also with a [negative]{.black} sign within) and [positive]{.red} number [7]{.red} is represented using the [red]{.red} tokens (also with a [positive]{.red} sign within).
 
-The inputs of show integers are the question, the step and the pause between the steps. Step 0 shows only the question. Below is an example of two integers -8 and 4.
+The inputs of show integers are the question, the step and the pause between the steps. Step 0 shows only the question. Below is an example of two integers [-8]{.black} and [4]{.red}.
 
 ![](../images/integers/code-tokens-neg8-and-4.png){width="72%"}
 
@@ -146,7 +150,7 @@ The inputs of show integers are the question, the step and the pause between the
 
 E.g. integer addition using tokens
 
-With auto as the step, the same block shows what happens when the positive and negative numbers are added. Let's take an example of when we add the -8+4. Four pairs of the positive and negative tokens will get cancelled. For the sum of integers using tokens, we remove the zeros and take the remaining as answers.
+With auto as the step, the same block shows what happens when the positive and negative numbers are added. Let's take an example of when we add the [-8]{.black}+[4]{.red}. Four pairs of the positive and negative tokens will get cancelled. For the sum of integers using tokens, we remove the zeros and take the remaining as answers.
 
 ![](../images/integers/code-tokens-neg8-plus-4.png){width="74%"}
 
@@ -162,9 +166,9 @@ When there are not enough tokens to remove, the block first adds zero pairs (pai
 
 ![](../images/integers/five-zero-pairs.png){width="51%"}
 
-Each zero pair is worth 0, so adding zero pairs does not change the number. When the 5 positive tokens are removed, 5 negative tokens are left i.e. 0-5=-5.
+Each zero pair is worth 0, so adding zero pairs does not change the number. When the [5 positive]{.red} tokens are removed, [5 negative]{.black} tokens are left i.e. 0-[5]{.red}=[-5]{.black}.
 
-How about -8 - 4 i.e. remove four from negative eight. Since there are no positive tokens to remove you need to add zeros (equal positive and negative tokens) to have enough tokens to remove. In this case 4 zeros can be added and then the positive four tokens can be removed leaving 12 negative tokens.
+How about -8 - 4 i.e. remove four from negative eight. Since there are no positive tokens to remove you need to add zeros (equal positive and negative tokens) to have enough tokens to remove. In this case 4 zeros can be added and then the [positive four]{.red} tokens can be removed leaving [12 negative]{.black} tokens.
 
 ![](../images/integers/code-tokens-subtract-neg8-minus-4.png){width="74%"}
 
@@ -181,7 +185,7 @@ What kind of projects can you think of that you can create using the integer mod
 
 Once we are comfortable with integers and their basic addition and subtraction we can look at visualizing integers on the number line.
 
-On the number line the positive numbers are to the right of zero and negative numbers are to the left of zero.
+On the number line the [positive]{.red} numbers are to the [right]{.red} of zero and [negative]{.black} numbers are to the [left]{.black} of zero.
 
 ![](../images/integers/code-number-line-neg6-to-6.png){width="74%"}
 
@@ -195,7 +199,7 @@ Why a second method you may wonder?
 
 - The number line is used to show an axis (X) for representing a location on a line, with two number lines (X and Y axis) it builds to the coordinate system where you can represent location of shapes. It is used in graphs e.g. to show polynomials, or represent data, and even in Snap to show where your sprites are.
 
-A number itself represents a location of how many steps are taken from 0 to the right when it is positive and to the left when it is negative e.g. 3 and -5
+A number itself represents a location of how many steps are taken from 0 to the [right]{.red} when it is [positive]{.red} and to the [left]{.black} when it is [negative]{.black} e.g. [3]{.red} and [-5]{.black}
 
 ![](../images/integers/code-number-line-3-and-neg5.png){width="71%"}
 
@@ -205,19 +209,19 @@ Let us look at operations between numbers.
 
 ## Integer Number line: Addition
 
-Addition of two numbers say 3+5 can be seen as steps to get a number attached to the end of the other. You start with the number 3 defined as three steps to the right of 0 and then taking 5 more steps to the right. This gives the location of 8 as the result.
+Addition of two numbers say [3]{.red}+[5]{.red} can be seen as steps to get a number attached to the end of the other. You start with the number [3]{.red} defined as [three steps to the right]{.red} of 0 and then taking [5 more steps to the right]{.red}. This gives the location of 8 as the result.
 
 ![](../images/integers/code-number-line-add-3-plus-5.png){width="72%"}
 
 ![](../images/integers/number-line-add-3-plus-5.png){width="57%"}
 
-When a negative number is added, say 3+(-5) we start at 3 and then take steps for (-5) i.e. 5 steps to the left from 3. This gives us a result of -2.
+When a negative number is added, say [3]{.red}+[(-5)]{.black} we start at [3]{.red} and then take steps for [(-5)]{.black} i.e. [5 steps to the left]{.black} from [3]{.red}. This gives us a result of -2.
 
 ![](../images/integers/code-number-line-add-3-plus-neg5.png){width="73%"}
 
 ![](../images/integers/number-line-add-3-plus-neg5.png){width="38%"}
 
-A negative number added to a negative number e.g. -2 +(- 2) first goes to -2 with two steps to the left and then again two more steps left -4 as shown below.
+A negative number added to a negative number e.g. -2 +(- 2) first goes to [-2]{.black} with [two steps to the left]{.black} and then again [two more steps left]{.black} -4 as shown below.
 
 ![](../images/integers/code-number-line-add-neg2-plus-neg2.png){width="74%"}
 
@@ -227,7 +231,9 @@ A negative number added to a negative number e.g. -2 +(- 2) first goes to -2 wit
 
 Subtraction on the number line can be seen as changing direction of the steps of the number following it. This is similar to the Bhramagupta rules where wealth removed becomes a loan and loan removed becomes wealth.
 
-Hence, 3-5 is like flipping the direction of 5 (right) to -5 (left). This makes you reach -2.
+[3]{.red} - [5]{.red} = [3]{.red} + [(-5)]{.black} = [-2]{.black}
+
+Hence, [3]{.red}-[5]{.red} is like flipping the direction of [5 (right)]{.red} to [-5 (left)]{.black}. This makes you reach -2.
 
 ![](../images/integers/code-number-line-subtract-3-minus-5.png){width="78%"}
 
@@ -235,7 +241,9 @@ Hence, 3-5 is like flipping the direction of 5 (right) to -5 (left). This makes 
 
 Even though 5 is positive (steps to the right), when subtracting the direction 5 changes to left.
 
-Next, 3-(-5) is like flipping direction of -5 (left) to 5 (right). This makes you reach 8.
+[3]{.red} - [(-5)]{.black} = [3]{.red} + [5]{.red} = [8]{.red}
+
+Next, [3]{.red}-[(-5)]{.black} is like flipping direction of [-5 (left)]{.black} to [5 (right)]{.red}. This makes you reach 8.
 
 ![](../images/integers/code-number-line-subtract-3-minus-neg5.png){width="67%"}
 
@@ -249,21 +257,21 @@ Remember the definition of multiplication of two numbers say 3 times 5 (3×5) im
 
 This gives:
 
-3 x 5 = 0 + 5 + 5 + 5 = 15
+[3]{.red} x [5]{.red} = 0 + [5]{.red} + [5]{.red} + [5]{.red} = [15]{.red}
 
 Using negative numbers and see what we get:
 
-3 x (-2)= 0 +(-2)+(-2)+(-2)= -6
+[3]{.red} x [(-2)]{.black}= 0 +[(-2)]{.black}+[(-2)]{.black}+[(-2)]{.black}= [-6]{.black}
 
 For a positive number multiplied by a negative number, the negative number is added to 0 so many times giving a negative number,
 
 We will extend the definition of multiplication that if times is negative then the second number needs to be subtracted from 0 that many times. This gives
 
--3 x 2 = 0 - 2 - 2 - 2 = -6.
+[-3]{.black} x [2]{.red} = 0 - [2]{.red} - [2]{.red} - [2]{.red} = [-6]{.black}.
 
 As the number of times is negative, we need subtract 2 from 0 three times.
 
--3 x (-2) = 0 - (-2) - (-2) - (-2) = 6
+[-3]{.black} x [(-2)]{.black} = 0 - [(-2)]{.black} - [(-2)]{.black} - [(-2)]{.black} = 0 + [2]{.red} + [2]{.red} + [2]{.red} = [6]{.red}
 
 As the number of times is negative, we need subtract -2 from 0 three times.
 
@@ -277,15 +285,15 @@ We can use the number line using the first number as steps to the right or left 
 
 Multiplying with a negative number then means we change sign of the first direction giving the rules
 
-Positive times negative = negative and
+[Positive]{.red} times [negative]{.black} = [negative]{.black} and
 
-3 x (-2)= 0 - 3 - 3 = -6
+[3]{.red} x [(-2)]{.black} = 0 - [3]{.red} - [3]{.red} = 0 + [(-3)]{.black} + [(-3)]{.black} = [-6]{.black}
 
 ![](../images/integers/code-number-line-multiply-3xneg2.png){width="68%"}
 
 ![](../images/integers/number-line-multiply-3xneg2.png){width="44%"}
 
-Negative times negative = positive
+[Negative]{.black} times [negative]{.black} = [positive]{.red}
 
 ![](../images/integers/code-number-line-multiply-neg-times-neg.png){width="76%"}
 
@@ -293,7 +301,7 @@ Negative times negative = positive
 
 Multiplying with a positive number does not change sign so
 
-Negative times positive = negative
+[Negative]{.black} times [positive]{.red} = [negative]{.black}
 
 ![](../images/integers/code-number-line-multiply-neg-times-pos.png){width="78%"}
 
@@ -301,7 +309,7 @@ Negative times positive = negative
 
 and of course as always
 
-Positive times positive = positive
+[Positive]{.red} times [positive]{.red} = [positive]{.red}
 
 ![](../images/integers/code-number-line-multiply-pos-times-pos.png){width="74%"}
 

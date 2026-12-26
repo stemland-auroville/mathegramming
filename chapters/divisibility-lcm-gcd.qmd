@@ -1,7 +1,7 @@
 # Divisibility, LCM and GCD
 
 ```{=html}
-<style>.blue{color:#1978DC} .orange{color:#EB8200} .green{color:#1E961E}</style>
+<style>.blue{color:#1978DC} .orange{color:#EB8200} .green{color:#1E961E} .purple{color:#6E3CBE} .black{color:#000;font-weight:700}</style>
 ```
 
 ## Divisibility Rules
@@ -24,11 +24,11 @@ Why? One way to look at the rule is the when we write down the tables we see thi
 
 Why?
 
-A more logical way to look at it is that a 10 is divisible by 2 and 5.
+A more logical way to look at it is that a [10]{.blue} is divisible by 2 and 5.
 
-This means any number of 10s is divisible by 2 or 5.
+This means any number of [10s]{.blue} is divisible by 2 or 5.
 
-As 100, 1000, etc are multiples of 10 then any number of these is divisible by 2 or 5. Hence only the units (ones) digit is relevant for divisibility.
+As [100]{.green}, [1000]{.purple}, etc are multiples of 10 then any number of these is divisible by 2 or 5. Hence only the [units (ones)]{.orange} digit is relevant for divisibility.
 
 Of course 10 is divisible by 10 directly and there should be no ones to be divisible.
 
@@ -44,11 +44,11 @@ The rule for divisibility **by 9** is that the **sum of the digits of the number
 
 Why?
 
-When we divide each 10 by 3 or 9 we get a remainder of 1.
+When we divide each [10]{.blue} by 3 or 9 we get a [remainder of 1]{.orange}.
 
-As 10x10=100, 9x10 will be divisible by 3 or 9. Dividing the remaining 10 again gives a remainder of 1. Each 100 will also have a remainder of 1.
+As 10x10=100, 9x10 will be divisible by 3 or 9. Dividing the remaining 10 again gives a remainder of 1. Each [100]{.green} will also have a [remainder of 1]{.orange}.
 
-Each 1000 is 10x100 combining 10 remainders and dividing will give a remainder of 1.
+Each [1000]{.purple} is 10x100 combining 10 remainders and dividing will give a [remainder of 1]{.orange}.
 
 Further short cut for **divisibility of 3** is **not to count any 3, 6, 9s towards the sum**. Also, if the **sum reaches a multiple of 3 we can start with zero**. Why? As these are already divisible by 3 and will not change the remainder.
 
@@ -96,13 +96,13 @@ When the **tens digit is even then ones digit is 0, 4, 8.**
 
 Why?
 
-100s and its multiples are divisible by 4 hence the higher significant digits need not be considered.
+[100s]{.green} and its multiples are divisible by 4 hence the higher significant digits need not be considered.
 
-When a 10 is divided it leaves a remainder of 2.
+When a [10]{.blue} is divided it leaves a [remainder of 2]{.orange}.
 
-Even 10s are divisible by 4 and only the ones need to be divisible.
+Even [10s]{.blue} are divisible by 4 and only the [ones]{.orange} need to be divisible.
 
-Odd 10s leave 2 so it needs ones to add 2, 6 more to be divisible by 4.
+Odd [10s]{.blue} leave [2]{.orange} so it needs [ones]{.orange} to add [2, 6]{.orange} more to be divisible by 4.
 
 ![](../images/divisibility-lcm-gcd/code-divisibility-by-4-tiles.png){width="69%"}
 
@@ -138,19 +138,19 @@ The rule for divisibility **by 11** is to take the **difference between the sum 
 
 Why?
 
-The units/ones cannot be divided by 11. Each ones gives a remainder of 1.
+The [units/ones]{.orange} cannot be divided by 11. Each [ones]{.orange} gives a remainder of [1]{.orange}.
 
-The tens are one short (less) to be divisible by 11. Adding a zero pair of +1-1, uses 1 and leaves a remainder of -1. Each Ten leaves a remainder of -1.
+The [tens]{.blue} are one short (less) to be divisible by 11. Adding a zero pair of [+1]{.orange}[-1]{.black}, uses [1]{.orange} and leaves a remainder of [-1]{.black}. Each [Ten]{.blue} leaves a remainder of [-1]{.black}.
 
-10 tens is a 100. These 10 tens accumulate -1 become -10 and they need another -1 to be divisible by 11. Adding a zero +1/-1 using -1 leaves a remainder of 1. Each hundred leaves a remainder of 1. In case of a 100, it is easy to see that 99 is divisible by 11 so 100 divided by 11 leaves a remainder of 1. The reason review it as an accumulation of tens is to see step-by-step that each **next digit will switch between a remainder of 1 and -1**. Let us see how this looks like when you combine 10 tens.
+10 tens is a 100. These 10 tens accumulate -1 become -10 and they need another -1 to be divisible by 11. Adding a zero +1/-1 using -1 leaves a remainder of 1. Each [hundred]{.green} leaves a remainder of [1]{.orange}. In case of a 100, it is easy to see that 99 is divisible by 11 so 100 divided by 11 leaves a remainder of 1. The reason review it as an accumulation of tens is to see step-by-step that each **next digit will switch between a remainder of 1 and -1**. Let us see how this looks like when you combine 10 tens.
 
 ![](../images/divisibility-lcm-gcd/code-divisibility-by-11-thousand-block.png){width="71%"}
 
 ![](../images/divisibility-lcm-gcd/divisibility-by-11-thousand-block.png){width="79%"}
 
-When 10 hundreds combine to give a thousand, then each thousand will leave a remainder of -1. Lets review this visually as a combination of 10 hundreds. Hence each hundred as a reminder of +1, in all 10 hundreds gives remainder of 10x1=+10. To be divisible by 11 we need another +1, adding a zero pair +1-1, it implies each thousand like each ten gives a remainder of -1. This is shown in the figure above.
+When [10 hundreds]{.green} combine to give a [thousand]{.purple}, then each [thousand]{.purple} will leave a remainder of [-1]{.black}. Lets review this visually as a combination of 10 hundreds. Hence each [hundred]{.green} as a reminder of [+1]{.orange}, in all [10 hundreds]{.green} gives remainder of 10x1=[+10]{.orange}. To be divisible by 11 we need another [+1]{.orange}, adding a zero pair [+1]{.orange}[-1]{.black}, it implies each [thousand]{.purple} like each [ten]{.blue} gives a remainder of [-1]{.black}. This is shown in the figure above.
 
-This shows that each **ones give 1 remainder**, each **tens give -1 remainder**, each **hundred gives +1 remainder**, and each **thousand gives -1 remainder** and so on.
+This shows that each **[ones]{.orange} give [1]{.orange} remainder**, each **[tens]{.blue} give [-1]{.black} remainder**, each **[hundred]{.green} gives [+1]{.orange} remainder**, and each **[thousand]{.purple} gives [-1]{.black} remainder** and so on.
 
 Lets take an example. 123 → Odd digits=1+3=4, Even digit=2, Odd-Even=4-2=2, so not divisible.
 
@@ -158,7 +158,7 @@ Lets take an example. 123 → Odd digits=1+3=4, Even digit=2, Odd-Even=4-2=2, so
 
 ![](../images/divisibility-lcm-gcd/divisibility-by-11-number-123.png){width="76%"}
 
-As you can see in the project image a hundred has +1 (not divisible) tens has -1 not divisible, ones has +1 not divisible.
+As you can see in the project image a [hundred]{.green} has [+1]{.orange} (not divisible) [tens]{.blue} has [-1]{.black} not divisible, [ones]{.orange} has [+1]{.orange} not divisible.
 
 ### Divisibility Rule for 7
 
@@ -195,7 +195,7 @@ This rule is a little more involved to demonstrate. Let's look at this visually 
 
 We can see the if we take [rows of 7]{.green} to be divisible by 7. Out of 10 - 3 rows are left for the 10's, 100's, etc. For ones, I need to add 6 rows of zeros i.e. six rows of [1]{.orange} and -1.
 
-The [light rows are divisible by 7]{.green} by design and [so is the 5x7]{.orange}.
+The [light rows]{.green} are divisible by 7 by design and so is the [5x7]{.orange}.
 
 What is left 3x[4]{.green}[7]{.blue}-6x5 needs to be divisible by 7. 3 is not divisible by 7 so the length needs to be divisible by 7.
 
@@ -253,9 +253,9 @@ Explore the prime factor circles in Snap! with the block show factor circles. Ta
 
 ![](../images/divisibility-lcm-gcd/factor-circles-lcm-gcd-12-and-18.png){width="85%"}
 
-Here we can see that 6 is the GCD and the prime factors being left behind are 2 and 3.
+Here we can see that 6 is the GCD and the prime factors being left behind are [2]{.orange} and [3]{.blue}.
 
-The LCM includes all the factors and a shorter way to think about it is to multiply 12 with the factor that was missed which is 3 OR to multiply 18 with the factor that was missed 2.
+The LCM includes all the factors and a shorter way to think about it is to multiply 12 with the factor that was missed which is [3]{.blue} OR to multiply 18 with the factor that was missed [2]{.orange}.
 
 As all other factors are common the two results will always be the same. \[This can be a check to see if we made a mistake.\]
 
@@ -271,7 +271,7 @@ We can see here that in the right side we have done the same calculation and the
 
 Hence, the Big X and small x shifts to the factorization part with smaller numbers.
 
-You can play with the block draw fraction in Snap! to visualize these. First type the sum, such as 5/12 + 7/18. Then split the pieces of each fraction till they are the same size, by typing 3/3 x 5/12 and 2/2 x 7/18. When the denominator is the same you can add the pieces: 15/36 + 14/36. Change the numbers in the script to try your own fractions.
+You can play with the block draw fraction in Snap! to visualize these. First type the sum, such as [5/12]{.orange} + [7/18]{.blue}. Then split the pieces of each fraction till they are the same size, by typing 3/3 x [5/12]{.orange} and 2/2 x [7/18]{.blue}. When the denominator is the same you can add the pieces: [15/36]{.orange} + [14/36]{.blue}. Change the numbers in the script to try your own fractions.
 
 ![](../images/divisibility-lcm-gcd/code-add-unlike-fractions-circles-steps.png){width="78%"}
 
@@ -301,9 +301,9 @@ There are many other situations where GCD and LCM can be used where there can be
 
 As we have seen before factorization is a process of showing a composite number as area into a rectangle length and breath. The GCD of two numbers is the common factor and can form a common length in which the numbers form the area linked with the length. Further, the LCM is the smallest volume cuboid created with the surface area of the two rectangles.
 
-Take the example of the two numbers 18 and 12. The GCD 6 conveys the common height and 18 and 12 signify the two areas shown of the cuboid. The LCM of 36 is the smallest volume with these two surface areas on two ides.
+Take the example of the two numbers 18 and 12. The GCD [6]{.green} conveys the [common height]{.green} and [18]{.blue} and [12]{.orange} signify the two areas shown of the cuboid. The LCM of 36 is the smallest volume with these two surface areas on two ides.
 
-If instead of height 6 only was the common height was 3 then the two sides would double from 3 and 2 to be 6 and 4 and the volume would become 3x6x4 =36x2.
+If instead of height 6 only was the common height was 3 then the two sides would double from [3]{.blue} and [2]{.orange} to be [6]{.blue} and [4]{.orange} and the volume would become 3x6x4 =36x2.
 
 ![](../images/divisibility-lcm-gcd/code-lcm-cuboid-12-and-18.png){width="73%"}
 

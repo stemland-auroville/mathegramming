@@ -44,7 +44,7 @@ Next you may be familiar with graph sheets. Graph sheets are great to see the so
 
 ![](../images/decimals/graph-paper-tenths-and-hundredths.png){width="40%"}
 
-The first graph paper shows 0.1, one vertical strip when a whole is divided by 10. A horizontal strip, or any 10 small (0.01) squares, would also be 0.1. The second shows 2.3, which covers two full squares as well as three vertical 0.1. The third shows 1.54, which has 1 full square, 5 vertical 0.1 and 4 small or 0.01 squares. You can create your own shapes and play with up to two digits using area with a virtual graph sheet.
+The first graph paper shows [0.1]{.blue}, one [vertical strip]{.blue} when a whole is divided by 10. A horizontal strip, or any 10 small (0.01) squares, would also be 0.1. The second shows [2]{.orange}.[3]{.blue}, which covers [two full squares]{.orange} as well as [three vertical 0.1]{.blue}. The third shows [1]{.orange}.[5]{.blue}[4]{.green}, which has [1 full square]{.orange}, [5 vertical 0.1]{.blue} and [4 small or 0.01 squares]{.green}. You can create your own shapes and play with up to two digits using area with a virtual graph sheet.
 
 The addition of two decimal numbers (with two decimal digits) is then just a matter of counting all the squares covered by the two shapes together. As already mentioned, 10x0.01=0.1 and 10x0.1=1. See if you can make your own projects to add numbers.
 
@@ -72,11 +72,11 @@ However, the place-value of digits **after the decimal point** are referenced fr
 
 ### How do we say a decimal number 24.45
 
-A number 24.45 is commonly spoken as "twenty four point four five" **not** "twenty four point forty five". Why? Because, after the decimal point 4 is tenth and 5 is hundredth. 4 is not a ten nor 5 a one. In fact, if we wrote the same number as 24.450 (trailing zero has no impact) it does not become "twenty four point four hundred and fifty".
+A number 24.45 is commonly spoken as "twenty four point four five" **not** "twenty four point forty five". Why? Because, after the decimal point [4]{.blue} is [tenth]{.blue} and [5]{.green} is [hundredth]{.green}. 4 is not a ten nor 5 a one. In fact, if we wrote the same number as 24.450 (trailing zero has no impact) it does not become "twenty four point four hundred and fifty".
 
 The following two conventions are recommended for further clarity
 
-1)  4 is tenth (4/10) and 5 is hundredth (5/100), "twenty four four tenth and five hundredth"
+1)  [4]{.blue} is [tenth (4/10)]{.blue} and [5]{.green} is [hundredth (5/100)]{.green}, "twenty four four tenth and five hundredth"
 
 2)  Or with the same denominator of 1/100. 4/10-\>40/100 or forty hundredth.
 
@@ -146,7 +146,7 @@ An algorithm for to multiply decimals is to ignore the decimal point and multipl
 
 **Multiplication with 10**
 
-What happens when we multiply a decimal number with 10. When we multiply a number by 10 each digit accumulated 10 of itself and becomes next higher place value. Each square becomes the next strip and each strip becomes the next square e.g. 0.76x10. We had 7 tenth strips and 6 hundredth squares. The 7 tenth strip becomes 7 squares (ones) and the 6 hundredth square becomes 6 tenth strip. We can use the area on a graph paper to see this:
+What happens when we multiply a decimal number with 10. When we multiply a number by 10 each digit accumulated 10 of itself and becomes next higher place value. Each square becomes the next strip and each strip becomes the next square e.g. 0.76x10. We had [7 tenth strips]{.blue} and [6 hundredth squares]{.green}. The [7 tenth strip]{.blue} becomes [7 squares (ones)]{.orange} and the [6 hundredth square]{.green} becomes [6 tenth strip]{.blue}. We can use the area on a graph paper to see this:
 
 ![](../images/decimals/code-multiply-by-10-strips-graph-paper.png){width="80%"}
 
@@ -160,19 +160,19 @@ We will use the number grid we used before along with the number line with 10 di
 
 While this resembles the grid we saw earlier, it is more convenient in showing
 
-- the orange represents the wholes - which is a product of the whole of one number with the whole of the other 2x1=2
+- the [orange]{.orange} represents the [wholes]{.orange} - which is a product of the whole of one number with the whole of the other [2x1=2]{.orange}
 
-- the blues which represent the tenths (1/10) of a whole which is the product of the tenths of either number with the whole of the other.
+- the [blues]{.blue} which represent the [tenths (1/10)]{.blue} of a whole which is the product of the tenths of either number with the whole of the other.
 
-> The vertical tenths are 0.9x1=0.9 and the horizontal tenths are 0.3x2=0.6
+> The vertical [tenths]{.blue} are [0.9x1=0.9]{.blue} and the horizontal [tenths]{.blue} are [0.3x2=0.6]{.blue}
 
-- the green represents the hundredth produced by the multiplication of the tenths of one number with the tenths of the other 0.9x0.3 which is 27 hundredth or 0.27.
+- the [green]{.green} represents the [hundredth]{.green} produced by the multiplication of the tenths of one number with the tenths of the other [0.9x0.3]{.green} which is [27 hundredth]{.green} or [0.27]{.green}.
 
 ![](../images/decimals/code-multiply-2pt9x1pt3-area.png){width="77%"}
 
 ![](../images/decimals/multiply-2pt9x1pt3-area.png){width="65%"}
 
-We can see that even though there were only tenth (1/10) in the two numbers were being multiplied how the hundredth (1/100) green comes up. The result of the product is ofcourse the area which is the addition of the individual products. In this case 2+0.9+0.6+0.27=3.77.
+We can see that even though there were only tenth (1/10) in the two numbers were being multiplied how the [hundredth (1/100) green]{.green} comes up. The result of the product is ofcourse the area which is the addition of the individual products. In this case [2]{.orange}+[0.9]{.blue}+[0.6]{.blue}+[0.27]{.green}=3.77.
 
 Of course, as we have extended the decimal system right we can also do 29x13=377 and get the same digits and then two digits after the decimal point. Let us see how this works.
 

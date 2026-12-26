@@ -10,7 +10,7 @@ The square of a number is the **area of a square** (shape) with the given number
 
 As you know the tables up to 10 you know the squares of all single digit numbers. We will take this knowledge and explore a technique to get the squares of all two digit numbers.
 
-Take a two-digit number 24. This is two tens and four ones i.e. 2x10+4. The area is shown visually below as the area of the square with each side 2x10+4. The tens multiply each other to give 100s(4). The ones multiply each other to give the ones 16 the ones of course also bundle to give 10s. Then there is the product of the ones and tens that give 10s both in the right and the bottom which is 2x4=8 tens each⇒16 tens or 160.
+Take a two-digit number [2]{.blue}[4]{.orange}. This is [two tens]{.blue} and [four ones]{.orange} i.e. [2x10]{.blue}+[4]{.orange}. The area is shown visually below as the area of the square with each side [2x10]{.blue}+[4]{.orange}. The [tens]{.blue} multiply each other to give [100s(4)]{.green}. The [ones]{.orange} multiply each other to give the ones [16]{.orange} the ones of course also bundle to give 10s. Then there is the product of the [ones]{.orange} and [tens]{.blue} that give [10s]{.blue} both in the right and the bottom which is [2x4=8 tens]{.blue} each⇒[16 tens]{.blue} or [160]{.blue}.
 
 ![](../images/squares-cubes-roots/code-square-of-24-area-and-shortcut.png){width="67%"}
 
@@ -18,13 +18,13 @@ Take a two-digit number 24. This is two tens and four ones i.e. 2x10+4. The area
 
 The sort-cut is the following.
 
-- Draw a line between the tens and ones
+- Draw a line between the [tens]{.blue} and [ones]{.orange}
 
-- Square the tens digit and write the result under 10s in this example $2^{2} = 4$. Representing the hundreds.
+- Square the [tens]{.blue} digit and write the result under 10s in this example [$2^{2} = 4$]{.green}. Representing the [hundreds]{.green}.
 
-- Square the ones and write it under the ones as a **two-digit number**. For digit \>3 this is naturally a two digit number e.g. $4^{2} = 16,\ 7^{2} = 49.$ But, for smaller numbers write the result as a two digit number i.e. $0^{2} = 00,\ 1^{2} = 01,\ 2^{2} = 04,\ 3^{2} = 09$.
+- Square the [ones]{.orange} and write it under the [ones]{.orange} as a **two-digit number**. For digit \>3 this is naturally a two digit number e.g. $4^{2} = 16,\ 7^{2} = 49.$ But, for smaller numbers write the result as a two digit number i.e. $0^{2} = 00,\ 1^{2} = 01,\ 2^{2} = 04,\ 3^{2} = 09$.
 
-- Multiply the ones and tens digits, in this case 2x4=8, this represents the tens in the right and bottom. Double this number =\>8x2=16 and write it after moving one place of decimal to the left (as it represents 10s).
+- Multiply the [ones]{.orange} and [tens]{.blue} digits, in this case [2x4=8]{.blue}, this represents the [tens]{.blue} in the right and bottom. Double this number =\>[8x2=16]{.blue} and write it after moving one place of decimal to the left (as it represents 10s).
 
 We will later explore how this method works when we encounter algebra. We will then also extend this method to handle three digit number squares!
 

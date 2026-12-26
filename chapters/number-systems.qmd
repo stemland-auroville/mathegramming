@@ -1,7 +1,7 @@
 # Number systems
 
 ```{=html}
-<style>.blue{color:#1978DC}</style>
+<style>.blue{color:#1978DC} .orange{color:#EB8200} .green{color:#1E961E} .purple{color:#6E3CBE}</style>
 ```
 
 ## Decimal Number System
@@ -18,13 +18,13 @@ The decimal number system is unique among all number systems that existed in the
 
 The positional system i.e. place value system is algorithmic and efficient in computation. Most adults even in India are made to believe that the contribution of India to the world of mathematics is Zero and continues to stay Zero (meaning not much), this was in part because of formal mathematics. In fact, as the table above lists one of the major contributions of India was efficient arithmetic. Pretty much all we learn in primary school is Indian mathematics.
 
-What does a *positional system* mean. It's the place value system you know. It means that a number four hundred and thirty two is written as 432 where 4 represents number of hundreds, 3 number of tens and 2 number of ones. See picture below, wherever you gather 10 of any one kind they bundle together to form the next digit.
+What does a *positional system* mean. It's the place value system you know. It means that a number four hundred and thirty two is written as [4]{.green}[3]{.blue}[2]{.orange} where [4]{.green} represents number of [hundreds]{.green}, [3]{.blue} number of [tens]{.blue} and [2]{.orange} number of [ones]{.orange}. See picture below, wherever you gather 10 of any one kind they bundle together to form the next digit.
 
 ![](../images/number-systems/code-place-value-blocks-432.png){width="65%"}
 
 ![](../images/number-systems/place-value-blocks-432.png){width="45%"}
 
-The next example shows the bundling. When we add 395 and 37, 10 ones bundle into 1 ten, and then 10 tens bundle into 1 hundred. The result is 432.
+The next example shows the bundling. When we add [3]{.green}[9]{.blue}[5]{.orange} and [3]{.blue}[7]{.orange}, [10 ones]{.orange} bundle into [1 ten]{.blue}, and then [10 tens]{.blue} bundle into [1 hundred]{.green}. The result is [4]{.green}[3]{.blue}[2]{.orange}.
 
 ![](../images/number-systems/code-bundle-tens-395-plus-37.png){width="79%"}
 
@@ -32,7 +32,7 @@ The next example shows the bundling. When we add 395 and 37, 10 ones bundle into
 
 Use the block show dienes in Snap! to put in numbers of your own.
 
-Just the symbols 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 can be used to describe any number. A number like 7864=7\*1000+8\*100+6\*10+4. This makes is really easy to represent large numbers simply by addition additional digits. This makes computations extremely easy. Numbers as large as 1 followed by 51 zeros are also mentioned in ancient texts.
+Just the symbols 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 can be used to describe any number. A number like [7]{.purple}[8]{.green}[6]{.blue}[4]{.orange}=[7\*1000]{.purple}+[8\*100]{.green}+[6\*10]{.blue}+[4]{.orange}. This makes is really easy to represent large numbers simply by addition additional digits. This makes computations extremely easy. Numbers as large as 1 followed by 51 zeros are also mentioned in ancient texts.
 
 Let us try to compare this to the pebble counting or additive number systems and see what issues can come from them.
 

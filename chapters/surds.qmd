@@ -6,15 +6,15 @@
 
 ## What is *bujha, koti, karna*?
 
-We saw Baudhayana -800 C.E. worked on sulba sutras. One of the things he presented is the Baudhayana-Pythaogrean Theorem which allows for finding the *diagonal* of a rectangle (*karna* say *c*) as the square root of the sum of the squares of the two sides (*bhuja* or *base say b* and *koti* or *height* say *a*). We can also look at it as a triangle with sides *bhuja* and *koti* and *karna* is the *hypotenuse*.
+We saw Baudhayana -800 C.E. worked on sulba sutras. One of the things he presented is the Baudhayana-Pythaogrean Theorem which allows for finding the *diagonal* of a rectangle ([*karna* say *c*]{.violet}) as the square root of the sum of the squares of the two sides (*bhuja* or *base say b* and *koti* or *height* say *a*). We can also look at it as a triangle with sides *bhuja* and *koti* and *karna* is the *hypotenuse*.
 
 ![](../images/surds/code-karna-of-rectangle-formula.png){width="78%"}
 
 ![](../images/surds/karna-of-rectangle-formula.png){width="65%"}
 
-$c\  = \ \sqrt{a^{2} + b^{2}}$
+$\textcolor{#A03CC8}{c}\  = \ \sqrt{a^{2} + b^{2}}$
 
-$$karna = \sqrt{koti^{2} + bujha^{2}}$$
+$$\textcolor{#A03CC8}{karna} = \sqrt{koti^{2} + bujha^{2}}$$
 
 We have also looked at a special cases of whole number triples such as (3, 4, 5), (5, 12, 13), (8, 17,15) and how to generate these.
 
@@ -90,9 +90,9 @@ We know that the [*karna*]{.violet} of the 1x1 triangle (square) =[$\sqrt{{1^{2}
 
 Draw an arc with this *karna* till it cuts the horizontal line and becomes the new *bujha*
 
-[Using $\sqrt{2}$ as the *bujha* (base) and koti (height)=1⇒*karna*=$\sqrt{{{\sqrt{2}}^{2} + 1^{2}}_{}} = \sqrt{2 + 1} = \sqrt{3}$]{.azure}
+Using [$\sqrt{2}$ as the *bujha*]{.violet} (base) and koti (height)=1⇒[*karna*=$\sqrt{{{\sqrt{2}}^{2} + 1^{2}}_{}} = \sqrt{2 + 1} = \sqrt{3}$]{.azure}
 
-[Using $\sqrt{3}$ the bujha (base) and koti (height)=1⇒karna=$\sqrt{{{\sqrt{3}}^{2} + 1^{2}}_{}} = \sqrt{3 + 1} = \sqrt{4}(also\  = 2$)]{.pink}
+Using [$\sqrt{3}$ the bujha]{.azure} (base) and koti (height)=1⇒[karna=$\sqrt{{{\sqrt{3}}^{2} + 1^{2}}_{}} = \sqrt{3 + 1} = \sqrt{4}(also\  = 2$)]{.pink}
 
 We can continue again and again to get $\sqrt{5},\ \sqrt{6},\ \sqrt{7},\ \sqrt{8},\ \sqrt{9}( = 3),\sqrt{10}$ and so on.
 
@@ -100,7 +100,7 @@ We also notice that at every perfect square number e.g. 4, 9, 16 the result will
 
 We obviously need a faster way to draw the result. But, we notice, that when a number lies between two perfect squares we can start with the lower perfect square allowing a faster way to draw the target. The best technique is to write the target number as a sum of perfect squares e.g. for $\sqrt{40}$ we can take the closest square number $\sqrt{36} = 6$ and express
 
-$\sqrt{40} = \sqrt{36 + 4}$.
+$\textcolor{#A03CC8}{\sqrt{40}} = \sqrt{36 + 4}$.
 
 ![](../images/surds/code-draw-root40-from-6-and-2.png){width="78%"}
 
@@ -108,7 +108,7 @@ $\sqrt{40} = \sqrt{36 + 4}$.
 
 We point out a common confusion. Please note: $\sqrt{\mathbf{36 + 4}}\mathbf{} \neq \sqrt{\mathbf{36}}\mathbf{+}\sqrt{\mathbf{4}}$
 
-The *left side is a triangle* (rectangle) shows above with the squre root of the numbers being the *bujha* and *koti* and the result the *karna*,
+The *left side is a triangle* (rectangle) shows above with the squre root of the numbers being the *bujha* and *koti* and the result the [*karna*]{.violet},
 
 the *right side is just two straight lines* in the same direction adding up to 8 i.e $\sqrt{36} + \sqrt{4}$ = 6+2 = 8
 
@@ -118,9 +118,9 @@ Let's work with examples to experience this better.
 
 Example 1 $\sqrt{113} = \sqrt{100 + 9 + 4} = \sqrt{10^{2} + 3^{2} + 2^{2}}$
 
-Get $\sqrt{109} = \sqrt{100 + 9}$ i.e. bujha=10 ($\sqrt{100}$), koti=3⇒karna=$\sqrt{109}$
+Get $\sqrt{109} = \sqrt{100 + 9}$ i.e. bujha=10 ($\sqrt{100}$), koti=3⇒[karna=$\sqrt{109}$]{.violet}
 
-Get $\sqrt{113} = \sqrt{109 + 4}$ i.e. bujha=$\sqrt{109}$ (above), koti=2⇒karna=$\sqrt{113}$
+Get $\sqrt{113} = \sqrt{109 + 4}$ i.e. [bujha=$\sqrt{109}$]{.violet} (above), koti=2⇒[karna=$\sqrt{113}$]{.azure}
 
 ![](../images/surds/code-draw-root113-from-10-3-2.png){width="78%"}
 
@@ -130,9 +130,9 @@ Once you draw these you can also measure the value, as 100\<113\<121 we do expec
 
 Example 2 $\sqrt{69} = \sqrt{64 + 4 + 1} = \sqrt{8^{2} + 2^{2} + 1^{2}}$
 
-Get $\sqrt{68} = \sqrt{64 + 4}$ i.e. bujha=8 ($\sqrt{64}$), koti=2($\sqrt{4}$)⇒karna=$\sqrt{68}$
+Get $\sqrt{68} = \sqrt{64 + 4}$ i.e. bujha=8 ($\sqrt{64}$), koti=2($\sqrt{4}$)⇒[karna=$\sqrt{68}$]{.violet}
 
-Get $\sqrt{69} = \sqrt{68 + 1}$ i.e. bujha=$\sqrt{68}$ (above), koti=1($\sqrt{1}$)⇒karna=$\sqrt{69}$
+Get $\sqrt{69} = \sqrt{68 + 1}$ i.e. [bujha=$\sqrt{68}$]{.violet} (above), koti=1($\sqrt{1}$)⇒[karna=$\sqrt{69}$]{.azure}
 
 ![](../images/surds/code-draw-root69-from-8-2-1.png){width="78%"}
 
