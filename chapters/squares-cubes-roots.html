@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-9ab1e802fcc5a5a6562897c68c24e72e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -323,15 +323,15 @@ window.Quarto = {
 <h2 data-number="5.1" class="anchored" data-anchor-id="squares"><span class="header-section-number">5.1</span> Squares</h2>
 <p>The square of a number is the <strong>area of a square</strong> (shape) with the given number <strong>as a side</strong>. Square of 8 is then the area of a square with a side of 8 i.e.&nbsp;8x8=64.</p>
 <p>As you know the tables up to 10 you know the squares of all single digit numbers. We will take this knowledge and explore a technique to get the squares of all two digit numbers.</p>
-<p>Take a two-digit number 24. This is two tens and four ones i.e.&nbsp;2x10+4. The area is shown visually below as the area of the square with each side 2x10+4. The tens multiply each other to give 100s(4). The ones multiply each other to give the ones 16 the ones of course also bundle to give 10s. Then there is the product of the ones and tens that give 10s both in the right and the bottom which is 2x4=8 tens each⇒16 tens or 160.</p>
+<p>Take a two-digit number <span class="blue">2</span><span class="orange">4</span>. This is <span class="blue">two tens</span> and <span class="orange">four ones</span> i.e.&nbsp;<span class="blue">2x10</span>+<span class="orange">4</span>. The area is shown visually below as the area of the square with each side <span class="blue">2x10</span>+<span class="orange">4</span>. The <span class="blue">tens</span> multiply each other to give <span class="green">100s(4)</span>. The <span class="orange">ones</span> multiply each other to give the ones <span class="orange">16</span> the ones of course also bundle to give 10s. Then there is the product of the <span class="orange">ones</span> and <span class="blue">tens</span> that give <span class="blue">10s</span> both in the right and the bottom which is <span class="blue">2x4=8 tens</span> each⇒<span class="blue">16 tens</span> or <span class="blue">160</span>.</p>
 <p><img src="../images/squares-cubes-roots/code-square-of-24-area-and-shortcut.png" class="img-fluid" style="width:67.0%"></p>
 <p><img src="../images/squares-cubes-roots/square-of-24-area-and-shortcut.png" class="img-fluid" style="width:87.0%"></p>
 <p>The sort-cut is the following.</p>
 <ul>
-<li><p>Draw a line between the tens and ones</p></li>
-<li><p>Square the tens digit and write the result under 10s in this example <span class="math inline">\(2^{2} = 4\)</span>. Representing the hundreds.</p></li>
-<li><p>Square the ones and write it under the ones as a <strong>two-digit number</strong>. For digit &gt;3 this is naturally a two digit number e.g.&nbsp;<span class="math inline">\(4^{2} = 16,\ 7^{2} = 49.\)</span> But, for smaller numbers write the result as a two digit number i.e.&nbsp;<span class="math inline">\(0^{2} = 00,\ 1^{2} = 01,\ 2^{2} = 04,\ 3^{2} = 09\)</span>.</p></li>
-<li><p>Multiply the ones and tens digits, in this case 2x4=8, this represents the tens in the right and bottom. Double this number =&gt;8x2=16 and write it after moving one place of decimal to the left (as it represents 10s).</p></li>
+<li><p>Draw a line between the <span class="blue">tens</span> and <span class="orange">ones</span></p></li>
+<li><p>Square the <span class="blue">tens</span> digit and write the result under 10s in this example <span class="green"><span class="math inline">\(2^{2} = 4\)</span></span>. Representing the <span class="green">hundreds</span>.</p></li>
+<li><p>Square the <span class="orange">ones</span> and write it under the <span class="orange">ones</span> as a <strong>two-digit number</strong>. For digit &gt;3 this is naturally a two digit number e.g.&nbsp;<span class="math inline">\(4^{2} = 16,\ 7^{2} = 49.\)</span> But, for smaller numbers write the result as a two digit number i.e.&nbsp;<span class="math inline">\(0^{2} = 00,\ 1^{2} = 01,\ 2^{2} = 04,\ 3^{2} = 09\)</span>.</p></li>
+<li><p>Multiply the <span class="orange">ones</span> and <span class="blue">tens</span> digits, in this case <span class="blue">2x4=8</span>, this represents the <span class="blue">tens</span> in the right and bottom. Double this number =&gt;<span class="blue">8x2=16</span> and write it after moving one place of decimal to the left (as it represents 10s).</p></li>
 </ul>
 <p>We will later explore how this method works when we encounter algebra. We will then also extend this method to handle three digit number squares!</p>
 <p><strong>expression</strong> is a snap function that modifies the write function to include a power by preceding it with a ‘^’.</p>

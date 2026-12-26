@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-9ab1e802fcc5a5a6562897c68c24e72e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -324,7 +324,7 @@ window.Quarto = {
 </header>
 
 
-<style>.blue{color:#1978DC} .orange{color:#EB8200} .darkred{color:#980000}</style>
+<style>.blue{color:#1978DC} .orange{color:#EB8200} .green{color:#1E961E} .purple{color:#6E3CBE} .darkred{color:#980000}</style>
 <section id="efficient-arithmetic-with-decimals" class="level2" data-number="4.1">
 <h2 data-number="4.1" class="anchored" data-anchor-id="efficient-arithmetic-with-decimals"><span class="header-section-number">4.1</span> Efficient arithmetic with decimals</h2>
 <p>In the Indian system you straight away start with place value e.g.&nbsp;Aryabhata’s Ganita 2 listed</p>
@@ -372,11 +372,11 @@ window.Quarto = {
 </section>
 <section id="multiplication-by-10" class="level3" data-number="4.1.4">
 <h3 data-number="4.1.4" class="anchored" data-anchor-id="multiplication-by-10"><span class="header-section-number">4.1.4</span> Multiplication by 10</h3>
-<p>The decimal system allows for efficient calculations including large numbers and multiplication of numbers. Of course, since the system is decimal i.e.&nbsp;sets of 10, multiplication with 10s is trivial. If we multiply a number with 10 the ones become 10s, 10s become 100s, 100s become 1000s and so on.</p>
+<p>The decimal system allows for efficient calculations including large numbers and multiplication of numbers. Of course, since the system is decimal i.e.&nbsp;sets of 10, multiplication with 10s is trivial. If we multiply a number with 10 the <span class="orange">ones</span> become <span class="blue">10s</span>, <span class="blue">10s</span> become <span class="green">100s</span>, <span class="green">100s</span> become <span class="purple">1000s</span> and so on.</p>
 <p><img src="../images/four-operations/code-multiply-by-10-place-value-blocks.png" class="img-fluid" style="width:81.0%"></p>
 <p><img src="../images/four-operations/multiply-by-10-place-value-blocks.png" class="img-fluid" style="width:49.0%"></p>
-<p>Take the example of 432x10</p>
-<p>2-&gt;20, 30-&gt;300, 400-&gt;4000. Resulting in 4320.</p>
+<p>Take the example of <span class="green">4</span><span class="blue">3</span><span class="orange">2</span>x10</p>
+<p><span class="orange">2</span>-&gt;<span class="blue">20</span>, <span class="blue">30</span>-&gt;<span class="green">300</span>, <span class="green">400</span>-&gt;<span class="purple">4000</span>. Resulting in <span class="purple">4</span><span class="green">3</span><span class="blue">2</span><span class="orange">0</span>.</p>
 <p>How do you multiply by 10? Do you just put a zero at the end of the number you already have? Or do you put a whole row of zeros and then move to the next digit when they multiply a number with zeros at the end?</p>
 <p>What about when you multiply numbers that have trailing zeros (zeros at the end). You only need to multiply the non zero numbers and add the number of trailing zeros at the end. Take</p>
 <p>220x30 and you only need to multiply 22 with 3 =66 and add two zeros to the end 6600.</p>
@@ -389,13 +389,13 @@ window.Quarto = {
 <section id="two-digit-multiplication" class="level3" data-number="4.1.5">
 <h3 data-number="4.1.5" class="anchored" data-anchor-id="two-digit-multiplication"><span class="header-section-number">4.1.5</span> Two-digit multiplication</h3>
 <p>Multiplication can be visualized as the area of a rectangle with the two sides corresponding to the two numbers being multiplies. Let’s also explore two-digit multiplication, say 23x46.</p>
-<p>As shown in the picture below the scale is put in the top (23) and left (46). The area of the rectangle within in the product. This corresponds to the tensxtens=hundreds, tensxones=tens, onesxones=ones. The hundreds are shown in green, the tens in blue and the ones in orange.</p>
+<p>As shown in the picture below the scale is put in the top (<span class="blue">2</span><span class="orange">3</span>) and left (<span class="blue">4</span><span class="orange">6</span>). The area of the rectangle within in the product. This corresponds to the <span class="blue">tens</span>x<span class="blue">tens</span>=<span class="green">hundreds</span>, <span class="blue">tens</span>x<span class="orange">ones</span>=<span class="blue">tens</span>, <span class="orange">ones</span>x<span class="orange">ones</span>=<span class="orange">ones</span>. The <span class="green">hundreds</span> are shown in <span class="green">green</span>, the <span class="blue">tens</span> in <span class="blue">blue</span> and the <span class="orange">ones</span> in <span class="orange">orange</span>.</p>
 <p>This pattern is quite useful and will be used again and again in the future (in algebra, decimals, etc).</p>
 <p><img src="../images/four-operations/code-multiply-23x46-grid-and-partial-products.png" class="img-fluid" style="width:76.0%"></p>
 <p><img src="../images/four-operations/multiply-23x46-grid-and-partial-products.png" class="img-fluid" style="width:81.0%"></p>
-<p>This also shows us why we start from the one’s multiplication carrying it over to be added to the tens place giving the 138 in the first row. The second row is the multiplication of the 40 with the 23 which is why it has a 0 in the ones place as talked about before and finally all the numbers are added together.</p>
+<p>This also shows us why we start from the one’s multiplication carrying it over to be added to the tens place giving the <span class="green">1</span><span class="blue">3</span><span class="orange">8</span> in the first row. The second row is the multiplication of the 40 with the 23 which is why it has a 0 in the ones place as talked about before and finally all the numbers are added together.</p>
 <p><em>Bounds for 2 digit multiplication</em></p>
-<p>While multiplying right to left is efficient (as it takes care of the bundling/carry) to multiply and get the exact result, if all you wanted was an approximation of the numbers to check if your answer makes sense, you can round numbers say to the closest 10. If both numbers are rounded lower then it will be a lower bound i.e.&nbsp;the green hundreds in the picture and the result is more than it. This may be enough for numbers that have units place as 1 or 2. If both are rounded higher then it will be an upper bound e.g.&nbsp;for numbers that have their units place 8,9.</p>
+<p>While multiplying right to left is efficient (as it takes care of the bundling/carry) to multiply and get the exact result, if all you wanted was an approximation of the numbers to check if your answer makes sense, you can round numbers say to the closest 10. If both numbers are rounded lower then it will be a lower bound i.e.&nbsp;the <span class="green">green hundreds</span> in the picture and the result is more than it. This may be enough for numbers that have units place as 1 or 2. If both are rounded higher then it will be an upper bound e.g.&nbsp;for numbers that have their units place 8,9.</p>
 <section id="approximate-values-for-2-digit-multiplication" class="level4" data-number="4.1.5.1">
 <h4 data-number="4.1.5.1" class="anchored" data-anchor-id="approximate-values-for-2-digit-multiplication"><span class="header-section-number">4.1.5.1</span> Approximate values for 2 digit multiplication</h4>
 <p><img src="../images/four-operations/code-approximate-33x79-as-30x80.png" class="img-fluid" style="width:65.0%"></p>
@@ -431,7 +431,7 @@ window.Quarto = {
 <p>Shortcuts give speed, but if you don’t understand how they work then they also become magic and take power away from you additionally you do not understand where it works and where it doesn’t. What is the logic for the algorithm above? Let’s take a couple of examples to understand it.</p>
 <p><img src="../images/four-operations/code-multiply-ending-in-5-25x35-and-35x35.png" class="img-fluid" style="width:100.0%"></p>
 <p><img src="../images/four-operations/multiply-ending-in-5-25x35-and-35x35.png" class="img-fluid" style="width:100.0%"></p>
-<p>Do you see that the <em>sum</em> shows the number of 50s. If the number of 50s is add e.g.&nbsp;2+3=5 then 4 of the 50s can be combined to give 4/2=2 hundreds. One 50 is added to the 25 to give 75 in the ones and tens place.</p>
+<p>Do you see that the <em>sum</em> shows the number of <span class="blue">50s</span>. If the number of <span class="blue">50s</span> is add e.g.&nbsp;<span class="blue">2+3=5</span> then <span class="blue">4</span> of the <span class="blue">50s</span> can be combined to give 4/2=<span class="green">2 hundreds</span>. <span class="blue">One 50</span> is added to the <span class="orange">25</span> to give 75 in the ones and tens place.</p>
 <p>Can you make estimates of the following numbers? How close did you get?</p>
 <p>33x46~35x45 =1575 (actual 1518)</p>
 <p>56x44~55x45= 2475 (actual 2464)</p>
@@ -575,18 +575,18 @@ window.Quarto = {
 <p><img src="../images/four-operations/code-long-division-1210-by-2.png" class="img-fluid" style="width:60.0%"></p>
 <p><img src="../images/four-operations/long-division-1210-by-2.png" class="img-fluid" style="width:24.0%"></p>
 <p>The process of long division looks at one digit at a time and reviews if there are enough of a digit in a place value to give an equal number and what is left.</p>
-<p>When, 1210 being divided by 2 there are not enough thousands and 1 thousand remaining is converted into 10 hundreds along with the 2 hundreds available in the original number this becomes 12 hundreds.</p>
-<p>These 12 hundreds are shared among two people with 6 hundreds each. There are no hundreds remaining to combine with the tens and there is only 1 ten.</p>
-<p>In the tens place again this 1 ten cannot be divided into two people and the tens place is 0. This <span class="blue">0</span> in the tens place is missed by some children because they are unable to keep track of the place value.</p>
-<p>Then this 1 ten becomes 10 ones, which is equally divided into 5 ones each.</p>
+<p>When, <span class="purple">1</span><span class="green">2</span><span class="blue">1</span><span class="orange">0</span> being divided by 2 there are not enough <span class="purple">thousands</span> and <span class="purple">1 thousand</span> remaining is converted into <span class="green">10 hundreds</span> along with the <span class="green">2 hundreds</span> available in the original number this becomes <span class="green">12 hundreds</span>.</p>
+<p>These <span class="green">12 hundreds</span> are shared among two people with <span class="green">6 hundreds</span> each. There are no <span class="green">hundreds</span> remaining to combine with the <span class="blue">tens</span> and there is only <span class="blue">1 ten</span>.</p>
+<p>In the <span class="blue">tens</span> place again this <span class="blue">1 ten</span> cannot be divided into two people and the <span class="blue">tens</span> place is <span class="blue">0</span>. This <span class="blue">0</span> in the tens place is missed by some children because they are unable to keep track of the place value.</p>
+<p>Then this <span class="blue">1 ten</span> becomes <span class="orange">10 ones</span>, which is equally divided into <span class="orange">5 ones</span> each.</p>
 <p>As the leading 0 does not change the number it is dropped and many children know they can take two digits instead of 1 when they start the division process, but many did not know why.</p>
 <p>The essence is to <em>retain</em> the place value during division. Of course, for a divide by 2, you don’t need long division.</p>
 <p>You can directly divide in place and write each digit on top of the corresponding digit.</p>
 <p><img src="../images/four-operations/code-in-place-division-1210-by-2.png" class="img-fluid" style="width:64.0%"></p>
-<p><img src="../images/four-operations/in-place-division-1210-by-2.png" class="img-fluid" style="width:25.0%"></p>
-<p>12 hundreds gives 6 hundreds.</p>
-<p>1 ten gives no tens and is unbundled and becomes 10 ones.</p>
-<p>10 ones give 5 ones each.<br>
+<p><img src="../images/four-operations/in-place-division-1210-by-2.png" class="img-fluid" style="width:12.0%"></p>
+<p><span class="green">12 hundreds</span> gives <span class="green">6 hundreds</span>.</p>
+<p><span class="blue">1 ten</span> gives no <span class="blue">tens</span> and is unbundled and becomes <span class="orange">10 ones</span>.</p>
+<p><span class="orange">10 ones</span> give <span class="orange">5 ones</span> each.<br>
 <br>
 Can you do inplace division with numbers in the tables from 1-10? If not, can you see where you are confused and what script you can make in Snap! to help you remove the confusion?</p>
 <section id="multiplication-and-its-two-division-stories" class="level4" data-number="4.1.7.1">
