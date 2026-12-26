@@ -2,14 +2,17 @@ project:
   type: book
   render:
     - "*.qmd"
+  resources:
+    - images/logo/mathegramming-logo-long.svg
 
 book:
   title: "Mathegramming"
-  subtitle: "Mathematics with Visual Programming. Book 1: The Book of Numbers"
+  subtitle: "Book 1: The Book of Numbers"
   author:
     - name: "Dr. Sanjeev Ranganathan"
-      affiliation: "C3STREAM Land (formerly STEM Land), Auroville"
-      affiliation-url: "https://c3streamland.com"
+      affiliations:
+        - name: "![C3STREAM Land Designs logo](images/logo/c3stream-land-designs.png){height=64 style='margin:8px 0 4px'}<br>C3STREAM Land Designs, Auroville"
+          url: "https://c3streamland.com"
   chapters:
     - index.qmd
     - part: "Getting started"

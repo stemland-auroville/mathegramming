@@ -2,7 +2,7 @@
 
 For children to learn Mathematics by visualising and making projects.
 
-**Mathematics with Visual Programming. Book 1: The Book of Numbers**, by Dr. Sanjeev Ranganathan, C3STREAM Land (formerly STEM Land), Auroville ([c3streamland.com](https://c3streamland.com)).
+**Visual Math with programming and creativity. Book 1: The Book of Numbers**, by Dr. Sanjeev Ranganathan, C3STREAM Land Designs, Auroville ([c3streamland.com](https://c3streamland.com)).
 
 The book uses [Snap!](https://snap.berkeley.edu/) and [Polypad](https://polypad.amplify.com/) projects to explore numbers, with ideas from the history of mathematics in India. This repository holds its [Quarto](https://quarto.org/) source.
 

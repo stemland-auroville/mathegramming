@@ -1,5 +1,24 @@
 # Preface {.unnumbered}
 
+```{=html}
+<style>
+/* The long logo stands in place of the book's title on the front page. */
+#title-block-header h1.title {
+  content: url("images/logo/mathegramming-logo-long.svg");
+  display: block;
+  width: 460px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 1rem;
+}
+#title-block-header .subtitle { text-align: center; }
+/* The author, then the affiliation logo and name below, all centred. */
+#title-block-header .quarto-title-meta-author { display: block !important; text-align: center; }
+#title-block-header .quarto-title-meta-author .quarto-title-meta-heading { display: none; }
+#title-block-header .quarto-title-meta-author p.author { font-size: 1.15em; margin-bottom: 0; }
+</style>
+```
+
 ## Why write this book - Values of this book
 
 I grew up in a world without cell phones, children are now digital natives. Technology and maths are value-neutral. They can be used for good and for bad.
