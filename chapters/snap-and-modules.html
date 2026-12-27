@@ -341,14 +341,27 @@ window.Quarto = {
 <section id="a-book-to-play-with" class="level2" data-number="2.1">
 <h2 data-number="2.1" class="anchored" data-anchor-id="a-book-to-play-with"><span class="header-section-number">2.1</span> A book to play with</h2>
 <p>A visual programming language + visual environment is easy to learn (called a <strong>low floor</strong>) and you may have used Scratch and Snap!. Most schools in India introduce Scratch by the 6th Grade as part of their curriculum as per NEP 2020. You may have created a story with characters (sprites) on a background (like a stage) or an interactive game. In this book we need more, to deal with the complexity needed for a <strong>high ceiling</strong>.</p>
-<p>This book comes with its own app, the <a href="https://mathegramming.web.app/">Mathegramming App</a>. It is built on Snap!, a visual programming language from Berkeley. Just like Snap!, the Mathegramming App is open source and free for anyone to use and even modify, as long as they acknowledge the source and their products also stay open source (GNU AGPL license). On a computer you can run it directly from the website, <a href="https://mathegramming.web.app/">mathegramming.web.app</a>. On a phone you can install its phone-friendly app version. The phone can also use the website, but it is less convenient. The blocks used in this book are already inside it.</p>
-<p>The pictures of scripts in this book are not only for reading. Each one is a script that you can open in the app, run and change:</p>
+<p>This book comes with its own app, the <a href="https://mathegramming.web.app/">Mathegramming App</a>. It is built on Snap!, a visual programming language from Berkeley. On a computer you can run it directly from the website. On a phone you can even install the Mathegramming phone-friendly app. The phone can also use the website, but it is less convenient. The blocks used in this book are already built into the app.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Note to adults
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><em>Note to adults: Just like Snap!, the Mathegramming App is open source and free for anyone to use and even modify, as long as they acknowledge the source and their products also stay open source (GNU AGPL license).</em></p>
+</div>
+</div>
+<p>The pictures of <strong>scripts</strong> in this book are not only for reading/understanding. You can open each script, even a single line, in the app by clicking on it or on the Open button next to it. You can then run it, change it, and even use it to create projects to save and share:</p>
 <ol type="1">
 <li>Click on the picture of a script, or on Open next to it, to open it in the app.</li>
-<li>Click on the script to run it. The picture appears on the stage.</li>
+<li>Click on the script to run it. The corresponding picture/visualization appears on the stage area of the app.</li>
 <li>Guess what will happen if you change a number. Change it and run the script again to check.</li>
 <li>Add your own blocks to make it your project.</li>
-<li>Save it. Only what you made is saved, so your file is small and easy to share with a friend.</li>
+<li>Save it. Only what you made is saved, so your file has only your own work and is easy to share with a friend.</li>
 </ol>
 <p><img src="../images/snap-and-modules/app-yuktibhasha-proof.png" class="img-fluid" style="width:100.0%"></p>
 <p>In this picture the blocks are on the left, the script is in the middle and the stage is on the right. The script is only one block, and it draws the Yuktibhasha proof from the last chapter. What would you change to make <span class="blue"><span class="math inline">\(a^2\)</span></span> and <span class="green"><span class="math inline">\(b^2\)</span></span> the same size? Guess first, then try it.</p>
@@ -400,7 +413,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container callout-body">
 <p>You can also work directly in <a href="https://snap.berkeley.edu/">Snap!</a> from Berkeley. Download the latest library, <a href="../library/numbers.xml" download="numbers.xml">numbers.xml</a>, and its documentation, <a href="../library/numbers.docx" download="numbers.docx">numbers.docx</a>. In Snap! choose “Import…” in the file menu and pick numbers.xml.</p>
-<p>This is less convenient than the app. You need to load the library again for each new project. When you save, Snap! saves the entire library (about 2 MB) with your project, so your file is bigger and takes longer to save and to open.</p>
+<p>This will be slower and less convenient than the app. You need to load the library again for every new project. When you save, Snap! saves the entire library (about 2 MB) along with your scripts in the project, so your file is bigger and takes longer to save, open and share.</p>
 </div>
 </div>
 </section>
@@ -415,10 +428,10 @@ window.Quarto = {
 <p>A script that draws a picture shows something. In a game the player <em>does</em> something. Let’s turn the visual proof from the first chapter into a game, in three small steps.</p>
 <section id="step-1-play-with-the-proof" class="level3" data-number="2.3.1">
 <h3 data-number="2.3.1" class="anchored" data-anchor-id="step-1-play-with-the-proof"><span class="header-section-number">2.3.1</span> Step 1: Play with the proof</h3>
-<p>One block draws the whole proof:</p>
+<p>Here is the block that draws the whole proof:</p>
 <p><a href="https://mathegramming.web.app/try/what-when-why-how/visual-proof-baudhayana-pythagoras"><img src="../images/what-when-why-how/code-visual-proof-baudhayana-pythagoras.png" class="img-fluid" style="width:77.0%" alt="show Yuktibhasha proof with a = 11 and b = 8"></a></p>
 <p><video src="../images/what-when-why-how/visual-proof-baudhayana-pythagoras.mp4" class="img-fluid" style="width:70.0%" controls=""><a href="../images/what-when-why-how/visual-proof-baudhayana-pythagoras.mp4">Video</a></video></p>
-<p>Use different values of a and b. What happens to the figures when a &lt; b, when a = b and when a &gt; b? What always stays true?</p>
+<p>Use different values of a and b. What happens to the figures when a &lt; b, when a = b and when a &gt; b? Does the proof still work?</p>
 </section>
 <section id="step-2-move-the-triangles" class="level3" data-number="2.3.2">
 <h3 data-number="2.3.2" class="anchored" data-anchor-id="step-2-move-the-triangles"><span class="header-section-number">2.3.2</span> Step 2: Move the triangles</h3>
@@ -463,7 +476,7 @@ window.Quarto = {
 <ul>
 <li><p>Make it harder: how close should the triangle be?</p></li>
 <li><p>Turn the triangle before the player gets it. While you move it, the key r turns it one way and l the other. What else does fit have to check now?</p></li>
-<li><p>Many blocks in this book have a step, so you can stop them before the answer. Choose one, and make a game for a friend.</p></li>
+<li><p>Many blocks in this book have a “step” input, so you can stop them before working through the answer. Choose one, and make a game for yourself and others.</p></li>
 </ul>
 <p>Knowing maths should help you predict rather than guess: you did not try out where the triangle goes, you worked it out from a and b.</p>
 
