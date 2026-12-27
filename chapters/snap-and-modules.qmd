@@ -19,7 +19,7 @@ This book comes with its own app, the [Mathegramming App](https://mathegramming.
 
 The pictures of scripts in this book are not only for reading. Each one is a script that you can open in the app, run and change:
 
-1. Click on the picture of a script to open it in the app.
+1. Click on the picture of a script, or on Open next to it, to open it in the app.
 2. Click on the script to run it. The picture appears on the stage.
 3. Guess what will happen if you change a number. Change it and run the script again to check.
 4. Add your own blocks to make it your project.

@@ -1,0 +1,26 @@
+/* The Open button next to every script picture that links to the app.
+   It is part of the link, so a click on the picture or on the button opens the script. */
+a[href*="mathegramming.web.app/try/"] {
+  text-decoration: none;
+}
+a[href*="mathegramming.web.app/try/"]::after {
+  content: "Open \2197\FE0E";
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 10px;
+  padding: 3px 11px;
+  border-radius: 14px;
+  background: #1a7f1a;
+  color: #fff;
+  font-size: .8em;
+  font-weight: 600;
+  white-space: nowrap;
+}
+a[href*="mathegramming.web.app/try/"]:hover::after {
+  background: #125c12;
+}
+@media print {
+  a[href*="mathegramming.web.app/try/"]::after {
+    display: none;
+  }
+}
