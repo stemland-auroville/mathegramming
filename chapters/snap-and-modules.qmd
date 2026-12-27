@@ -43,6 +43,14 @@ Click on a group to see its blocks. To know more about a block, drag it next to 
 
 If you have not used Scratch or Snap! before, start with the challenges on our website: [learn-snap](https://www.auraauro.com/learn-snap/).
 
+::: {.callout-note}
+## If you want to use only Snap!
+
+You can also work directly in [Snap!](https://snap.berkeley.edu/) from Berkeley. Download the latest library, [numbers.xml](../library/numbers.xml){download="numbers.xml"}, and its documentation, [numbers.docx](../library/numbers.docx){download="numbers.docx"}. In Snap! choose "Import..." in the file menu and pick numbers.xml.
+
+This is less convenient than the app. You need to load the library again for each new project. When you save, Snap! saves the entire library (about 2 MB) with your project, so your file is bigger and takes longer to save and to open.
+:::
+
 ## Using each other's work
 
 In the real-world progress is made through collaboration, through learning about and using each other's work. This rarely happens at school as it focuses more on being independent rather than be interdependent. In fact, collaboration is likely to be termed "cheating".
