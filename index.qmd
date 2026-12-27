@@ -85,7 +85,7 @@ Each section has visualizations, shortcuts/exercises, suggestions of projects an
 
 Seeing the visualizations may aid memory, but true learning will come through working on the projects through this book. Many concepts are started at a very basic level so you can choose the parts that need more clarity and practice and create your own projects there to help you master the mathematics. Some short cuts/estimations are provided, after understanding why they work, you still need to practice them and work through the exercises for it to be effective.
 
-We will use visualizations through programming with **Snap**.
+We will use visualizations through programming with the **Mathegramming App**, which is built on **Snap!**.
 
 ::: {.callout-note}
 ## Note to adults

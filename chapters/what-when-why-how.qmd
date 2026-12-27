@@ -20,7 +20,7 @@ Let's take an example to understand how the history of Mathematics is philosophi
 
 Why then is this theorem given the name Pythagoras theorem (recently in NIOS books called *Baudhayana-Pythagoras theorem*)? Presumably, he did more than state the theorem, he must have given a better axiomatic proof.
 
-Here is one visual proof from India. Play with it using the show Yuktibhasha proof block in Snap!: change *a* and *b* and run the script again (normal mathematics allows others to question it, engage with it and play with it). When you put the squares $a^{2}$ and $b^{2}$ next to each other you can cut out two right angled triangles with sides *a*, *b*, and hypotenuse *c* from them and rearrange these two triangles as shown in the figure to get the tilted square which is $c^{2}$. This shows that $a^{2} + b^{2} = c^{2}$.
+Here is one visual proof from India. Play with it using the show Yuktibhasha proof block in the app: change *a* and *b* and run the script again (normal mathematics allows others to question it, engage with it and play with it). When you put the squares $a^{2}$ and $b^{2}$ next to each other you can cut out two right angled triangles with sides *a*, *b*, and hypotenuse *c* from them and rearrange these two triangles as shown in the figure to get the tilted square which is $c^{2}$. This shows that $a^{2} + b^{2} = c^{2}$.
 
 [![](../images/what-when-why-how/code-visual-proof-baudhayana-pythagoras.png){width="77%" fig-alt="show Yuktibhasha proof a 11"}](https://mathegramming.web.app/try/what-when-why-how/visual-proof-baudhayana-pythagoras)
 
