@@ -52,8 +52,8 @@ The site address is <https://stemland-auroville.github.io/mathegramming/>, unles
 
 | Part | Chapters |
 |---|---|
-| | Preface |
-| Getting started | What, when, why, how; Snap! and modules |
+| | Dedication, Preface, Acknowledgements |
+| Getting started | What, when, why, how; The Mathegramming App |
 | Whole numbers | Number systems; The four operations; Squares, cubes and roots; Integers |
 | Parts of a whole | Fractions; Divisibility, LCM and GCD; Decimals |
 | Relationships | Rule of three, ratio, proportion; Percentage and simple interest |
@@ -65,7 +65,8 @@ The site address is <https://stemland-auroville.github.io/mathegramming/>, unles
 | Path | What it holds |
 |---|---|
 | `_quarto.yml` | Book title, author and chapter order |
-| `index.qmd` | Preface |
+| `index.qmd` | Dedication and preface |
+| `acknowledgements.qmd` | Acknowledgements |
 | `chapters/` | One file per chapter, plus the project index and glossary |
 | `images/` | Figures, in one folder per chapter |
 | `references.bib` | Bibliography |

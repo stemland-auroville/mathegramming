@@ -239,7 +239,7 @@ Can you do this ?\
 
 ## Addition and Subtraction: LCM and GCD
 
-For addition and subtraction of fractions we need the fractions to be the same size. When the denominators are co-prime i.e. have no factors common the smallest such denominator is the product of the two. This is the common cross-multiplication (big X small x) technique many children use.
+For addition and subtraction of fractions we need the fractions to be the same size. When the denominators are co-prime i.e. have no factors common the smallest such denominator is the product of the two. This is the common cross-multiplication (big X small x) technique many of us use.
 
 ![](../images/divisibility-lcm-gcd/code-add-2by5-plus-1by3-cross-multiply.png){width="59%"}
 

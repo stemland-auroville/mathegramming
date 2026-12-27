@@ -2,8 +2,7 @@
 
 Projects and links given in the book, by chapter.
 
-## Snap! and modules {.unnumbered}
+## The Mathegramming App {.unnumbered}
 
-- Visual programming environment -- Snap! from Berkeley.: [Open in Snap!](https://snap.berkeley.edu/)
-- Visual programming environment -- Snap! from Berkeley.: [Open the link](https://snap4arduino.rocks/)
-- Visual programming environment -- Snap! from Berkeley.: [Open the link](https://www.auraauro.com/learn-snap/)
+- The Mathegramming App: [Open the app](https://mathegramming.web.app/)
+- Challenges to learn Snap!: [Open the link](https://www.auraauro.com/learn-snap/)

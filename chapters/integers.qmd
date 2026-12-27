@@ -32,7 +32,7 @@ Here are some projects that have examples of positive and negative numbers. You 
 
 Remember, for integers there is always a reference or zero that determines what is positive and what is negative. What happens when you lack a reference or integers? Take what we still use in the Gregorian calendars as AD and BC. These were proposed as late as the 600 CE by a Christian monk Dionysius Exiguus and gained prominence only in 900 CE! Even in 600 CE zero was avoided in Europe. This is the reason to have two different names AD and BC. There is no zero on the calendar years and the year after 1 BC is 1 AD!
 
-As you are clever children we have been just using CE indicating the Christian Era to be honest and secular and use positive and negative numbers as integers were and are well understood. Of course, the use of integers means we need a zero as reference so 0 CE =1 BC and all the dates in AD e.g. 600 AD=600 CE and the date of 101 BC =-100 CE (one less than BC as 1 BC is the reference).
+As you are a clever reader, we have just been using CE indicating the Christian Era to be honest and secular and use positive and negative numbers as integers were and are well understood. Of course, the use of integers means we need a zero as reference so 0 CE =1 BC and all the dates in AD e.g. 600 AD=600 CE and the date of 101 BC =-100 CE (one less than BC as 1 BC is the reference).
 
 Let us make a comparative study around the same time period where there is fear of zero and ignorance of integers was being recorded permanently into the Gregorian calendar system in 900 CE, Bhramagupta 597--667 CE established several rules for Integers. Of these rules we will use a few later for synthesis. Zero was treated as a number of equal number of positive and negative values (e.g. wealth and loan) that cancel out as we have done int the examples above.
 
@@ -106,7 +106,7 @@ But what if you subtract 7 from 3 or 3-7. Without integers we would have thought
 
 ![](../images/integers/tokens-subtract-3-minus-7.mp4){width="70%"}
 
-You can also see is when you have [-7]{.black}-[(-3)]{.black}, it is as easy as removing [3 negative]{.black} tokens from [7 negative]{.black} tokens leaving [4 negative]{.black} tokens. Something, many children find quite difficult and confusing.
+You can also see is when you have [-7]{.black}-[(-3)]{.black}, it is as easy as removing [3 negative]{.black} tokens from [7 negative]{.black} tokens leaving [4 negative]{.black} tokens. This is something many learners find quite difficult and confusing.
 
 Can you make other such questions with positive and negative numbers and derive the rules yourself?
 
@@ -177,8 +177,8 @@ How about -8 - 4 i.e. remove four from negative eight. Since there are no positi
 What kind of projects can you think of that you can create using the integer modules?
 
 ::: {.callout-note}
-## Note for teachers
-*Note for teachers: The goal of the visualizations is not to always use them to solve questions, but to understand the rules with logic and have a possibility of deriving the rules themselves if forgotten. Rigor (practice with understanding) is still needed after this.*
+## Note to adults
+*Note to adults: The goal of the visualizations is not to always use them to solve questions, but to understand the rules with logic and have a possibility of deriving the rules themselves if forgotten. Rigor (practice with understanding) is still needed after this.*
 :::
 
 ## Integer on the number line

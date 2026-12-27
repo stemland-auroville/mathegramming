@@ -330,7 +330,7 @@ Let's get back to the Indian decimal system.
 
 Division is the complement of multiplication. We looked at multiplication as the area of a rectangle given the rows and columns (or length and breath). In division we are give the area and the row and we find out how many columns are there. Alternatively, we are given the area and columns and we look for the number or rows. The place value system makes division very efficient as well.
 
-The division of numbers may not always give a whole number. In the process of division e.g. dividing by a single digit number, one of the issues I have observed is that at times some children miss the place value of the digit being divided. There are also some simple shortcuts and understanding of divisibility rules that children miss. Let's look at some of these.
+The division of numbers may not always give a whole number. In the process of division e.g. dividing by a single digit number, one of the issues I have observed is that at times some learners miss the place value of the digit being divided. There are also some simple shortcuts and understanding of divisibility rules that learners miss. Let's look at some of these.
 
 Long division and retaining the place value of the digits. Take a simple example:
 
@@ -344,11 +344,11 @@ When, [1]{.purple}[2]{.green}[1]{.blue}[0]{.orange} being divided by 2 there are
 
 These [12 hundreds]{.green} are shared among two people with [6 hundreds]{.green} each. There are no [hundreds]{.green} remaining to combine with the [tens]{.blue} and there is only [1 ten]{.blue}.
 
-In the [tens]{.blue} place again this [1 ten]{.blue} cannot be divided into two people and the [tens]{.blue} place is [0]{.blue}. This [0]{.blue} in the tens place is missed by some children because they are unable to keep track of the place value.
+In the [tens]{.blue} place again this [1 ten]{.blue} cannot be divided into two people and the [tens]{.blue} place is [0]{.blue}. This [0]{.blue} in the tens place is missed by some learners because they are unable to keep track of the place value.
 
 Then this [1 ten]{.blue} becomes [10 ones]{.orange}, which is equally divided into [5 ones]{.orange} each.
 
-As the leading 0 does not change the number it is dropped and many children know they can take two digits instead of 1 when they start the division process, but many did not know why.
+As the leading 0 does not change the number it is dropped and many of us know we can take two digits instead of 1 when we start the division process, but many of us do not know why.
 
 The essence is to *retain* the place value during division. Of course, for a divide by 2, you don't need long division.
 

@@ -1,4 +1,10 @@
+::: {.dedication}
+To the Mother and Sri Aurobindo, who brought Integral Education to light: education that supports the journey of the soul (the psychic and spiritual being) and, around it, the perfection of the physical, vital and mental being.
+:::
+
 # Preface {.unnumbered}
+
+**Who is this book for?** This book is for children, and for the teachers, parents and educators who learn with them. In this book "you" means you, the learner, whatever your age. Notes meant only for adults are in boxes called "Note to adults".
 
 ```{=html}
 <style>
@@ -16,6 +22,7 @@
 #title-block-header .quarto-title-meta-author { display: block !important; text-align: center; }
 #title-block-header .quarto-title-meta-author .quarto-title-meta-heading { display: none; }
 #title-block-header .quarto-title-meta-author p.author { font-size: 1.15em; margin-bottom: 0; }
+.dedication { max-width: 32em; margin: 2rem auto 2.5rem; text-align: center; font-style: italic; }
 </style>
 ```
 
@@ -23,15 +30,20 @@
 
 I grew up in a world without cell phones, children are now digital natives. Technology and maths are value-neutral. They can be used for good and for bad.
 
-Why are digital natives called *users* of technology? There are only two industries which refer to their customers as users, drugs and computers. Yes, persuasive or addictive technology can be bad. But, in this book *we use technology as a force of good* for you to develop your mind and build a community. This book is for children, teachers, parents and educators/school leaders who want to embody and support universal values of *responsibility* and *agency*. It will support you to go from being a *user* to a *creator* of technology for good.
+Why are we called *users* of technology? There are only two industries which refer to their customers as users, drugs and computers. Yes, persuasive or addictive technology can be bad. But, in this book *we use technology as a force of good* for you to develop your mind and build a community. This book is for all who want to embody and support universal values of *responsibility* and *agency*. It will support you to go from being a *user* to a *creator* of technology for good.
 
 This book aims to develop qualities of *responsibility* (self-awareness, self-mastery) and *agency* (to care for others and act on it) that are in you, but don't get a chance to show. *Responsibility* to take care of your learning and to help you 'see' maths through visualizations for better understanding and to develop *agency* to make projects of this so others can learn from you.
 
 **Responsibility**
 
-This book hopes to support you, the children, who currently have little say in your learning to take responsibility of your learning through yourself **working on something visual** and creating something to **demonstrate your mastery** and for having something to share with **others to support others learning**.
+This book hopes to support you to take responsibility for your own learning, even if you have had little say in it so far, by **working on something visual** and creating something to **demonstrate your mastery** and for having something to share with **others to support others learning**.
 
-We will be generalizing our projects using programming. This is because the best use of a computer in education is to help you simulate your thoughts. It will **help you see how you think and** correct your own thought process. For parents, teachers and educators the book provides support beyond access to computers and to move **from mediocracy to excellence**.
+We will be generalizing our projects using programming. This is because the best use of a computer in education is to help you simulate your thoughts. It will **help you see how you think and** correct your own thought process.
+
+::: {.callout-note}
+## Note to adults
+*Note to adults: For parents, teachers and educators the book provides support beyond access to computers and to move **from mediocrity to excellence**.*
+:::
 
 This book supports moving you from learning through rote - memorization and practice to rigor - understanding and practice. It also supports moving from simple calculations in maths to critical thinking, problem-solving.
 
@@ -41,13 +53,16 @@ a)  **What do we care about? We care about fairness.**
 
 Good Education should be available for all. This book uses software and public domain modules that allow anyone with access to computers or a phone to use, study, and learn. We encourage that you not only create projects for your learning, but also support others learn by putting them up online. This will inspire others and they will also modify them and create more projects while referencing you for their creations.
 
-There are two ways you can share projects on Snap. You can use ***share*** so your friends will be able to find your projects, you can also ***publish*** so anyone can see your projects. *Share* all your projects with your friends to create a community of learning. *Publish* your best projects for others to learn from. Avoid including any personal information like your birthday or e-mail address when you make projects online as everyone will know it.
+Share your projects with your friends to create a community of learning, and share your best projects with everyone for others to learn from. Avoid including any personal information like your birthday or e-mail address in the projects you share, as everyone will know it.
 
-You also care for your parents. Your parents have some concern about your future - your performance in school and if they are preparing you for challenges in life. You can shift from addressing one or the other to addressing both **improving performance at school and learning problem solving.**
+If you are at school, you also care for your parents, and they have some concern about your future - your performance in school and if they are preparing you for challenges in life. You can shift from addressing one or the other to addressing both **improving performance at school and learning problem solving.**
 
 Your teachers know that project-based learning deepens understanding and retention (longer memory). But, they have a concern that if you create projects it will take too long and they will not cover syllabus. If you have a caring teacher work with them and the modules we have provided for you to create unique projects quickly. When your retention improves your teachers will not need to repeat the same topic year after year in school and together you can shift from **rote learning** to **project based learning**.
 
-*A note for adults: We pride ourselves that our children can move from dependence to independence. However, if we pause and notice we can see that our society lives in a mindset of scarcity and isolation. Poverty is not a root cause but a social defect in a world of abundance (e.g. we currently have food to feed twice the population of the world and yet people go hungry). Our goal then is to support children to shift from **dependence to not only independence, but also into interdependence.***
+::: {.callout-note}
+## Note to adults
+*Note to adults: We pride ourselves that our children can move from dependence to independence. However, if we pause and notice we can see that our society lives in a mindset of scarcity and isolation. Poverty is not a root cause but a social defect in a world of abundance (e.g. we currently have food to feed twice the population of the world and yet people go hungry). Our goal then is to support children to shift from **dependence to not only independence, but also into interdependence.***
+:::
 
 *We hope this book will help create an online community of learners where we can **interrupt ISMs of racism, casteism, elitism and learn together as one family**.*
 

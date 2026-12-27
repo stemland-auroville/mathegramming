@@ -4,6 +4,7 @@ project:
     - "*.qmd"
   resources:
     - images/logo/mathegramming-logo-long.svg
+    - images/logo/mathegramming-app-icon.svg
 
 book:
   title: "Mathegramming"
@@ -15,6 +16,7 @@ book:
           url: "https://c3streamland.com"
   chapters:
     - index.qmd
+    - acknowledgements.qmd
     - part: "Getting started"
       chapters:
         - chapters/what-when-why-how.qmd
