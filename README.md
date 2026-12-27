@@ -66,8 +66,7 @@ The site address is <https://stemland-auroville.github.io/mathegramming/>, unles
 |---|---|
 | `_quarto.yml` | Book title, author and chapter order |
 | `index.qmd` | Dedication and preface |
-| `acknowledgements.qmd` | Acknowledgements |
-| `chapters/` | One file per chapter, plus the project index and glossary |
+| `chapters/` | One file per chapter, plus the acknowledgements, project index, glossary and references |
 | `images/` | Figures, in one folder per chapter |
 | `scripts/` | The Snap! script behind each picture, in one folder per chapter |
 | `library/` | The latest Snap! numbers library (`numbers.xml`) and its guide (`numbers.docx`), now v40 |

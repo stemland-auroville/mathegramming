@@ -18,7 +18,7 @@ book:
           url: "https://c3streamland.com"
   chapters:
     - index.qmd
-    - acknowledgements.qmd
+    - chapters/acknowledgements.qmd
     - part: "Getting started"
       chapters:
         - chapters/what-when-why-how.qmd
@@ -43,7 +43,7 @@ book:
         - chapters/surds.qmd
     - chapters/project-index.qmd
     - chapters/glossary.qmd
-    - references.qmd
+    - chapters/references.qmd
 
 bibliography: references.bib
 
