@@ -1,7 +1,7 @@
 # Divisibility, LCM and GCD
 
 ```{=html}
-<style>.blue{color:#1978DC} .orange{color:#EB8200} .green{color:#1E961E} .purple{color:#6E3CBE} .black{color:#000;font-weight:700}</style>
+<style>.blue{color:#1978DC} .orange{color:#EB8200} .green{color:#1E961E} .purple{color:#6E3CBE} .amber{color:#AC8925} .grey{color:#616161} .black{color:#000;font-weight:700}</style>
 ```
 
 ## Divisibility Rules
@@ -271,7 +271,7 @@ We can see here that in the right side we have done the same calculation and the
 
 Hence, the Big X and small x shifts to the factorization part with smaller numbers.
 
-You can play with the block draw fraction in Snap! to visualize these. First type the sum, such as [5/12]{.orange} + [7/18]{.blue}. Then split the pieces of each fraction till they are the same size, by typing 3/3 x [5/12]{.orange} and 2/2 x [7/18]{.blue}. When the denominator is the same you can add the pieces: [15/36]{.orange} + [14/36]{.blue}. Change the numbers in the script to try your own fractions.
+You can play with the block draw fraction in Snap! to visualize these. First type the sum, such as [5/12]{.amber} + [7/18]{.grey}. Then split the pieces of each fraction till they are the same size, by typing 3/3 x [5/12]{.orange} and 2/2 x [7/18]{.orange}. When the denominator is the same you can add the pieces: [15/36]{.grey} + [14/36]{.grey}. Change the numbers in the script to try your own fractions.
 
 ![](../images/divisibility-lcm-gcd/code-add-unlike-fractions-circles-steps.png){width="78%"}
 
