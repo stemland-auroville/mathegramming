@@ -53,76 +53,55 @@ The blocks in the app are such modules. You can use a block without knowing how 
 
 ## Making games
 
-A script that draws a picture shows something. A game *asks* something, and waits for the player. Let's turn the visual proof from the last chapter into a game, one small step at a time.
+A script that draws a picture shows something. In a game the player *does* something. Let's turn the visual proof from the first chapter into a game, in three small steps. Click on the picture of a script to open it in the app.
 
-### Step 1: The question
+### Step 1: Play with the proof
 
-The block show Yuktibhasha proof draws the whole proof when its step is auto. For a game we do not want to give away the answer, so we stop it early. Step 1 only draws the three squares [$a^2$]{.blue}, [$b^2$]{.green} and [$c^2$]{.olive}.
+One block draws the whole proof:
 
-![](../images/snap-and-modules/code-game-question.png){width="78%"}
+[![](../images/what-when-why-how/code-visual-proof-baudhayana-pythagoras.png){width="77%" fig-alt="show Yuktibhasha proof with a = 11 and b = 8"}](https://mathegramming.web.app/try/what-when-why-how/visual-proof-baudhayana-pythagoras)
 
-![](../images/snap-and-modules/game-question.png){width="55%"}
+![](../images/what-when-why-how/visual-proof-baudhayana-pythagoras.mp4){width="70%"}
 
-The two numbers in at say where the proof stands on the stage: its bottom left corner is at x = -200 and y = -150. We will need them later.
+Use different values of a and b. What happens to the figures when a < b, when a = b and when a > b? What always stays true?
 
-### Step 2: Ask for the third side
+### Step 2: Move the triangles
 
-If a = 3 and b = 4, what is c? A game with only one question is soon boring. So we use **variables** in place of the numbers 3 and 4. A variable is a name for a value that can change.
+Now do the proof with your own hands. Step 2 of the proof puts [$a^2$]{.blue} and [$b^2$]{.green} side by side and marks the two triangles to cut out. Look at the rectangle on the right: its sides are [a]{.blue} and [b]{.green}, and its diagonal is [c]{.olive}. Each triangle is half of this rectangle.
 
-The block Baudhayana triple gives three whole numbers with $a^2 + b^2 = c^2$, new ones each time (how to find them is in the chapter on squares). We put them in the variables a, b and c, and use a and b as the inputs of the proof. The block ask until answer is repeats the question until the answer is c.
+[![](../images/snap-and-modules/code-game-move-triangles.png){width="78%" fig-alt="Script to move the two triangles of the proof"}](https://mathegramming.web.app/try/snap-and-modules/game-move-triangles)
 
-![](../images/snap-and-modules/code-game-third-side.png){width="78%"}
+![](../images/snap-and-modules/game-move-triangles.png){width="55%"}
 
-![](../images/snap-and-modules/game-third-side.png){width="55%"}
+The block triangle shape makes a right triangle, and pick up and place lets you move it: click on it to pick it up, click again to put it down. You hold it at its right angle. Can you move both triangles to make the tilted square [$c^2$]{.olive}?
 
-Play it a few times. Do you need to calculate each time, or do you start to recognise the triples?
+In the proof [c]{.olive} is always 120 steps long on the stage, so one unit is 120 ÷ [c]{.olive} steps. Here it is 120 ÷ 5 = 24.
 
-### Step 3: Move a triangle
+### Step 3: Check the places
 
-Now the player should do the proof with their own hands. Step 2 of the proof puts [$a^2$]{.blue} and [$b^2$]{.green} side by side and marks the two triangles to cut out.
+How does the computer know if the triangles are in the right place? Look at the right angle of each triangle. From the bottom left corner of the proof, at x = -200 and y = -150, it belongs here:
 
-The block triangle shape makes a right triangle, and pick up and place lets the player move it: click on it to pick it up, click again to put it down. You hold the triangle at its right angle.
+| | to the right | up |
+|:--|:--|:--|
+| First triangle | [a]{.blue} × unit | [b]{.green} × unit |
+| Second triangle | [a]{.blue} × unit | [a]{.blue} × unit |
 
-![](../images/snap-and-modules/code-game-one-triangle.png){width="78%"}
-
-![](../images/snap-and-modules/game-one-triangle.png){width="55%"}
-
-In the proof $c^2$ is always 120 steps wide on the stage. So one unit is 120 ÷ c steps, which is 120 ÷ 5 = 24 for this triangle. Why do we need the unit? Try the script with unit 20.
-
-### Step 4: Does it fit?
-
-The computer has to know where the triangle belongs. Look at the right angle of the triangle. It starts at the bottom left corner of the proof. It has to move [a units]{.blue} to the right and [b units]{.green} up. This gives the place:
-
-x = -200 + [a]{.blue} × unit
-
-y = -150 + [b]{.green} × unit
-
-If the player puts the triangle less than 10 steps away from this place we accept it. Otherwise they try again. We need the same thing for the second triangle. If a part of your code repeats, make it a block of your own. Here is the block fit:
+We need the same check two times, so we make our own block, fit. It lets the player try again until the triangle is less than 10 steps away from its place:
 
 ![](../images/snap-and-modules/code-fit-block.png){width="53%"}
 
-It has three inputs: the shape, and the x and y of the place where it belongs. Now it does not matter which triangle it is, or what a and b are.
+Here is the whole game. The block Baudhāyana triples gives the first 10 triples (how to find them is in the chapter on squares). We pick one of them at random, so the triangles change each time you play. At the end, step 4 of the proof draws the square [$c^2$]{.olive} around what the player has made.
 
-### The whole game
+[![](../images/snap-and-modules/code-triangle-game.png){width="78%" fig-alt="Script of the whole triangle game"}](https://mathegramming.web.app/try/snap-and-modules/triangle-game)
 
-The second triangle has its right angle at the bottom right corner of the proof. Its base goes to the left, so we write the base as 0 - a. Can you explain where it has to go, by looking at the script?
-
-At the end, step 4 of the proof draws the square [$c^2$]{.olive} around what the player has made.
-
-![](../images/snap-and-modules/code-game-whole.png){width="78%"}
-
-![](../images/snap-and-modules/game-played.mp4){width="70%"}
+![](../images/snap-and-modules/triangle-game.mp4){width="70%"}
 
 ### Make it your own
-
-- Give c and ask for a or b. What do you need to change?
-
-- The variable result has two items: if the answer was right, and the number of tries. Use it to give points.
 
 - Make it harder: how close should the triangle be?
 
 - Turn the triangle before the player gets it. While you move it, the key r turns it one way and l the other. What else does fit have to check now?
 
-- Many blocks in this book have a step, so you can stop them at the question. Choose one, and make a game for a friend.
+- Many blocks in this book have a step, so you can stop them before the answer. Choose one, and make a game for a friend.
 
 Knowing maths should help you predict rather than guess: you did not try out where the triangle goes, you worked it out from a and b.

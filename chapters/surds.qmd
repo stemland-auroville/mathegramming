@@ -6,7 +6,7 @@
 
 ## What is *bujha, koti, karna*?
 
-We saw Baudhayana -800 C.E. worked on sulba sutras. One of the things he presented is the Baudhayana-Pythagorean theorem which allows for finding the *diagonal* of a rectangle ([*karna* say *c*]{.violet}) as the square root of the sum of the squares of the two sides (*bhuja* or *base say b* and *koti* or *height* say *a*). We can also look at it as a triangle with sides *bhuja* and *koti* and *karna* is the *hypotenuse*.
+We saw Baudhāyana -800 C.E. worked on sulba sutras. One of the things he presented is the Baudhāyana-Pythagorean theorem which allows for finding the *diagonal* of a rectangle ([*karna* say *c*]{.violet}) as the square root of the sum of the squares of the two sides (*bhuja* or *base say b* and *koti* or *height* say *a*). We can also look at it as a triangle with sides *bhuja* and *koti* and *karna* is the *hypotenuse*.
 
 ![](../images/surds/code-karna-of-rectangle-formula.png){width="78%"}
 
@@ -38,7 +38,7 @@ The story of square root of a number is - *what is the **side** of a square whos
 
 ## Looking at $\sqrt{2}$ 
 
-Baudhayana stated that if a *square is constructed with the diagonal* of a square then the area of this new square would be twice the area of the original square. This is shown in the next figure:
+Baudhāyana stated that if a *square is constructed with the diagonal* of a square then the area of this new square would be twice the area of the original square. This is shown in the next figure:
 
 ![](../images/surds/code-right-triangle-1-1-root2.png){width="78%"}
 
@@ -72,7 +72,7 @@ In India it was stated that these lengths could be drawn accurately e.g. as a di
 
 The measurement would always be approximate e.g. see attempting to get a square of area 2 with decimal numbers. In this case with 1 decimal place I got 1.4. This will give a square of area 1.96 which has a small part or *ansha* that is left from reaching 2.
 
-Baudhayana himself gave an accuracy of $\sqrt{2}$ using fractions as:
+Baudhāyana himself gave an accuracy of $\sqrt{2}$ using fractions as:
 
 $$\sqrt{2} = 1 + \frac{1}{3} + \frac{1}{3 \times 4} - \frac{1}{3 \times 4 \times 34} \approx \frac{577}{408} = 1.4142156$$
 
