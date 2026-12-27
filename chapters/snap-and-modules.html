@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>2&nbsp; Snap! and modules – Mathegramming</title>
+<title>2&nbsp; The Mathegramming App – Mathegramming</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -89,7 +118,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/what-when-why-how.html">Getting started</a></li><li class="breadcrumb-item"><a href="../chapters/snap-and-modules.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Snap! and modules</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/what-when-why-how.html">Getting started</a></li><li class="breadcrumb-item"><a href="../chapters/snap-and-modules.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">The Mathegramming App</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -120,6 +149,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Preface</span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../acknowledgements.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Acknowledgements</span></a>
+  </div>
+</li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
@@ -135,7 +170,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/snap-and-modules.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Snap! and modules</span></span></a>
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">The Mathegramming App</span></span></a>
   </div>
 </li>
       </ul>
@@ -260,17 +295,26 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#visual-programming-environment-snap-from-berkeley." id="toc-visual-programming-environment-snap-from-berkeley." class="nav-link active" data-scroll-target="#visual-programming-environment-snap-from-berkeley."><span class="header-section-number">2.1</span> Visual programming environment – Snap! from Berkeley.</a></li>
-  <li><a href="#using-modules-and-libraries-to-make-projects" id="toc-using-modules-and-libraries-to-make-projects" class="nav-link" data-scroll-target="#using-modules-and-libraries-to-make-projects"><span class="header-section-number">2.2</span> Using modules and libraries to make projects</a></li>
+  <li><a href="#a-book-to-play-with" id="toc-a-book-to-play-with" class="nav-link active" data-scroll-target="#a-book-to-play-with"><span class="header-section-number">2.1</span> A book to play with</a></li>
+  <li><a href="#using-each-others-work" id="toc-using-each-others-work" class="nav-link" data-scroll-target="#using-each-others-work"><span class="header-section-number">2.2</span> Using each other’s work</a></li>
+  <li><a href="#making-games" id="toc-making-games" class="nav-link" data-scroll-target="#making-games"><span class="header-section-number">2.3</span> Making games</a>
+  <ul class="collapse">
+  <li><a href="#step-1-the-question" id="toc-step-1-the-question" class="nav-link" data-scroll-target="#step-1-the-question"><span class="header-section-number">2.3.1</span> Step 1: The question</a></li>
+  <li><a href="#step-2-ask-for-the-third-side" id="toc-step-2-ask-for-the-third-side" class="nav-link" data-scroll-target="#step-2-ask-for-the-third-side"><span class="header-section-number">2.3.2</span> Step 2: Ask for the third side</a></li>
+  <li><a href="#step-3-move-a-triangle" id="toc-step-3-move-a-triangle" class="nav-link" data-scroll-target="#step-3-move-a-triangle"><span class="header-section-number">2.3.3</span> Step 3: Move a triangle</a></li>
+  <li><a href="#step-4-does-it-fit" id="toc-step-4-does-it-fit" class="nav-link" data-scroll-target="#step-4-does-it-fit"><span class="header-section-number">2.3.4</span> Step 4: Does it fit?</a></li>
+  <li><a href="#the-whole-game" id="toc-the-whole-game" class="nav-link" data-scroll-target="#the-whole-game"><span class="header-section-number">2.3.5</span> The whole game</a></li>
+  <li><a href="#make-it-your-own" id="toc-make-it-your-own" class="nav-link" data-scroll-target="#make-it-your-own"><span class="header-section-number">2.3.6</span> Make it your own</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/what-when-why-how.html">Getting started</a></li><li class="breadcrumb-item"><a href="../chapters/snap-and-modules.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Snap! and modules</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/what-when-why-how.html">Getting started</a></li><li class="breadcrumb-item"><a href="../chapters/snap-and-modules.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">The Mathegramming App</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Snap! and modules</span></h1>
+<h1 class="title"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">The Mathegramming App</span></h1>
 </div>
 
 
@@ -287,56 +331,127 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="visual-programming-environment-snap-from-berkeley." class="level2" data-number="2.1">
-<h2 data-number="2.1" class="anchored" data-anchor-id="visual-programming-environment-snap-from-berkeley."><span class="header-section-number">2.1</span> Visual programming environment – Snap! from Berkeley.</h2>
-<p>A visual programming language + visual environment is easy to learn (called a <strong>low floor</strong>) and you may have used Scratch. Most schools in India introduce Scratch by the 6th Grade as part of their curriculum as per NEP 2020. You may have created a story with characters (sprites) on a background (like a stage) or an interactive game. In this book, we will explore a visual programming environment called <strong>Snap</strong> to tap into dealing with the complexity needed for a <strong>high ceiling</strong>. <span><a href="https://snap.berkeley.edu/">Open in Snap!</a></span></p>
-<p>Snap can also run directly from the <a href="https://snap.berkeley.edu/">website</a> without any installation and you can save your data on the cloud with a login or download it on your computer. <span><a href="https://snap4arduino.rocks/">Open the link</a></span></p>
-<p>If you do not have access to internet you can still use Snap offline on a desktop with a one time <a href="https://snap4arduino.rocks/">download</a></p>
-<p>Following the link you can select the appropriate version for your desktop. Even when you use it offline, you can sign up and create an account. You can save your projects in the system (and if and when you have internet) log in and save to the cloud.</p>
-<p><img src="../images/snap-and-modules/snap-costumes-window-objects.png" class="img-fluid" style="width:80.0%"></p>
-<p>Using Snap</p>
-<p>We are using Snap instead of Scratch as it has:</p>
-<ul>
-<li><p>User friendly interface. For those familiar to Scratch it includes most of the blocks from Scratch and adds many convenient ones like for loops with variables.</p></li>
-<li><p>It has full-fledged functions that can return values and even lists rather than working with global variables.</p></li>
-<li><p>New functions (blocks) can be organized neatly based on their functionality e.g.&nbsp;pen, movement, etc. The code of these functions is within the function so it does not clutter the place you are working.</p></li>
-<li><p>You can create objects and even pass objects to functions.</p></li>
-<li><p>You can change the canvas size and create more space to work on stage.</p></li>
-<li><p>It is easier to debug your programs and you can pause, restart as well as change your programs as you run them.</p></li>
-</ul>
-<p>It can be used for advanced programming applications easier.</p>
-<p>If you haven’t used Scratch, don’t worry you can directly start with Snap which is just as easy to learn, by following the challenges we have provided to learn it with a few challenges from our website. <span><a href="https://www.auraauro.com/learn-snap/">Open the link</a></span></p>
-<p>Scan to <a href="https://www.auraauro.com/learn-snap/">learn-snap</a></p>
-<p><img src="../images/snap-and-modules/snap-screen-costumes-tab.png" class="img-fluid" style="width:81.0%"></p>
-<p>Snap differs slightly from the view of scratch. It has all the different themes of blocks in the top left corner. The file icon which is left to the cloud has a dropdown with many features. You can choose different costumes and sprites from the "Costumes" dropdown. There are many inbuilt libraries (with additional functions) available in snap, that makes it easier to work compared from scratch.</p>
-<p>When you select the “Costumes”, a new sub window will appear full of costumes. You can scroll and select the costume you want and import it.</p>
-<p><img src="../images/snap-and-modules/snap-file-menu-costumes.png" class="img-fluid" style="width:42.0%"> <img src="../images/snap-and-modules/snap-import-costume-window.png" class="img-fluid" style="width:38.0%"></p>
-<p>The inbuilt libraries are above dropdown called “Libraries”, you'll find a list of modules that you can import to explore what they do. Once you import a module, the new blocks will appear under the corresponding categories like <strong>Looks</strong>, <strong>Motion</strong>, <strong>Pen</strong>. This helps you use the new features in your project. Follow the demonstration below:</p>
-<p><img src="../images/snap-and-modules/snap-file-menu-libraries.png" class="img-fluid" style="width:42.0%"> <img src="../images/snap-and-modules/snap-import-library-embroidery.png" class="img-fluid" style="width:51.0%"></p>
-<p>When you select a module, you can view the blocks and the category it belongs to. In the "Embroidery" module, there are motion blocks that allow you to draw arcs, and it introduces a new theme called "Embroidery," featuring some embroidery designs. Let's explore what happens when we import this:</p>
-<p><img src="../images/snap-and-modules/snap-arc-blocks-in-motion.png" class="img-fluid" style="width:40.0%"> <img src="../images/snap-and-modules/snap-embroidery-blocks-palette.png" class="img-fluid" style="width:32.0%"></p>
-<p>As you see the motion blocks are added in the ‘motion’ category. As for the new theme, it can be found below the “Pen”. The fun is to figure out how these imported blocks work. When you do, you have a satisfying result in the output screen. Let’s see how the arc and embroidery work:</p>
-<p><img src="../images/snap-and-modules/embroidery-circles-zigzag.png" class="img-fluid" style="width:44.0%"></p>
+<style>
+.blue{color:#1580EF} .green{color:#22AA22} .olive{color:#8A8A10}
+/* The app's logo in front of the title. */
+#title-block-header h1.title::before {
+  content: ""; background: url("../images/logo/mathegramming-app-icon.svg") center / contain no-repeat;
+  display: inline-block; width: 1.9em; height: 1.9em; margin-right: .35em; vertical-align: middle;
+}
+</style>
+<section id="a-book-to-play-with" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="a-book-to-play-with"><span class="header-section-number">2.1</span> A book to play with</h2>
+<p>A visual programming language + visual environment is easy to learn (called a <strong>low floor</strong>) and you may have used Scratch and Snap!. Most schools in India introduce Scratch by the 6th Grade as part of their curriculum as per NEP 2020. You may have created a story with characters (sprites) on a background (like a stage) or an interactive game. In this book we need more, to deal with the complexity needed for a <strong>high ceiling</strong>.</p>
+<p>This book comes with its own app, the <a href="https://mathegramming.web.app/">Mathegramming App</a>. It is built on Snap!, a visual programming language from Berkeley. Just like Snap!, the Mathegramming App is open source and free for anyone to use and even modify, as long as they acknowledge the source and their products also stay open source (GNU AGPL license). On a computer you can run it directly from the website, <a href="https://mathegramming.web.app/">mathegramming.web.app</a>. On a phone you can install its phone-friendly app version. The phone can also use the website, but it is less convenient. The blocks used in this book are already inside it.</p>
+<p>The pictures of scripts in this book are not only for reading. Each one is a script that you can open in the app, run and change:</p>
+<ol type="1">
+<li>Open the script in the app.</li>
+<li>Click on the script to run it. The picture appears on the stage.</li>
+<li>Guess what will happen if you change a number. Change it and run the script again to check.</li>
+<li>Add your own blocks to make it your project.</li>
+<li>Save it. Only what you made is saved, so your file is small and easy to share with a friend.</li>
+</ol>
+<p><img src="../images/snap-and-modules/app-yuktibhasha-proof.png" class="img-fluid" style="width:100.0%"></p>
+<p>In this picture the blocks are on the left, the script is in the middle and the stage is on the right. The script is only one block, and it draws the Yuktibhasha proof from the last chapter. What would you change to make <span class="blue"><span class="math inline">\(a^2\)</span></span> and <span class="green"><span class="math inline">\(b^2\)</span></span> the same size? Guess first, then try it.</p>
+<p>The blocks made for this book are in five groups:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Group</th>
+<th style="text-align: left;">What you can do with it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Numbers</strong></td>
+<td style="text-align: left;">show numbers with blocks, draw number grids, use integers, write maths</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Fractions</strong></td>
+<td style="text-align: left;">draw, compare and simplify fractions</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Factors</strong></td>
+<td style="text-align: left;">show factors, divisibility, common multiples, HCF and LCM</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Decimals and percent</strong></td>
+<td style="text-align: left;">show decimals on a scale or graph paper, fill a bar with percentages</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Graphs and surds</strong></td>
+<td style="text-align: left;">plot graphs, use drawing tools, show a visual proof</td>
+</tr>
+</tbody>
+</table>
+<p>Click on a group to see its blocks. To know more about a block, drag it next to your script, right-click it and choose “Help”.</p>
+<p>If you have not used Scratch or Snap! before, start with the challenges on our website: <a href="https://www.auraauro.com/learn-snap/">learn-snap</a>.</p>
 </section>
-<section id="using-modules-and-libraries-to-make-projects" class="level2" data-number="2.2">
-<h2 data-number="2.2" class="anchored" data-anchor-id="using-modules-and-libraries-to-make-projects"><span class="header-section-number">2.2</span> Using modules and libraries to make projects</h2>
+<section id="using-each-others-work" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="using-each-others-work"><span class="header-section-number">2.2</span> Using each other’s work</h2>
 <p>In the real-world progress is made through collaboration, through learning about and using each other’s work. This rarely happens at school as it focuses more on being independent rather than be interdependent. In fact, collaboration is likely to be termed “cheating”.</p>
 <p>As it can take a time to make projects from scratch - one of the ways of speeding up is to find a similar project and modify the project of a friend (while giving due credit to him/her). Another is having a library of modules (blocks/functions/procedures) that have some features within them allow you to work at a higher level and progress quickly.</p>
-<p>In this book we share modules that will support you create visualization projects and an opportunity to learn these concepts in depth. This can save time you can make projects even when you have less time e.g.&nbsp;when schools are on. When you have more time you can explore the code of the modules themselves and get an idea of more structured thinking and develop modules of your own.</p>
-<p>Let’s see an example of how modules are used.</p>
-<p>This code below draws a square of side 60. You start horizontal (90°) go to a specific location and move 60 steps 4 times rotating by 360°/4=90° each time.</p>
-<p><img src="../images/snap-and-modules/code-square-side-60.png" class="img-fluid" style="width:44.0%"> <img src="../images/snap-and-modules/square-side-60.png" class="img-fluid" style="width:21.0%"></p>
-<p>To draw a pentagon of a side=60 you can similarly move 5 times rotate by 360°/5=72°. Similarly to draw any regular polygon (many sides) of different numbers of sides. We can use similar code and change the amount of turn, and the number of repeats as we can see below.</p>
-<p><img src="../images/snap-and-modules/code-polygons-4-to-9-sides-repeated.png" class="img-fluid" style="width:73.0%"><img src="../images/snap-and-modules/polygons-4-to-9-sides.png" class="img-fluid" style="width:24.0%"></p>
-<p>To draw six shapes at one go you can link all the code together. This becomes a rather big code instead we can use a module to generalize the code and capture the important aspects you want to change as inputs.</p>
-<p>See below the use of a module called “regular_polygon” which allows you to change the number of sides, length, start direction and starting x and starting y value. Now the code reduces to about 6 lines of module calls.</p>
-<p><img src="../images/snap-and-modules/code-polygons-with-own-block.png" class="img-fluid" style="width:67.0%"><img src="../images/snap-and-modules/polygons-4-to-9-sides-with-own-block.png" class="img-fluid" style="width:29.0%"></p>
-<p>Functions can be made in any of the sections depending on their role. This function will for example be in the “pen” sprite as we are drawing with it. Functions can be studied and even modified in your leisure. But, you can get started by using functions to make projects. For this you need to understand what inputs need to be given. In the above code, sides needs number of sides, length is the length of each side, direction is the starting direction (90 implies the base is horizontal), start_x and start_y indicate the point to start drawing the shape as start_x and start_y (not the center of the shape).</p>
-<p>Can you use this module to say make shapes one inside the other. Remember if you keep the side the same the perimeter is growing by number of sides and the size will increase. Go ahead and play with it. You can always guess the size and starting point, in time you will learn enough maths so as not to have to guess. Knowing maths should help you do the same thing differently and be able to predict rather than guess your answer.</p>
-<p>We will provide modules for each of the sections that you can load as a starting point to work on a project.</p>
-<p>If you see that you are repeating your code or a pattern in your code is repeating many times you are encouraged to make such functions for that part of the code. At the end of each section some inputs are given on how you can understand the functions you used and make some of your own.</p>
+<p>The blocks in the app are such modules. You can use a block without knowing how it works inside. When you have more time you can open it, see how it is made, and make blocks of your own.</p>
+</section>
+<section id="making-games" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="making-games"><span class="header-section-number">2.3</span> Making games</h2>
+<p>A script that draws a picture shows something. A game <em>asks</em> something, and waits for the player. Let’s turn the visual proof from the last chapter into a game, one small step at a time.</p>
+<section id="step-1-the-question" class="level3" data-number="2.3.1">
+<h3 data-number="2.3.1" class="anchored" data-anchor-id="step-1-the-question"><span class="header-section-number">2.3.1</span> Step 1: The question</h3>
+<p>The block show Yuktibhasha proof draws the whole proof when its step is auto. For a game we do not want to give away the answer, so we stop it early. Step 1 only draws the three squares <span class="blue"><span class="math inline">\(a^2\)</span></span>, <span class="green"><span class="math inline">\(b^2\)</span></span> and <span class="olive"><span class="math inline">\(c^2\)</span></span>.</p>
+<p><img src="../images/snap-and-modules/code-game-question.png" class="img-fluid" style="width:78.0%"></p>
+<p><img src="../images/snap-and-modules/game-question.png" class="img-fluid" style="width:55.0%"></p>
+<p>The two numbers in at say where the proof stands on the stage: its bottom left corner is at x = -200 and y = -150. We will need them later.</p>
+</section>
+<section id="step-2-ask-for-the-third-side" class="level3" data-number="2.3.2">
+<h3 data-number="2.3.2" class="anchored" data-anchor-id="step-2-ask-for-the-third-side"><span class="header-section-number">2.3.2</span> Step 2: Ask for the third side</h3>
+<p>If a = 3 and b = 4, what is c? A game with only one question is soon boring. So we use <strong>variables</strong> in place of the numbers 3 and 4. A variable is a name for a value that can change.</p>
+<p>The block Baudhayana triple gives three whole numbers with <span class="math inline">\(a^2 + b^2 = c^2\)</span>, new ones each time (how to find them is in the chapter on squares). We put them in the variables a, b and c, and use a and b as the inputs of the proof. The block ask until answer is repeats the question until the answer is c.</p>
+<p><img src="../images/snap-and-modules/code-game-third-side.png" class="img-fluid" style="width:78.0%"></p>
+<p><img src="../images/snap-and-modules/game-third-side.png" class="img-fluid" style="width:55.0%"></p>
+<p>Play it a few times. Do you need to calculate each time, or do you start to recognise the triples?</p>
+</section>
+<section id="step-3-move-a-triangle" class="level3" data-number="2.3.3">
+<h3 data-number="2.3.3" class="anchored" data-anchor-id="step-3-move-a-triangle"><span class="header-section-number">2.3.3</span> Step 3: Move a triangle</h3>
+<p>Now the player should do the proof with their own hands. Step 2 of the proof puts <span class="blue"><span class="math inline">\(a^2\)</span></span> and <span class="green"><span class="math inline">\(b^2\)</span></span> side by side and marks the two triangles to cut out.</p>
+<p>The block triangle shape makes a right triangle, and pick up and place lets the player move it: click on it to pick it up, click again to put it down. You hold the triangle at its right angle.</p>
+<p><img src="../images/snap-and-modules/code-game-one-triangle.png" class="img-fluid" style="width:78.0%"></p>
+<p><img src="../images/snap-and-modules/game-one-triangle.png" class="img-fluid" style="width:55.0%"></p>
+<p>In the proof <span class="math inline">\(c^2\)</span> is always 120 steps wide on the stage. So one unit is 120 ÷ c steps, which is 120 ÷ 5 = 24 for this triangle. Why do we need the unit? Try the script with unit 20.</p>
+</section>
+<section id="step-4-does-it-fit" class="level3" data-number="2.3.4">
+<h3 data-number="2.3.4" class="anchored" data-anchor-id="step-4-does-it-fit"><span class="header-section-number">2.3.4</span> Step 4: Does it fit?</h3>
+<p>The computer has to know where the triangle belongs. Look at the right angle of the triangle. It starts at the bottom left corner of the proof. It has to move <span class="blue">a units</span> to the right and <span class="green">b units</span> up. This gives the place:</p>
+<p>x = -200 + <span class="blue">a</span> × unit</p>
+<p>y = -150 + <span class="green">b</span> × unit</p>
+<p>If the player puts the triangle less than 10 steps away from this place we accept it. Otherwise they try again. We need the same thing for the second triangle. If a part of your code repeats, make it a block of your own. Here is the block fit:</p>
+<p><img src="../images/snap-and-modules/code-fit-block.png" class="img-fluid" style="width:53.0%"></p>
+<p>It has three inputs: the shape, and the x and y of the place where it belongs. Now it does not matter which triangle it is, or what a and b are.</p>
+</section>
+<section id="the-whole-game" class="level3" data-number="2.3.5">
+<h3 data-number="2.3.5" class="anchored" data-anchor-id="the-whole-game"><span class="header-section-number">2.3.5</span> The whole game</h3>
+<p>The second triangle has its right angle at the bottom right corner of the proof. Its base goes to the left, so we write the base as 0 - a. Can you explain where it has to go, by looking at the script?</p>
+<p>At the end, step 4 of the proof draws the square <span class="olive"><span class="math inline">\(c^2\)</span></span> around what the player has made.</p>
+<p><img src="../images/snap-and-modules/code-game-whole.png" class="img-fluid" style="width:78.0%"></p>
+<p><video src="../images/snap-and-modules/game-played.mp4" class="img-fluid" style="width:70.0%" controls=""><a href="../images/snap-and-modules/game-played.mp4">Video</a></video></p>
+</section>
+<section id="make-it-your-own" class="level3" data-number="2.3.6">
+<h3 data-number="2.3.6" class="anchored" data-anchor-id="make-it-your-own"><span class="header-section-number">2.3.6</span> Make it your own</h3>
+<ul>
+<li><p>Give c and ask for a or b. What do you need to change?</p></li>
+<li><p>The variable result has two items: if the answer was right, and the number of tries. Use it to give points.</p></li>
+<li><p>Make it harder: how close should the triangle be?</p></li>
+<li><p>Turn the triangle before the player gets it. While you move it, the key r turns it one way and l the other. What else does fit have to check now?</p></li>
+<li><p>Many blocks in this book have a step, so you can stop them at the question. Choose one, and make a game for a friend.</p></li>
+</ul>
+<p>Knowing maths should help you predict rather than guess: you did not try out where the triangle goes, you worked it out from a and b.</p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
