@@ -15,15 +15,20 @@
 
 A visual programming language + visual environment is easy to learn (called a **low floor**) and you may have used Scratch and Snap!. Most schools in India introduce Scratch by the 6th Grade as part of their curriculum as per NEP 2020. You may have created a story with characters (sprites) on a background (like a stage) or an interactive game. In this book we need more, to deal with the complexity needed for a **high ceiling**.
 
-This book comes with its own app, the [Mathegramming App](https://mathegramming.web.app/). It is built on Snap!, a visual programming language from Berkeley. Just like Snap!, the Mathegramming App is open source and free for anyone to use and even modify, as long as they acknowledge the source and their products also stay open source (GNU AGPL license). On a computer you can run it directly from the website, [mathegramming.web.app](https://mathegramming.web.app/). On a phone you can install its phone-friendly app version. The phone can also use the website, but it is less convenient. The blocks used in this book are already inside it.
+This book comes with its own app, the [Mathegramming App](https://mathegramming.web.app/). It is built on Snap!, a visual programming language from Berkeley. On a computer you can run it directly from the website. On a phone you can even install the Mathegramming phone-friendly app. The phone can also use the website, but it is less convenient. The blocks used in this book are already built into the app.
 
-The pictures of scripts in this book are not only for reading. Each one is a script that you can open in the app, run and change:
+::: {.callout-note}
+## Note to adults
+*Note to adults: Just like Snap!, the Mathegramming App is open source and free for anyone to use and even modify, as long as they acknowledge the source and their products also stay open source (GNU AGPL license).*
+:::
+
+The pictures of **scripts** in this book are not only for reading/understanding. You can open each script, even a single line, in the app by clicking on it or on the Open button next to it. You can then run it, change it, and even use it to create projects to save and share:
 
 1. Click on the picture of a script, or on Open next to it, to open it in the app.
-2. Click on the script to run it. The picture appears on the stage.
+2. Click on the script to run it. The corresponding picture/visualization appears on the stage area of the app.
 3. Guess what will happen if you change a number. Change it and run the script again to check.
 4. Add your own blocks to make it your project.
-5. Save it. Only what you made is saved, so your file is small and easy to share with a friend.
+5. Save it. Only what you made is saved, so your file has only your own work and is easy to share with a friend.
 
 ![](../images/snap-and-modules/app-yuktibhasha-proof.png){width="100%"}
 
@@ -48,7 +53,7 @@ If you have not used Scratch or Snap! before, start with the challenges on our w
 
 You can also work directly in [Snap!](https://snap.berkeley.edu/) from Berkeley. Download the latest library, [numbers.xml](../library/numbers.xml){download="numbers.xml"}, and its documentation, [numbers.docx](../library/numbers.docx){download="numbers.docx"}. In Snap! choose "Import..." in the file menu and pick numbers.xml.
 
-This is less convenient than the app. You need to load the library again for each new project. When you save, Snap! saves the entire library (about 2 MB) with your project, so your file is bigger and takes longer to save and to open.
+This will be slower and less convenient than the app. You need to load the library again for every new project. When you save, Snap! saves the entire library (about 2 MB) along with your scripts in the project, so your file is bigger and takes longer to save, open and share.
 :::
 
 ## Using each other's work
@@ -65,13 +70,13 @@ A script that draws a picture shows something. In a game the player *does* somet
 
 ### Step 1: Play with the proof
 
-One block draws the whole proof:
+Here is the block that draws the whole proof:
 
 [![](../images/what-when-why-how/code-visual-proof-baudhayana-pythagoras.png){width="77%" fig-alt="show Yuktibhasha proof with a = 11 and b = 8"}](https://mathegramming.web.app/try/what-when-why-how/visual-proof-baudhayana-pythagoras)
 
 ![](../images/what-when-why-how/visual-proof-baudhayana-pythagoras.mp4){width="70%"}
 
-Use different values of a and b. What happens to the figures when a < b, when a = b and when a > b? What always stays true?
+Use different values of a and b. What happens to the figures when a < b, when a = b and when a > b? Does the proof still work?
 
 ### Step 2: Move the triangles
 
@@ -110,6 +115,6 @@ Here is the whole game. The block Baudhāyana triples gives the first 10 triples
 
 - Turn the triangle before the player gets it. While you move it, the key r turns it one way and l the other. What else does fit have to check now?
 
-- Many blocks in this book have a step, so you can stop them before the answer. Choose one, and make a game for a friend.
+- Many blocks in this book have a "step" input, so you can stop them before working through the answer. Choose one, and make a game for yourself and others.
 
 Knowing maths should help you predict rather than guess: you did not try out where the triangle goes, you worked it out from a and b.
