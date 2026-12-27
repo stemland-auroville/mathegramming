@@ -19,7 +19,7 @@ This book comes with its own app, the [Mathegramming App](https://mathegramming.
 
 The pictures of scripts in this book are not only for reading. Each one is a script that you can open in the app, run and change:
 
-1. Open the script in the app.
+1. Click on the picture of a script to open it in the app.
 2. Click on the script to run it. The picture appears on the stage.
 3. Guess what will happen if you change a number. Change it and run the script again to check.
 4. Add your own blocks to make it your project.
@@ -53,7 +53,7 @@ The blocks in the app are such modules. You can use a block without knowing how 
 
 ## Making games
 
-A script that draws a picture shows something. In a game the player *does* something. Let's turn the visual proof from the first chapter into a game, in three small steps. Click on the picture of a script to open it in the app.
+A script that draws a picture shows something. In a game the player *does* something. Let's turn the visual proof from the first chapter into a game, in three small steps.
 
 ### Step 1: Play with the proof
 
@@ -88,7 +88,7 @@ How does the computer know if the triangles are in the right place? Look at the 
 
 We need the same check two times, so we make our own block, fit. It lets the player try again until the triangle is less than 10 steps away from its place:
 
-![](../images/snap-and-modules/code-fit-block.png){width="53%"}
+[![](../images/snap-and-modules/code-fit-block.png){width="53%" fig-alt="The block fit"}](https://mathegramming.web.app/try/snap-and-modules/triangle-game)
 
 Here is the whole game. The block Baudhāyana triples gives the first 10 triples (how to find them is in the chapter on squares). We pick one of them at random, so the triangles change each time you play. At the end, step 4 of the proof draws the square [$c^2$]{.olive} around what the player has made.
 

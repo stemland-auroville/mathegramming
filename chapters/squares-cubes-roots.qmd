@@ -12,7 +12,7 @@ As you know the tables up to 10 you know the squares of all single digit numbers
 
 Take a two-digit number [2]{.blue}[4]{.orange}. This is [two tens]{.blue} and [four ones]{.orange} i.e. [2x10]{.blue}+[4]{.orange}. The area is shown visually below as the area of the square with each side [2x10]{.blue}+[4]{.orange}. The [tens]{.blue} multiply each other to give [100s(4)]{.green}. The [ones]{.orange} multiply each other to give the ones [16]{.orange} the ones of course also bundle to give 10s. Then there is the product of the [ones]{.orange} and [tens]{.blue} that give [10s]{.blue} both in the right and the bottom which is [2x4=8 tens]{.blue} each⇒[16 tens]{.blue} or [160]{.blue}.
 
-![](../images/squares-cubes-roots/code-square-of-24-area-and-shortcut.png){width="67%"}
+[![](../images/squares-cubes-roots/code-square-of-24-area-and-shortcut.png){width="67%" fig-alt="draw number grid 24 x 24"}](https://mathegramming.web.app/try/squares-cubes-roots/square-of-24-area-and-shortcut)
 
 ![](../images/squares-cubes-roots/square-of-24-area-and-shortcut.png){width="87%"}
 
@@ -32,7 +32,7 @@ We will later explore how this method works when we encounter algebra. We will t
 
 **twoDigitSquareMethod** is a snap function in the numbers library for you to practice and see if your result is correct.
 
-![](../images/squares-cubes-roots/code-square-shortcut-88.png){width="56%"}
+[![](../images/squares-cubes-roots/code-square-shortcut-88.png){width="56%" fig-alt="write math 88^2"}](https://mathegramming.web.app/try/squares-cubes-roots/square-shortcut-88)
 
 ![](../images/squares-cubes-roots/square-shortcut-88.png){width="30%"}
 
@@ -174,7 +174,7 @@ An pattern to notice that we will also use later is that $2^{3}$has ones place 8
 | $9^{3}$                           | 729                              |
 +-----------------------------------+----------------------------------+
 
-![](../images/squares-cubes-roots/code-cube-shortcut-32-and-46.png){width="59%"}
+[![](../images/squares-cubes-roots/code-cube-shortcut-32-and-46.png){width="59%" fig-alt="write math 32^3"}](https://mathegramming.web.app/try/squares-cubes-roots/cube-shortcut-32-and-46)
 
 ![](../images/squares-cubes-roots/cube-shortcut-32-and-46.png){width="80%"}
 
@@ -192,17 +192,17 @@ The columns are added up to give the result.
 
 We will later explore how this method works when we encounter algebra. However, we can get a visual glimpse of the method below with $23^{3}$. The 2 tens cube creates the [8 thousand]{.purple}, the 3 ones creates [27 ones]{.orange}, there are [three]{.blue} of the [20x3x3=180]{.blue}, or [3x180=540]{.blue}, similarly there are [three]{.green} of [20x20x3=1200]{.green}, or [3x1200=3600]{.green}.
 
-![](../images/squares-cubes-roots/code-cube-of-23-opened.png){width="66%"}
+[![](../images/squares-cubes-roots/code-cube-of-23-opened.png){width="66%" fig-alt="show dienes 23^3"}](https://mathegramming.web.app/try/squares-cubes-roots/cube-of-23-opened)
 
 ![](../images/squares-cubes-roots/cube-of-23-opened.mp4){width="70%"}
 
-![](../images/squares-cubes-roots/code-cube-shortcut-23.png){width="59%"}
+[![](../images/squares-cubes-roots/code-cube-shortcut-23.png){width="59%" fig-alt="write math 23^3"}](https://mathegramming.web.app/try/squares-cubes-roots/cube-shortcut-23)
 
 ![](../images/squares-cubes-roots/cube-shortcut-23.png){width="42%"}
 
 **twoDigitCubeMethod** is a snap function in the numbers library for you to practice and see if your result is correct.
 
-![](../images/squares-cubes-roots/code-cube-shortcut-46.png){width="57%"}
+[![](../images/squares-cubes-roots/code-cube-shortcut-46.png){width="57%" fig-alt="write math 46^3"}](https://mathegramming.web.app/try/squares-cubes-roots/cube-shortcut-46)
 
 ![](../images/squares-cubes-roots/cube-shortcut-46.png){width="30%"}
 

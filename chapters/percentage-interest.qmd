@@ -20,7 +20,7 @@ The fraction circle is a very nice way of remembering and mapping a fraction to 
 
 The circle shows one part out of 2, 3, 4 and so on up to 12. The left circle names the part as a fraction and the right circle names the same part as a percentage. Change the 12 in the script to see more parts.
 
-![](../images/percentage-interest/code-unit-fractions-as-percentages.png){width="78%"}
+[![](../images/percentage-interest/code-unit-fractions-as-percentages.png){width="78%" fig-alt="draw fraction"}](https://mathegramming.web.app/try/percentage-interest/unit-fractions-as-percentages)
 
 ![](../images/percentage-interest/unit-fractions-as-percentages.mp4){width="70%"}
 
@@ -48,7 +48,7 @@ Let's take a rope of some length, then divide it into 100 equal parts. The ratio
 
 Let's see a project in scratch where a few percentages of some number is given, using that the user has to achieve a given target number.
 
-![](../images/percentage-interest/code-percent-game-398-start-0.png){width="76%"}
+[![](../images/percentage-interest/code-percent-game-398-start-0.png){width="76%" fig-alt="fill bar"}](https://mathegramming.web.app/try/percentage-interest/percent-game-398-start-0)
 
 ![](../images/percentage-interest/percent-game-398-start-0.png){width="53%"}
 
@@ -56,19 +56,19 @@ The picture shows a different percentage of a number. Each `fill bar` step adds 
 
 So 50% percent is half of the original quantity. Hence it is divided by 2($100/50$ = 2). 10% is 10/100 so the number is divided by 10.
 
-![](../images/percentage-interest/code-percent-game-398-after-50-percent.png){width="76%"}
+[![](../images/percentage-interest/code-percent-game-398-after-50-percent.png){width="76%" fig-alt="fill bar"}](https://mathegramming.web.app/try/percentage-interest/percent-game-398-after-50-percent)
 
 ![](../images/percentage-interest/percent-game-398-after-50-percent.png){width="63%"}
 
 The target number is 236, using the 50 percent of 398 now 199 is achieved.
 
-![](../images/percentage-interest/code-percent-game-398-near-target.png){width="82%"}
+[![](../images/percentage-interest/code-percent-game-398-near-target.png){width="82%" fig-alt="fill bar"}](https://mathegramming.web.app/try/percentage-interest/percent-game-398-near-target)
 
 ![](../images/percentage-interest/percent-game-398-near-target.png){width="69%"}
 
 As you keep adding percentages, it will fill the gap. Use the sum so far, written beside the bar, to get close to the target.
 
-![](../images/percentage-interest/code-percent-game-345-full-in-10-percents.png){width="81%"}
+[![](../images/percentage-interest/code-percent-game-345-full-in-10-percents.png){width="81%" fig-alt="fill bar"}](https://mathegramming.web.app/try/percentage-interest/percent-game-345-full-in-10-percents)
 
 ![](../images/percentage-interest/percent-game-345-full-in-10-percents.png){width="65%"}
 
@@ -80,7 +80,7 @@ This picture shows 10 orange parts. Each part is 10% of 345. Using 10 such parts
 
 Let's see a project from scratch. The amount with interest is visualized as a rectangle for each year, and the principal amount as a horizontal line. The part of the rectangle above the line is the interest. This project was designed as a little game where the user has to guess the rate of interest from the picture.
 
-![](../images/percentage-interest/code-simple-interest-guess-rate.png){width="81%"}
+[![](../images/percentage-interest/code-simple-interest-guess-rate.png){width="81%" fig-alt="plot"}](https://mathegramming.web.app/try/percentage-interest/simple-interest-guess-rate)
 
 ![](../images/percentage-interest/simple-interest-guess-rate.png){width="75%"}
 

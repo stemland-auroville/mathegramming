@@ -20,13 +20,13 @@ The positional system i.e. place value system is algorithmic and efficient in co
 
 What does a *positional system* mean. It's the place value system you know. It means that a number four hundred and thirty two is written as [4]{.green}[3]{.blue}[2]{.orange} where [4]{.green} represents number of [hundreds]{.green}, [3]{.blue} number of [tens]{.blue} and [2]{.orange} number of [ones]{.orange}. See picture below, wherever you gather 10 of any one kind they bundle together to form the next digit.
 
-![](../images/number-systems/code-place-value-blocks-432.png){width="65%"}
+[![](../images/number-systems/code-place-value-blocks-432.png){width="65%" fig-alt="show dienes 432"}](https://mathegramming.web.app/try/number-systems/place-value-blocks-432)
 
 ![](../images/number-systems/place-value-blocks-432.png){width="45%"}
 
 The next example shows the bundling. When we add [3]{.green}[9]{.blue}[5]{.orange} and [3]{.blue}[7]{.orange}, [10 ones]{.orange} bundle into [1 ten]{.blue}, and then [10 tens]{.blue} bundle into [1 hundred]{.green}. The result is [4]{.green}[3]{.blue}[2]{.orange}.
 
-![](../images/number-systems/code-bundle-tens-395-plus-37.png){width="79%"}
+[![](../images/number-systems/code-bundle-tens-395-plus-37.png){width="79%" fig-alt="show dienes 395 + 37"}](https://mathegramming.web.app/try/number-systems/bundle-tens-395-plus-37)
 
 ![](../images/number-systems/bundle-tens-395-plus-37.mp4){width="70%"}
 
@@ -62,7 +62,7 @@ Using the rules (and symbols above) how will we write 49?
 
 We can't write one less than 50 or IL as this is not one of the 6 subtraction combinations allowed. Instead we need to use 40+9 i.e. XL+IX or XLIX. This makes writing these numbers unique.
 
-![](../images/number-systems/code-roman-numeral-of-49.png){width="67%"}
+[![](../images/number-systems/code-roman-numeral-of-49.png){width="67%" fig-alt="write math"}](https://mathegramming.web.app/try/number-systems/roman-numeral-of-49)
 
 ![](../images/number-systems/roman-numeral-of-49.png){width="36%"}
 

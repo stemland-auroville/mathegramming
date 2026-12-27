@@ -16,7 +16,7 @@ Taking the first story of 4 tea and 5 people. As what a person gets is less than
 
 Remember there were gaps in the number line. Let's look at the numbers that fall in the gaps between integers on the number line.
 
-![](../images/fractions/code-improper-to-mixed-7-by-2.png){width="67%"}
+[![](../images/fractions/code-improper-to-mixed-7-by-2.png){width="67%" fig-alt="write math 7/2 = 6/2 + 1/2 = 3 1/2"}](https://mathegramming.web.app/try/fractions/improper-to-mixed-7-by-2)
 
 ![](../images/fractions/improper-to-mixed-7-by-2.png){width="67%"}
 
@@ -26,7 +26,7 @@ This is called a mixed fraction that has a whole number 3 as well as something t
 
 Let's look at the visualization of what we saw above.
 
-![](../images/fractions/code-circles-7-halves-as-3-and-half.png){width="76%"}
+[![](../images/fractions/code-circles-7-halves-as-3-and-half.png){width="76%" fig-alt="draw fraction 7/2"}](https://mathegramming.web.app/try/fractions/circles-7-halves-as-3-and-half)
 
 ![](../images/fractions/circles-7-halves-as-3-and-half.png){width="75%"}
 
@@ -34,7 +34,7 @@ Can you make projects of your own by playing with these? When converting an *imp
 
 Looking at $\frac{7}{2}$ as 7 pieces of ½ is a convenient way to be able to go from *mixed fractions to improper fractions*.
 
-![](../images/fractions/code-mixed-to-improper-2-3by4.png){width="77%"}
+[![](../images/fractions/code-mixed-to-improper-2-3by4.png){width="77%" fig-alt="draw fraction 2 3/4"}](https://mathegramming.web.app/try/fractions/mixed-to-improper-2-3by4)
 
 ![](../images/fractions/mixed-to-improper-2-3by4.png){width="69%"}
 
@@ -54,7 +54,7 @@ Let us look at some of the modules in Snap that you can use to make projects usi
 
 The first module divides a circle into the denominator number of equal parts and colors the numerator number of parts of the fraction.
 
-![](../images/fractions/code-fraction-5by8-and-5by4.png){width="76%"}
+[![](../images/fractions/code-fraction-5by8-and-5by4.png){width="76%" fig-alt="draw fraction 5/8"}](https://mathegramming.web.app/try/fractions/fraction-5by8-and-5by4)
 
 In snap, a block can be made in all the themes motion, looks, pen... So the color of the created blocks matches with the theme color. Here, the module **'Fraction\_'** takes numerator and denominator as the input and draws the fraction circle.
 
@@ -64,7 +64,7 @@ To draw a circle with a specified radius, divide into parts, as you see those in
 
 ![](../images/fractions/circles-5by8-and-5by4.png){width="69%"}
 
-![](../images/fractions/code-fraction-7by10.png){width="74%"}
+[![](../images/fractions/code-fraction-7by10.png){width="74%" fig-alt="draw fraction 7/10"}](https://mathegramming.web.app/try/fractions/fraction-7by10)
 
 The module **'draw_fraction'** is the one that draws the circle, takes the radius and coordinates for the center of the circle, **'jump'** for lighter and thick shading and **'skip_piece'** is to where to start the shading as the inputs. This is simplified as **'Fraction\_'** radius is set 40 units as default, jump as 1 and skip_piece as 0. When the **'Fraction\_'** is used it takes the current coordinates as the center for the circle, that's why a 'go to' block is used before this.'**Write fraction**' takes the numerator and denominator as inputs and calculates the width of the numbers and writes it. This also needs a 'go to' block and 'point in direction 90' to have a neat writing.
 
@@ -78,7 +78,7 @@ The first being that they have the **same denominator**. In this case of course 
 
 When we have **same numerators** then the number of pieces are the same and the **smaller denominator** is the larger piece and that is bigger e.g. ¾ and ⅗ the smaller denominator ¾ is larger.
 
-![](../images/fractions/code-compare-3by4-and-3by5.png){width="76%"}
+[![](../images/fractions/code-compare-3by4-and-3by5.png){width="76%" fig-alt="draw fraction 3/4"}](https://mathegramming.web.app/try/fractions/compare-3by4-and-3by5)
 
 ![](../images/fractions/compare-3by4-and-3by5.png){width="56%"}
 
@@ -86,7 +86,7 @@ When things are not as obvious e.g. 5/7 and ⅔
 
 In this case the pieces are not the same size and it is not as obvious to compare. If however we kept dividing each of the pieces in 2, 3, 4, etc till pieces are the same size we can compare.
 
-![](../images/fractions/code-compare-5by7-and-2by3-same-pieces.png){width="79%"}
+[![](../images/fractions/code-compare-5by7-and-2by3-same-pieces.png){width="79%" fig-alt="draw fraction 5/7"}](https://mathegramming.web.app/try/fractions/compare-5by7-and-2by3-same-pieces)
 
 ![](../images/fractions/compare-5by7-and-2by3-same-pieces.png){width="53%"}
 
@@ -98,7 +98,7 @@ These are called equivalent fractions as the size gets smaller, but the number o
 
 Here is an example of the equivalent fractions of ⅔:
 
-![](../images/fractions/code-equivalent-fractions-of-2by3.png){width="75%"}
+[![](../images/fractions/code-equivalent-fractions-of-2by3.png){width="75%" fig-alt="draw equivalent fractions 2/3"}](https://mathegramming.web.app/try/fractions/equivalent-fractions-of-2by3)
 
 ![](../images/fractions/equivalent-fractions-of-2by3.png){width="76%"}
 
@@ -142,7 +142,7 @@ The visualization is given below:
 
 2)  $\frac{2}{3} \times \frac{3}{4}$ each of the two ⅓ pieces is divided into 4 pieces and 3 of these 4 pieces are selected. This gives us 6 pieces of $\frac{1}{12}$ pieces which is then minimized to ½. Of course, we can also cancel common factors between numerators and denominators e.g. the 3 from ⅔ with 3 from ¾ . Similarly the common factor of 2 between numerator ⅔ and denominator ¾ , before multiplication.
 
-![](../images/fractions/code-multiply-circles-2by3-of-3by4.png){width="76%"}
+[![](../images/fractions/code-multiply-circles-2by3-of-3by4.png){width="76%" fig-alt="draw fraction 1/4 x 1/3"}](https://mathegramming.web.app/try/fractions/multiply-circles-2by3-of-3by4)
 
 ![](../images/fractions/multiply-circles-2by3-of-3by4.png){width="58%"}
 
@@ -168,7 +168,7 @@ Multiplication was visualized as area of a rectangle this can be done even if on
 
 Remembering that multiplication is area we can see that even if the pieces are fractional we can use the area to understand multiplication with the two sides of the rectangle representing the numbers including fraction. Take the example of a number 11 multiplied by ½.
 
-![](../images/fractions/code-multiply-11-by-half-strips.png){width="78%"}
+[![](../images/fractions/code-multiply-11-by-half-strips.png){width="78%" fig-alt="draw fraction 11 x 1/2"}](https://mathegramming.web.app/try/fractions/multiply-11-by-half-strips)
 
 ![](../images/fractions/multiply-11-by-half-strips.png){width="75%"}
 
@@ -182,7 +182,7 @@ In the square visualization of a fraction module, a square is divided into equal
 
 ![](../images/fractions/squares-3by5-and-2by5-shaded.png){width="56%"}
 
-![](../images/fractions/code-squares-3by5-and-2by5.png){width="78%"}
+[![](../images/fractions/code-squares-3by5-and-2by5.png){width="78%" fig-alt="draw fraction 3/5"}](https://mathegramming.web.app/try/fractions/squares-3by5-and-2by5)
 
 The cut input of the block divides the square into rows or columns.
 
@@ -192,7 +192,7 @@ Let's take an example of multiplication $\frac{3}{5}$ with $\frac{2}{5}$ . To re
 
 ![](../images/fractions/multiply-overlap-3by5-x-2by5.png){width="28%"}
 
-![](../images/fractions/code-multiply-overlap-3by5-x-2by5.png){width="77%"}
+[![](../images/fractions/code-multiply-overlap-3by5-x-2by5.png){width="77%" fig-alt="draw fraction 2/5 x 3/5"}](https://mathegramming.web.app/try/fractions/multiply-overlap-3by5-x-2by5)
 
 To calculate the product of the two fractions 3/5 and 2/5, we overlap the two squares together. The overlapping area of both colors in the squares is 6 and the total number pat=rtions are 25. Therefore,the answer is 6/25.
 
@@ -202,7 +202,7 @@ To calculate the product of the two fractions 3/5 and 2/5, we overlap the two sq
 
 When we divide 4 by 2 we ask - how many 2s are there in 4? We ask the same question when we divide a number with a fraction e.g. 4 by ⅓ . We are asking how many ⅓ are there in 4 e.g. how many ⅓ kg packets can you make out of 4 kg? We know we can make three ⅓ kg packets from 1 kg, so from 4kg we get 4\*3=12 packets.
 
-![](../images/fractions/code-divide-4-by-1by3-circles.png){width="78%"}
+[![](../images/fractions/code-divide-4-by-1by3-circles.png){width="78%" fig-alt="draw fraction 4 / 1/3"}](https://mathegramming.web.app/try/fractions/divide-4-by-1by3-circles)
 
 ![](../images/fractions/divide-4-by-1by3-circles.png){width="75%"}
 
@@ -214,7 +214,7 @@ How about if we divide 4 by ⅔ . How many ⅔ are there in 4? As ⅔ is 2 piece
 
 Essentially, the **numerator divides the number of pieces found to give number of sets.**
 
-![](../images/fractions/code-divide-4-by-2by3-circles.png){width="78%"}
+[![](../images/fractions/code-divide-4-by-2by3-circles.png){width="78%" fig-alt="draw fraction 4 / 2/3"}](https://mathegramming.web.app/try/fractions/divide-4-by-2by3-circles)
 
 ![](../images/fractions/divide-4-by-2by3-circles.png){width="75%"}
 
@@ -237,7 +237,7 @@ Let us use a non-zero numerator to divide and see what happens. For example, wha
 For this visualization the idli is a circle and the plate is a square cut into 5 strips. We mark 4 strips to show ⅘ of the plate. We need to place ¾ of an idli on these 4 strips, so each quarter is cut into 4 pieces of 1/16. This gives 12 pieces, so each strip gets 3/16. The whole plate has 5 strips and hence 5 × 3/16 is 15/16.
 
 
-![](../images/fractions/code-idli-plate-3by4-div-4by5.png){width="70%"}
+[![](../images/fractions/code-idli-plate-3by4-div-4by5.png){width="70%" fig-alt="draw fraction 3/4 / 4/5"}](https://mathegramming.web.app/try/fractions/idli-plate-3by4-div-4by5)
 
 ![](../images/fractions/idli-plate-3by4-div-4by5.mp4){width="70%"}
 

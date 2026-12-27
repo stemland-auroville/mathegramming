@@ -10,7 +10,7 @@ We have seen the Indian (Arabic) number system has place value and how it allowe
 
 It is time to **extend the place-value system** to the right by dividing by 10 each time to get smaller numbers.
 
-![](../images/decimals/code-place-value-hundreds-to-tenths.png){width="66%"}
+[![](../images/decimals/code-place-value-hundreds-to-tenths.png){width="66%" fig-alt="show dienes 11.11"}](https://mathegramming.web.app/try/decimals/place-value-hundreds-to-tenths)
 
 ![](../images/decimals/place-value-hundreds-to-tenths.png){width="60%"}
 
@@ -32,7 +32,7 @@ The power of extending the decimal system is that we can use all the operations 
 
 For most of you decimals are not actually new and you have also seen it as part of your scale. Each 1 cm has 10 pieces (if 1 mm). Hence, any number between the cm can be measured in tenths as the number of smaller pieces. We can see a couple of examples below of the length of lines as 3.6 and 5.2.
 
-![](../images/decimals/code-ruler-lengths-3pt6-and-5pt2.png){width="80%"}
+[![](../images/decimals/code-ruler-lengths-3pt6-and-5pt2.png){width="80%" fig-alt="show decimal 3.6"}](https://mathegramming.web.app/try/decimals/ruler-lengths-3pt6-and-5pt2)
 
 ![](../images/decimals/ruler-lengths-3pt6-and-5pt2.png){width="69%"}
 
@@ -40,7 +40,7 @@ Use the block show decimal in Snap! to draw your own lines. Change the numbers i
 
 Next you may be familiar with graph sheets. Graph sheets are great to see the solid squares as wholes or ones. Each whole is divided vertically and horizontally into 10 pieces giving a 100 small squares within one whole square. Of course, in a graph sheet the solid line are 1 cm apart and the thin lines are $\frac{1}{10}$ cm (1 mm) apart.
 
-![](../images/decimals/code-graph-paper-tenths-and-hundredths.png){width="80%"}
+[![](../images/decimals/code-graph-paper-tenths-and-hundredths.png){width="80%" fig-alt="show decimal 0.1"}](https://mathegramming.web.app/try/decimals/graph-paper-tenths-and-hundredths)
 
 ![](../images/decimals/graph-paper-tenths-and-hundredths.png){width="40%"}
 
@@ -52,7 +52,7 @@ For showing decimal numbers on the number line every next digit needs to divide 
 
 The function that we have used is in the number library (project) called show decimal, used here as zoom3digits, which takes as an input a number with 3 digits after the decimal point. In the example shown we look at 2.547.
 
-![](../images/decimals/code-zoom-number-line-2pt547.png){width="78%"}
+[![](../images/decimals/code-zoom-number-line-2pt547.png){width="78%" fig-alt="show decimal 2.547"}](https://mathegramming.web.app/try/decimals/zoom-number-line-2pt547)
 
 ![](../images/decimals/zoom-number-line-2pt547.png){width="57%"}
 
@@ -96,7 +96,7 @@ As already shown in the visual example addition in decimal number follows the sa
 
 [4]{.orange}.[0]{.blue}[3]{.green} + [3]{.orange}.[1]{.blue} → [4]{.orange}.[0]{.blue}[3]{.green} + [3]{.orange}.[1]{.blue}[0]{.green} = [7]{.orange}.[1]{.blue}[3]{.green}
 
-![](../images/decimals/code-add-3pt4-plus-2pt32-tiles.png){width="75%"}
+[![](../images/decimals/code-add-3pt4-plus-2pt32-tiles.png){width="75%" fig-alt="show dienes 3.4 + 2.32"}](https://mathegramming.web.app/try/decimals/add-3pt4-plus-2pt32-tiles)
 
 ![](../images/decimals/add-3pt4-plus-2pt32-tiles.mp4){width="70%"}
 
@@ -110,11 +110,11 @@ Subtraction in decimal number follows the same pattern as regular decimal number
 
 [4]{.orange}.[0]{.blue}[3]{.green} - [3]{.orange}.[1]{.blue} → [4]{.orange}.[0]{.blue}[3]{.green} - [3]{.orange}.[1]{.blue}[0]{.green} = [0]{.orange}.[9]{.blue}[3]{.green}
 
-![](../images/decimals/code-subtract-3pt40-minus-2pt32-tiles.png){width="75%"}
+[![](../images/decimals/code-subtract-3pt40-minus-2pt32-tiles.png){width="75%" fig-alt="show dienes 3.40 - 2.32"}](https://mathegramming.web.app/try/decimals/subtract-3pt40-minus-2pt32-tiles)
 
 ![](../images/decimals/subtract-3pt40-minus-2pt32-tiles.mp4){width="70%"}
 
-![](../images/decimals/code-subtract-4pt03-minus-3pt10-tiles.png){width="75%"}
+[![](../images/decimals/code-subtract-4pt03-minus-3pt10-tiles.png){width="75%" fig-alt="show dienes 4.03 - 3.10"}](https://mathegramming.web.app/try/decimals/subtract-4pt03-minus-3pt10-tiles)
 
 ![](../images/decimals/subtract-4pt03-minus-3pt10-tiles.mp4){width="70%"}
 
@@ -148,7 +148,7 @@ An algorithm for to multiply decimals is to ignore the decimal point and multipl
 
 What happens when we multiply a decimal number with 10. When we multiply a number by 10 each digit accumulated 10 of itself and becomes next higher place value. Each square becomes the next strip and each strip becomes the next square e.g. 0.76x10. We had [7 tenth strips]{.blue} and [6 hundredth squares]{.green}. The [7 tenth strip]{.blue} becomes [7 squares (ones)]{.orange} and the [6 hundredth square]{.green} becomes [6 tenth strip]{.blue}. We can use the area on a graph paper to see this:
 
-![](../images/decimals/code-multiply-by-10-strips-graph-paper.png){width="80%"}
+[![](../images/decimals/code-multiply-by-10-strips-graph-paper.png){width="80%" fig-alt="show decimal 0.76"}](https://mathegramming.web.app/try/decimals/multiply-by-10-strips-graph-paper)
 
 ![](../images/decimals/multiply-by-10-strips-graph-paper.png){width="76%"}
 
@@ -168,7 +168,7 @@ While this resembles the grid we saw earlier, it is more convenient in showing
 
 - the [green]{.green} represents the [hundredth]{.green} produced by the multiplication of the tenths of one number with the tenths of the other [0.9x0.3]{.green} which is [27 hundredth]{.green} or [0.27]{.green}.
 
-![](../images/decimals/code-multiply-2pt9x1pt3-area.png){width="77%"}
+[![](../images/decimals/code-multiply-2pt9x1pt3-area.png){width="77%" fig-alt="draw number grid 2.9 x 1.3"}](https://mathegramming.web.app/try/decimals/multiply-2pt9x1pt3-area)
 
 ![](../images/decimals/multiply-2pt9x1pt3-area.png){width="65%"}
 
@@ -190,7 +190,7 @@ Division being the complement of multiplication we are looking at finding what i
 
 We need the area of 4.7 with one side fixed at 1.3. We keep asking the question of the area being less than or equal to 4.7 - for each digit as - how many rows of [ones]{.orange} can we fit and get [3]{.orange} (area [3.9]{.orange}), then how many rows of [tenth]{.blue} can I fit and get [6]{.blue} (area goes up to [3.9]{.orange}+[0.78]{.blue} = 4.68), then how many rows of [hundredth]{.green} can I fit and get [1]{.green} (area goes up to [3.9]{.orange}+[.78]{.blue}+[.013]{.green}=4.693) and so on till we reach 4.7. We can see in the picture that the y axis uses the idea of splitting the next place value row as 1/10 of the current row.
 
-![](../images/decimals/code-divide-4pt7-by-1pt3-area.png){width="77%"}
+[![](../images/decimals/code-divide-4pt7-by-1pt3-area.png){width="77%" fig-alt="draw number grid 4.7/1.3 digits 2"}](https://mathegramming.web.app/try/decimals/divide-4pt7-by-1pt3-area)
 
 ![](../images/decimals/divide-4pt7-by-1pt3-area.png){width="66%"}
 
@@ -200,7 +200,7 @@ As the decimal system is an efficient system. It is quite easy to do division wi
 
 This implies that when we do division we just need to treat the numbers as if they were not decimal numbers and do division and then account for the decimal points. The number of decimal points that need to "move" left will depend on the difference between the number of decimal points in the numerator minus the denominator. In the example numerator has 2 decimal points and denominator has 1, the difference is 1, so we need to move one decimal point left after we get the result of 312/94=3.319 to get 0.3319.
 
-![](../images/decimals/code-divide-3pt12-by-9pt4-as-fractions.png){width="66%"}
+[![](../images/decimals/code-divide-3pt12-by-9pt4-as-fractions.png){width="66%" fig-alt="write math 3.12/9.4 = 312/100 x 10/94 = 312/94 x 1/10"}](https://mathegramming.web.app/try/decimals/divide-3pt12-by-9pt4-as-fractions)
 
 ![](../images/decimals/divide-3pt12-by-9pt4-as-fractions.png){width="61%"}
 

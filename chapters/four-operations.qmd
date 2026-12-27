@@ -84,7 +84,7 @@ Another way to look at multiplication is the area of a rectangle with the two si
 
 The decimal system allows for efficient calculations including large numbers and multiplication of numbers. Of course, since the system is decimal i.e. sets of 10, multiplication with 10s is trivial. If we multiply a number with 10 the [ones]{.orange} become [10s]{.blue}, [10s]{.blue} become [100s]{.green}, [100s]{.green} become [1000s]{.purple} and so on.
 
-![](../images/four-operations/code-multiply-by-10-place-value-blocks.png){width="81%"}
+[![](../images/four-operations/code-multiply-by-10-place-value-blocks.png){width="81%" fig-alt="show dienes 432"}](https://mathegramming.web.app/try/four-operations/multiply-by-10-place-value-blocks)
 
 ![](../images/four-operations/multiply-by-10-place-value-blocks.png){width="49%"}
 
@@ -114,7 +114,7 @@ As shown in the picture below the scale is put in the top ([2]{.blue}[3]{.orange
 
 This pattern is quite useful and will be used again and again in the future (in algebra, decimals, etc).
 
-![](../images/four-operations/code-multiply-23x46-grid-and-partial-products.png){width="76%"}
+[![](../images/four-operations/code-multiply-23x46-grid-and-partial-products.png){width="76%" fig-alt="draw number grid 23 x 46"}](https://mathegramming.web.app/try/four-operations/multiply-23x46-grid-and-partial-products)
 
 ![](../images/four-operations/multiply-23x46-grid-and-partial-products.png){width="81%"}
 
@@ -126,7 +126,7 @@ While multiplying right to left is efficient (as it takes care of the bundling/c
 
 #### Approximate values for 2 digit multiplication
 
-![](../images/four-operations/code-approximate-33x79-as-30x80.png){width="65%"}
+[![](../images/four-operations/code-approximate-33x79-as-30x80.png){width="65%" fig-alt="draw number grid 33 x 79"}](https://mathegramming.web.app/try/four-operations/approximate-33x79-as-30x80)
 
 ![](../images/four-operations/approximate-33x79-as-30x80.png){width="55%"}
 
@@ -172,7 +172,7 @@ We can see why this works from the example below
 
 26x67\~25x70=1750 (actual 1742)
 
-![](../images/four-operations/code-multiply-70x25-grid.png){width="67%"}
+[![](../images/four-operations/code-multiply-70x25-grid.png){width="67%" fig-alt="draw number grid 70 x 25"}](https://mathegramming.web.app/try/four-operations/multiply-70x25-grid)
 
 ![](../images/four-operations/multiply-70x25-grid.png){width="96%"}
 
@@ -184,7 +184,7 @@ If both the numbers are ending with 5 then you can use a shortcut from 'Vedic' m
 
 Shortcuts give speed, but if you don't understand how they work then they also become magic and take power away from you additionally you do not understand where it works and where it doesn't. What is the logic for the algorithm above? Let's take a couple of examples to understand it.
 
-![](../images/four-operations/code-multiply-ending-in-5-25x35-and-35x35.png){width="100%"}
+[![](../images/four-operations/code-multiply-ending-in-5-25x35-and-35x35.png){width="100%" fig-alt="draw number grid 25 x 35"}](https://mathegramming.web.app/try/four-operations/multiply-ending-in-5-25x35-and-35x35)
 
 ![](../images/four-operations/multiply-ending-in-5-25x35-and-35x35.png){width="100%"}
 
@@ -248,15 +248,15 @@ A better estimate is 40x80=3200 , 37 goes up by +3 and 88 goes down by -8 (error
 
 As promised we have modules for numbers and multiplication with Snap as well. A programming language helps generalize the specific examples we worked with above.
 
-![](../images/four-operations/code-number-grid-35x27.png){width="76%"}
+[![](../images/four-operations/code-number-grid-35x27.png){width="76%" fig-alt="draw number grid 27 x 35"}](https://mathegramming.web.app/try/four-operations/number-grid-35x27)
 
 There is a function called '**number-grid**' in snap that takes input as two numbers to draw the grid for the visualization. The '**number-grid**' block will be found in the variables section.
 
-![](../images/four-operations/code-write-number.png){width="49%"}
+[![](../images/four-operations/code-write-number.png){width="49%" fig-alt="write math 25"}](https://mathegramming.web.app/try/four-operations/write-number)
 
 Using the write block in the "pen", numbers and letters can be written.
 
-![](../images/four-operations/code-number-grids-35x27-and-35x25.png){width="67%"}
+[![](../images/four-operations/code-number-grids-35x27-and-35x25.png){width="67%" fig-alt="draw number grid 27 x 35"}](https://mathegramming.web.app/try/four-operations/number-grids-35x27-and-35x25)
 
 ![](../images/four-operations/number-grids-35x27-and-35x25.png){width="65%"}
 
@@ -318,7 +318,7 @@ MMDCLXIV+DCLXVI = MMCCCXXX
 
 Multiply 65x53=3445 and compare the efficiency of multiplication between Roman numerals and the Indian decimal system. The **romanMultiTable** is a command block that uses the **romanMulti** (reporter that returns a table with decimal numbers shown below in brackets) and **deci2roman** (reporter that converts it into roman numerals) and creates a table of roman numeral multiplications.
 
-![](../images/four-operations/code-roman-multiplication-65x53.png){width="64%"}
+[![](../images/four-operations/code-roman-multiplication-65x53.png){width="64%" fig-alt="write math roman 65x53"}](https://mathegramming.web.app/try/four-operations/roman-multiplication-65x53)
 
 ![](../images/four-operations/roman-multiplication-65x53.png){width="59%"}
 
@@ -334,7 +334,7 @@ The division of numbers may not always give a whole number. In the process of di
 
 Long division and retaining the place value of the digits. Take a simple example:
 
-![](../images/four-operations/code-long-division-1210-by-2.png){width="60%"}
+[![](../images/four-operations/code-long-division-1210-by-2.png){width="60%" fig-alt="write math 1210/2"}](https://mathegramming.web.app/try/four-operations/long-division-1210-by-2)
 
 ![](../images/four-operations/long-division-1210-by-2.png){width="24%"}
 
@@ -354,7 +354,7 @@ The essence is to *retain* the place value during division. Of course, for a div
 
 You can directly divide in place and write each digit on top of the corresponding digit.
 
-![](../images/four-operations/code-in-place-division-1210-by-2.png){width="64%"}
+[![](../images/four-operations/code-in-place-division-1210-by-2.png){width="64%" fig-alt="write math inplace 1210/2"}](https://mathegramming.web.app/try/four-operations/in-place-division-1210-by-2)
 
 ![](../images/four-operations/in-place-division-1210-by-2.png){width="12%"}
 

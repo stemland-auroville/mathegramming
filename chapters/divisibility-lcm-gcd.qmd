@@ -18,7 +18,7 @@ The rule for divisibility **by 10** is that the **units place (ones place) of th
 
 Why? One way to look at the rule is the when we write down the tables we see this pattern repeatedly.
 
-![](../images/divisibility-lcm-gcd/code-divisibility-by-2-tiles.png){width="69%"}
+[![](../images/divisibility-lcm-gcd/code-divisibility-by-2-tiles.png){width="69%" fig-alt="show divisibility 124"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/divisibility-by-2-tiles)
 
 ![](../images/divisibility-lcm-gcd/divisibility-by-2-tiles.png){width="56%"}
 
@@ -38,7 +38,7 @@ The rule for divisibility **by 3** is that the **sum of the digits of the number
 
 The rule for divisibility **by 9** is that the **sum of the digits of the number is divisible by 9**.
 
-![](../images/divisibility-lcm-gcd/code-divisibility-by-3-and-9-remainder-1.png){width="69%"}
+[![](../images/divisibility-lcm-gcd/code-divisibility-by-3-and-9-remainder-1.png){width="69%" fig-alt="show divisibility 111"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/divisibility-by-3-and-9-remainder-1)
 
 ![](../images/divisibility-lcm-gcd/divisibility-by-3-and-9-remainder-1.png){width="56%"}
 
@@ -104,7 +104,7 @@ Even [10s]{.blue} are divisible by 4 and only the [ones]{.orange} need to be div
 
 Odd [10s]{.blue} leave [2]{.orange} so it needs [ones]{.orange} to add [2, 6]{.orange} more to be divisible by 4.
 
-![](../images/divisibility-lcm-gcd/code-divisibility-by-4-tiles.png){width="69%"}
+[![](../images/divisibility-lcm-gcd/code-divisibility-by-4-tiles.png){width="69%" fig-alt="show divisibility 112"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/divisibility-by-4-tiles)
 
 ![](../images/divisibility-lcm-gcd/divisibility-by-4-tiles.png){width="60%"}
 
@@ -132,7 +132,7 @@ The rule for divisibility **by 11** is to take the **difference between the sum 
 
 5423 → Odd=4+3=7, Even=2+5=7, Odd-Even=7-7=0 divisible
 
-![](../images/divisibility-lcm-gcd/code-divisibility-by-11-tiles-remainders.png){width="70%"}
+[![](../images/divisibility-lcm-gcd/code-divisibility-by-11-tiles-remainders.png){width="70%" fig-alt="show divisibility 121"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/divisibility-by-11-tiles-remainders)
 
 ![](../images/divisibility-lcm-gcd/divisibility-by-11-tiles-remainders.png){width="82%"}
 
@@ -144,7 +144,7 @@ The [tens]{.blue} are one short (less) to be divisible by 11. Adding a zero pair
 
 10 tens is a 100. These 10 tens accumulate -1 become -10 and they need another -1 to be divisible by 11. Adding a zero +1/-1 using -1 leaves a remainder of 1. Each [hundred]{.green} leaves a remainder of [1]{.orange}. In case of a 100, it is easy to see that 99 is divisible by 11 so 100 divided by 11 leaves a remainder of 1. The reason review it as an accumulation of tens is to see step-by-step that each **next digit will switch between a remainder of 1 and -1**. Let us see how this looks like when you combine 10 tens.
 
-![](../images/divisibility-lcm-gcd/code-divisibility-by-11-thousand-block.png){width="71%"}
+[![](../images/divisibility-lcm-gcd/code-divisibility-by-11-thousand-block.png){width="71%" fig-alt="show divisibility 1000"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/divisibility-by-11-thousand-block)
 
 ![](../images/divisibility-lcm-gcd/divisibility-by-11-thousand-block.png){width="79%"}
 
@@ -154,7 +154,7 @@ This shows that each **[ones]{.orange} give [1]{.orange} remainder**, each **[te
 
 Lets take an example. 123 → Odd digits=1+3=4, Even digit=2, Odd-Even=4-2=2, so not divisible.
 
-![](../images/divisibility-lcm-gcd/code-divisibility-by-11-number-123.png){width="70%"}
+[![](../images/divisibility-lcm-gcd/code-divisibility-by-11-number-123.png){width="70%" fig-alt="show divisibility 123"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/divisibility-by-11-number-123)
 
 ![](../images/divisibility-lcm-gcd/divisibility-by-11-number-123.png){width="76%"}
 
@@ -185,11 +185,11 @@ Why does this work?
 
 This rule is a little more involved to demonstrate. Let's look at this visually for the number 475
 
-![](../images/divisibility-lcm-gcd/code-divisibility-by-7-number-475-split.png){width="69%"}
+[![](../images/divisibility-lcm-gcd/code-divisibility-by-7-number-475-split.png){width="69%" fig-alt="show divisibility 475"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/divisibility-by-7-number-475-split)
 
 ![](../images/divisibility-lcm-gcd/divisibility-by-7-number-475-split.png){width="88%"}
 
-![](../images/divisibility-lcm-gcd/code-divisibility-by-7-number-475.png){width="69%"}
+[![](../images/divisibility-lcm-gcd/code-divisibility-by-7-number-475.png){width="69%" fig-alt="show divisibility 475"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/divisibility-by-7-number-475)
 
 ![](../images/divisibility-lcm-gcd/divisibility-by-7-number-475.png){width="83%"}
 
@@ -241,7 +241,7 @@ Can you do this ?\
 
 For addition and subtraction of fractions we need the fractions to be the same size. When the denominators are co-prime i.e. have no factors common the smallest such denominator is the product of the two. This is the common cross-multiplication (big X small x) technique many of us use.
 
-![](../images/divisibility-lcm-gcd/code-add-2by5-plus-1by3-cross-multiply.png){width="59%"}
+[![](../images/divisibility-lcm-gcd/code-add-2by5-plus-1by3-cross-multiply.png){width="59%" fig-alt="write math 2/5+1/3"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/add-2by5-plus-1by3-cross-multiply)
 
 ![](../images/divisibility-lcm-gcd/add-2by5-plus-1by3-cross-multiply.png){width="78%"}
 
@@ -249,7 +249,7 @@ However, quite often there are common factors and knowing the smallest denominat
 
 Explore the prime factor circles in Snap! with the block show factor circles. Take the numbers 12 and 18, and then try your own numbers.
 
-![](../images/divisibility-lcm-gcd/code-factor-circles-lcm-gcd-12-and-18.png){width="79%"}
+[![](../images/divisibility-lcm-gcd/code-factor-circles-lcm-gcd-12-and-18.png){width="79%" fig-alt="show factor circles HCF of 12, 18"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/factor-circles-lcm-gcd-12-and-18)
 
 ![](../images/divisibility-lcm-gcd/factor-circles-lcm-gcd-12-and-18.png){width="85%"}
 
@@ -263,7 +263,7 @@ For GCD, LCM you do not only need prime numbers, the largest number you can see 
 
 Let's see how to use this knowledge in fraction addition with the two 12 and 18 in the denominator.
 
-![](../images/divisibility-lcm-gcd/code-add-5by12-plus-7by18-using-lcm.png){width="61%"}
+[![](../images/divisibility-lcm-gcd/code-add-5by12-plus-7by18-using-lcm.png){width="61%" fig-alt="write math 5/12+7/18"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/add-5by12-plus-7by18-using-lcm)
 
 ![](../images/divisibility-lcm-gcd/add-5by12-plus-7by18-using-lcm.png){width="69%"}
 
@@ -273,7 +273,7 @@ Hence, the Big X and small x shifts to the factorization part with smaller numbe
 
 You can play with the block draw fraction in Snap! to visualize these. First type the sum, such as [5/12]{.amber} + [7/18]{.grey}. Then split the pieces of each fraction till they are the same size, by typing 3/3 x [5/12]{.orange} and 2/2 x [7/18]{.orange}. When the denominator is the same you can add the pieces: [15/36]{.grey} + [14/36]{.grey}. Change the numbers in the script to try your own fractions.
 
-![](../images/divisibility-lcm-gcd/code-add-unlike-fractions-circles-steps.png){width="78%"}
+[![](../images/divisibility-lcm-gcd/code-add-unlike-fractions-circles-steps.png){width="78%" fig-alt="draw fraction 5/12 + 7/18"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/add-unlike-fractions-circles-steps)
 
 ![](../images/divisibility-lcm-gcd/add-unlike-fractions-circles-steps.png){width="92%"}
 
@@ -305,13 +305,13 @@ Take the example of the two numbers 18 and 12. The GCD [6]{.green} conveys the [
 
 If instead of height 6 only was the common height was 3 then the two sides would double from [3]{.blue} and [2]{.orange} to be [6]{.blue} and [4]{.orange} and the volume would become 3x6x4 =36x2.
 
-![](../images/divisibility-lcm-gcd/code-lcm-cuboid-12-and-18.png){width="73%"}
+[![](../images/divisibility-lcm-gcd/code-lcm-cuboid-12-and-18.png){width="73%" fig-alt="show HCF and LCM cuboid 18"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/lcm-cuboid-12-and-18)
 
 ![](../images/divisibility-lcm-gcd/lcm-cuboid-12-and-18.png){width="86%"}
 
 Let's take another example of two numbers 24, 36 representing the area of the two side surfaces and the different possible combinations based on the common heights.
 
-![](../images/divisibility-lcm-gcd/code-factor-circles-24-and-36.png){width="81%"}
+[![](../images/divisibility-lcm-gcd/code-factor-circles-24-and-36.png){width="81%" fig-alt="show factor circles 24"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/factor-circles-24-and-36)
 
 ![](../images/divisibility-lcm-gcd/factor-circles-24-and-36.png){width="63%"}
 
