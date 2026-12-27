@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-9ab1e802fcc5a5a6562897c68c24e72e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -299,12 +299,10 @@ window.Quarto = {
   <li><a href="#using-each-others-work" id="toc-using-each-others-work" class="nav-link" data-scroll-target="#using-each-others-work"><span class="header-section-number">2.2</span> Using each other’s work</a></li>
   <li><a href="#making-games" id="toc-making-games" class="nav-link" data-scroll-target="#making-games"><span class="header-section-number">2.3</span> Making games</a>
   <ul class="collapse">
-  <li><a href="#step-1-the-question" id="toc-step-1-the-question" class="nav-link" data-scroll-target="#step-1-the-question"><span class="header-section-number">2.3.1</span> Step 1: The question</a></li>
-  <li><a href="#step-2-ask-for-the-third-side" id="toc-step-2-ask-for-the-third-side" class="nav-link" data-scroll-target="#step-2-ask-for-the-third-side"><span class="header-section-number">2.3.2</span> Step 2: Ask for the third side</a></li>
-  <li><a href="#step-3-move-a-triangle" id="toc-step-3-move-a-triangle" class="nav-link" data-scroll-target="#step-3-move-a-triangle"><span class="header-section-number">2.3.3</span> Step 3: Move a triangle</a></li>
-  <li><a href="#step-4-does-it-fit" id="toc-step-4-does-it-fit" class="nav-link" data-scroll-target="#step-4-does-it-fit"><span class="header-section-number">2.3.4</span> Step 4: Does it fit?</a></li>
-  <li><a href="#the-whole-game" id="toc-the-whole-game" class="nav-link" data-scroll-target="#the-whole-game"><span class="header-section-number">2.3.5</span> The whole game</a></li>
-  <li><a href="#make-it-your-own" id="toc-make-it-your-own" class="nav-link" data-scroll-target="#make-it-your-own"><span class="header-section-number">2.3.6</span> Make it your own</a></li>
+  <li><a href="#step-1-play-with-the-proof" id="toc-step-1-play-with-the-proof" class="nav-link" data-scroll-target="#step-1-play-with-the-proof"><span class="header-section-number">2.3.1</span> Step 1: Play with the proof</a></li>
+  <li><a href="#step-2-move-the-triangles" id="toc-step-2-move-the-triangles" class="nav-link" data-scroll-target="#step-2-move-the-triangles"><span class="header-section-number">2.3.2</span> Step 2: Move the triangles</a></li>
+  <li><a href="#step-3-check-the-places" id="toc-step-3-check-the-places" class="nav-link" data-scroll-target="#step-3-check-the-places"><span class="header-section-number">2.3.3</span> Step 3: Check the places</a></li>
+  <li><a href="#make-it-your-own" id="toc-make-it-your-own" class="nav-link" data-scroll-target="#make-it-your-own"><span class="header-section-number">2.3.4</span> Make it your own</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -345,7 +343,7 @@ window.Quarto = {
 <p>This book comes with its own app, the <a href="https://mathegramming.web.app/">Mathegramming App</a>. It is built on Snap!, a visual programming language from Berkeley. Just like Snap!, the Mathegramming App is open source and free for anyone to use and even modify, as long as they acknowledge the source and their products also stay open source (GNU AGPL license). On a computer you can run it directly from the website, <a href="https://mathegramming.web.app/">mathegramming.web.app</a>. On a phone you can install its phone-friendly app version. The phone can also use the website, but it is less convenient. The blocks used in this book are already inside it.</p>
 <p>The pictures of scripts in this book are not only for reading. Each one is a script that you can open in the app, run and change:</p>
 <ol type="1">
-<li>Open the script in the app.</li>
+<li>Click on the picture of a script to open it in the app.</li>
 <li>Click on the script to run it. The picture appears on the stage.</li>
 <li>Guess what will happen if you change a number. Change it and run the script again to check.</li>
 <li>Add your own blocks to make it your project.</li>
@@ -399,54 +397,58 @@ window.Quarto = {
 </section>
 <section id="making-games" class="level2" data-number="2.3">
 <h2 data-number="2.3" class="anchored" data-anchor-id="making-games"><span class="header-section-number">2.3</span> Making games</h2>
-<p>A script that draws a picture shows something. A game <em>asks</em> something, and waits for the player. Let’s turn the visual proof from the last chapter into a game, one small step at a time.</p>
-<section id="step-1-the-question" class="level3" data-number="2.3.1">
-<h3 data-number="2.3.1" class="anchored" data-anchor-id="step-1-the-question"><span class="header-section-number">2.3.1</span> Step 1: The question</h3>
-<p>The block show Yuktibhasha proof draws the whole proof when its step is auto. For a game we do not want to give away the answer, so we stop it early. Step 1 only draws the three squares <span class="blue"><span class="math inline">\(a^2\)</span></span>, <span class="green"><span class="math inline">\(b^2\)</span></span> and <span class="olive"><span class="math inline">\(c^2\)</span></span>.</p>
-<p><img src="../images/snap-and-modules/code-game-question.png" class="img-fluid" style="width:78.0%"></p>
-<p><img src="../images/snap-and-modules/game-question.png" class="img-fluid" style="width:55.0%"></p>
-<p>The two numbers in at say where the proof stands on the stage: its bottom left corner is at x = -200 and y = -150. We will need them later.</p>
+<p>A script that draws a picture shows something. In a game the player <em>does</em> something. Let’s turn the visual proof from the first chapter into a game, in three small steps.</p>
+<section id="step-1-play-with-the-proof" class="level3" data-number="2.3.1">
+<h3 data-number="2.3.1" class="anchored" data-anchor-id="step-1-play-with-the-proof"><span class="header-section-number">2.3.1</span> Step 1: Play with the proof</h3>
+<p>One block draws the whole proof:</p>
+<p><a href="https://mathegramming.web.app/try/what-when-why-how/visual-proof-baudhayana-pythagoras"><img src="../images/what-when-why-how/code-visual-proof-baudhayana-pythagoras.png" class="img-fluid" style="width:77.0%" alt="show Yuktibhasha proof with a = 11 and b = 8"></a></p>
+<p><video src="../images/what-when-why-how/visual-proof-baudhayana-pythagoras.mp4" class="img-fluid" style="width:70.0%" controls=""><a href="../images/what-when-why-how/visual-proof-baudhayana-pythagoras.mp4">Video</a></video></p>
+<p>Use different values of a and b. What happens to the figures when a &lt; b, when a = b and when a &gt; b? What always stays true?</p>
 </section>
-<section id="step-2-ask-for-the-third-side" class="level3" data-number="2.3.2">
-<h3 data-number="2.3.2" class="anchored" data-anchor-id="step-2-ask-for-the-third-side"><span class="header-section-number">2.3.2</span> Step 2: Ask for the third side</h3>
-<p>If a = 3 and b = 4, what is c? A game with only one question is soon boring. So we use <strong>variables</strong> in place of the numbers 3 and 4. A variable is a name for a value that can change.</p>
-<p>The block Baudhayana triple gives three whole numbers with <span class="math inline">\(a^2 + b^2 = c^2\)</span>, new ones each time (how to find them is in the chapter on squares). We put them in the variables a, b and c, and use a and b as the inputs of the proof. The block ask until answer is repeats the question until the answer is c.</p>
-<p><img src="../images/snap-and-modules/code-game-third-side.png" class="img-fluid" style="width:78.0%"></p>
-<p><img src="../images/snap-and-modules/game-third-side.png" class="img-fluid" style="width:55.0%"></p>
-<p>Play it a few times. Do you need to calculate each time, or do you start to recognise the triples?</p>
+<section id="step-2-move-the-triangles" class="level3" data-number="2.3.2">
+<h3 data-number="2.3.2" class="anchored" data-anchor-id="step-2-move-the-triangles"><span class="header-section-number">2.3.2</span> Step 2: Move the triangles</h3>
+<p>Now do the proof with your own hands. Step 2 of the proof puts <span class="blue"><span class="math inline">\(a^2\)</span></span> and <span class="green"><span class="math inline">\(b^2\)</span></span> side by side and marks the two triangles to cut out. Look at the rectangle on the right: its sides are <span class="blue">a</span> and <span class="green">b</span>, and its diagonal is <span class="olive">c</span>. Each triangle is half of this rectangle.</p>
+<p><a href="https://mathegramming.web.app/try/snap-and-modules/game-move-triangles"><img src="../images/snap-and-modules/code-game-move-triangles.png" class="img-fluid" style="width:78.0%" alt="Script to move the two triangles of the proof"></a></p>
+<p><img src="../images/snap-and-modules/game-move-triangles.png" class="img-fluid" style="width:55.0%"></p>
+<p>The block triangle shape makes a right triangle, and pick up and place lets you move it: click on it to pick it up, click again to put it down. You hold it at its right angle. Can you move both triangles to make the tilted square <span class="olive"><span class="math inline">\(c^2\)</span></span>?</p>
+<p>In the proof <span class="olive">c</span> is always 120 steps long on the stage, so one unit is 120 ÷ <span class="olive">c</span> steps. Here it is 120 ÷ 5 = 24.</p>
 </section>
-<section id="step-3-move-a-triangle" class="level3" data-number="2.3.3">
-<h3 data-number="2.3.3" class="anchored" data-anchor-id="step-3-move-a-triangle"><span class="header-section-number">2.3.3</span> Step 3: Move a triangle</h3>
-<p>Now the player should do the proof with their own hands. Step 2 of the proof puts <span class="blue"><span class="math inline">\(a^2\)</span></span> and <span class="green"><span class="math inline">\(b^2\)</span></span> side by side and marks the two triangles to cut out.</p>
-<p>The block triangle shape makes a right triangle, and pick up and place lets the player move it: click on it to pick it up, click again to put it down. You hold the triangle at its right angle.</p>
-<p><img src="../images/snap-and-modules/code-game-one-triangle.png" class="img-fluid" style="width:78.0%"></p>
-<p><img src="../images/snap-and-modules/game-one-triangle.png" class="img-fluid" style="width:55.0%"></p>
-<p>In the proof <span class="math inline">\(c^2\)</span> is always 120 steps wide on the stage. So one unit is 120 ÷ c steps, which is 120 ÷ 5 = 24 for this triangle. Why do we need the unit? Try the script with unit 20.</p>
+<section id="step-3-check-the-places" class="level3" data-number="2.3.3">
+<h3 data-number="2.3.3" class="anchored" data-anchor-id="step-3-check-the-places"><span class="header-section-number">2.3.3</span> Step 3: Check the places</h3>
+<p>How does the computer know if the triangles are in the right place? Look at the right angle of each triangle. From the bottom left corner of the proof, at x = -200 and y = -150, it belongs here:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">to the right</th>
+<th style="text-align: left;">up</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">First triangle</td>
+<td style="text-align: left;"><span class="blue">a</span> × unit</td>
+<td style="text-align: left;"><span class="green">b</span> × unit</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Second triangle</td>
+<td style="text-align: left;"><span class="blue">a</span> × unit</td>
+<td style="text-align: left;"><span class="blue">a</span> × unit</td>
+</tr>
+</tbody>
+</table>
+<p>We need the same check two times, so we make our own block, fit. It lets the player try again until the triangle is less than 10 steps away from its place:</p>
+<p><a href="https://mathegramming.web.app/try/snap-and-modules/triangle-game"><img src="../images/snap-and-modules/code-fit-block.png" class="img-fluid" style="width:53.0%" alt="The block fit"></a></p>
+<p>Here is the whole game. The block Baudhāyana triples gives the first 10 triples (how to find them is in the chapter on squares). We pick one of them at random, so the triangles change each time you play. At the end, step 4 of the proof draws the square <span class="olive"><span class="math inline">\(c^2\)</span></span> around what the player has made.</p>
+<p><a href="https://mathegramming.web.app/try/snap-and-modules/triangle-game"><img src="../images/snap-and-modules/code-triangle-game.png" class="img-fluid" style="width:78.0%" alt="Script of the whole triangle game"></a></p>
+<p><video src="../images/snap-and-modules/triangle-game.mp4" class="img-fluid" style="width:70.0%" controls=""><a href="../images/snap-and-modules/triangle-game.mp4">Video</a></video></p>
 </section>
-<section id="step-4-does-it-fit" class="level3" data-number="2.3.4">
-<h3 data-number="2.3.4" class="anchored" data-anchor-id="step-4-does-it-fit"><span class="header-section-number">2.3.4</span> Step 4: Does it fit?</h3>
-<p>The computer has to know where the triangle belongs. Look at the right angle of the triangle. It starts at the bottom left corner of the proof. It has to move <span class="blue">a units</span> to the right and <span class="green">b units</span> up. This gives the place:</p>
-<p>x = -200 + <span class="blue">a</span> × unit</p>
-<p>y = -150 + <span class="green">b</span> × unit</p>
-<p>If the player puts the triangle less than 10 steps away from this place we accept it. Otherwise they try again. We need the same thing for the second triangle. If a part of your code repeats, make it a block of your own. Here is the block fit:</p>
-<p><img src="../images/snap-and-modules/code-fit-block.png" class="img-fluid" style="width:53.0%"></p>
-<p>It has three inputs: the shape, and the x and y of the place where it belongs. Now it does not matter which triangle it is, or what a and b are.</p>
-</section>
-<section id="the-whole-game" class="level3" data-number="2.3.5">
-<h3 data-number="2.3.5" class="anchored" data-anchor-id="the-whole-game"><span class="header-section-number">2.3.5</span> The whole game</h3>
-<p>The second triangle has its right angle at the bottom right corner of the proof. Its base goes to the left, so we write the base as 0 - a. Can you explain where it has to go, by looking at the script?</p>
-<p>At the end, step 4 of the proof draws the square <span class="olive"><span class="math inline">\(c^2\)</span></span> around what the player has made.</p>
-<p><img src="../images/snap-and-modules/code-game-whole.png" class="img-fluid" style="width:78.0%"></p>
-<p><video src="../images/snap-and-modules/game-played.mp4" class="img-fluid" style="width:70.0%" controls=""><a href="../images/snap-and-modules/game-played.mp4">Video</a></video></p>
-</section>
-<section id="make-it-your-own" class="level3" data-number="2.3.6">
-<h3 data-number="2.3.6" class="anchored" data-anchor-id="make-it-your-own"><span class="header-section-number">2.3.6</span> Make it your own</h3>
+<section id="make-it-your-own" class="level3" data-number="2.3.4">
+<h3 data-number="2.3.4" class="anchored" data-anchor-id="make-it-your-own"><span class="header-section-number">2.3.4</span> Make it your own</h3>
 <ul>
-<li><p>Give c and ask for a or b. What do you need to change?</p></li>
-<li><p>The variable result has two items: if the answer was right, and the number of tries. Use it to give points.</p></li>
 <li><p>Make it harder: how close should the triangle be?</p></li>
 <li><p>Turn the triangle before the player gets it. While you move it, the key r turns it one way and l the other. What else does fit have to check now?</p></li>
-<li><p>Many blocks in this book have a step, so you can stop them at the question. Choose one, and make a game for a friend.</p></li>
+<li><p>Many blocks in this book have a step, so you can stop them before the answer. Choose one, and make a game for a friend.</p></li>
 </ul>
 <p>Knowing maths should help you predict rather than guess: you did not try out where the triangle goes, you worked it out from a and b.</p>
 
