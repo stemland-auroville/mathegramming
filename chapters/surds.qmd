@@ -6,7 +6,7 @@
 
 ## What is *bujha, koti, karna*?
 
-We saw Baudhayana -800 C.E. worked on sulba sutras. One of the things he presented is the Baudhayana-Pythaogrean Theorem which allows for finding the *diagonal* of a rectangle ([*karna* say *c*]{.violet}) as the square root of the sum of the squares of the two sides (*bhuja* or *base say b* and *koti* or *height* say *a*). We can also look at it as a triangle with sides *bhuja* and *koti* and *karna* is the *hypotenuse*.
+We saw Baudhayana -800 C.E. worked on sulba sutras. One of the things he presented is the Baudhayana-Pythagorean theorem which allows for finding the *diagonal* of a rectangle ([*karna* say *c*]{.violet}) as the square root of the sum of the squares of the two sides (*bhuja* or *base say b* and *koti* or *height* say *a*). We can also look at it as a triangle with sides *bhuja* and *koti* and *karna* is the *hypotenuse*.
 
 ![](../images/surds/code-karna-of-rectangle-formula.png){width="78%"}
 

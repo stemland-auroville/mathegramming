@@ -16,7 +16,7 @@ The introduction of formal maths was originally in part done during colonization
 
 In this book we will also reflect on some things in history that you have missed in regular text books including Mathematics done in India. We do this for three reasons - One, it honors the source which gave us our current system of efficient arithmetic. Two, most of these are visual and make math normal before some were lost in translation. Three, to free your mind of the left over colonization and develop the kind of mind that created these beautiful visual ideas.
 
-Let's take an example to understand how the history of Mathematics is philosophical and how formal mathematics does not recognize visual proof (Pratyaksha praman) of Baudhayana-Pythagoras theorem. Baudhayana estimated to have lived in -800 CE. Pythagoras is estimated to have lived in -500 CE. Baudhayana had already stated the theorem as the diagonal *c* of *a* rectangle of sides *a*, *b* is $c = \sqrt{a^{2} + b^{2}}$. He also gave the square root of 2 accurate to 5 places of decimal.
+Let's take an example to understand how the history of Mathematics is philosophical and how formal mathematics does not recognize visual proof (Pratyaksha praman) of Baudhayana-Pythagorean theorem. Baudhayana estimated to have lived in -800 CE. Pythagoras is estimated to have lived in -500 CE. Baudhayana had already stated the theorem as the diagonal *c* of *a* rectangle of sides *a*, *b* is $c = \sqrt{a^{2} + b^{2}}$. He also gave the square root of 2 accurate to 5 places of decimal.
 
 Why then is this theorem given the name Pythagoras theorem (recently in NIOS books called *Baudhayana-Pythagoras theorem*)? Visual proofs also existed before Pythagoras. Presumably, he did more than state the theorem, he must have given a better proof.
 
@@ -28,7 +28,7 @@ Here is one visual proof from India. Play with it using the show Yuktibhasha pro
 
 This is called a visual proof i.e. proof you can see. Since you can see it, it is not unreal and hence is not considered formal maths. You can change the lengths of $a$ and $b$ in the script and see that the rule still holds not only for specific sides picked in the beginning, but in general. This allows you to generalize the concept as well. To come up with such an elegant and visual proof also used logic, unlike the claim that normal math does not use logic.
 
-**Generalization** is important in maths. It allows you to see a few examples and be able to apply it to a situation you had not encountered yet. In the visualization example of the *Baudhayana-Pythagoras theorem* you can create or imagine how the $a^{2}$ and $b^{2}$ images may change as you change the lengths of *a* and *b.* At some point you also see if *b\>a* then the roles of *a* and *b* are flipped.
+**Generalization** is important in maths. It allows you to see a few examples and be able to apply it to a situation you had not encountered yet. In the visualization example of the *Baudhayana-Pythagorean theorem* you can create or imagine how the $a^{2}$ and $b^{2}$ images may change as you change the lengths of *a* and *b.* At some point you also see if *b\>a* then the roles of *a* and *b* are flipped.
 
 Of course, you may be curious what formal proof Pythagoras gave to get his name on the theorem. Sadly, there is no known formal proof given by Pythagoras. Why was then the credit of the theorem given to him then?
 

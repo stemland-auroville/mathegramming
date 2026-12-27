@@ -98,11 +98,11 @@ $85^{2} = 72,25$ where 72=8x(8+1).
 
 As the given number is \> 72,25 and hence the result is the larger number 88.
 
-One question could be where would these squares and square roots be used. While there are many uses. We could start with the -800 C.E. Baudhayana-Pythaogrean Theorem which allows for finding the diagonal of a rectangle (*karna*) as the square root of the squares of the two sides (*bhuja* and *koti*). As we can currently deal with only whole number squares we will look only at Baudhayana-Pythaogrean triples.
+One question could be where would these squares and square roots be used. While there are many uses. We could start with the -800 C.E. Baudhayana-Pythagorean theorem which allows for finding the diagonal of a rectangle (*karna*) as the square root of the squares of the two sides (*bhuja* and *koti*). As we can currently deal with only whole number squares we will look only at Baudhayana-Pythagorean triples.
 
 **What are Baudhayana-Pythagorean Triples?**
 
-Baudhayana-Pythagorean Triples are sets of three positive integers that satisfy the Baudhayana-Pythagoras theorem, expressed as:
+Baudhayana-Pythagorean triples are sets of three positive integers that satisfy the Baudhayana-Pythagorean theorem, expressed as:
 
 a^2^ + b^2^ = c^2^
 
