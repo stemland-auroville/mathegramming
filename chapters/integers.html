@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-9ab1e802fcc5a5a6562897c68c24e72e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -194,7 +194,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/divisibility-lcm-gcd.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Divisibility, LCM and GCD</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Divisibility, LCM and HCF</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -274,6 +274,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#integer-number-line-subtraction" id="toc-integer-number-line-subtraction" class="nav-link" data-scroll-target="#integer-number-line-subtraction"><span class="header-section-number">6.5</span> Integer Number line: Subtraction</a></li>
   <li><a href="#integer-multiplication" id="toc-integer-multiplication" class="nav-link" data-scroll-target="#integer-multiplication"><span class="header-section-number">6.6</span> Integer Multiplication</a></li>
   <li><a href="#integer-division" id="toc-integer-division" class="nav-link" data-scroll-target="#integer-division"><span class="header-section-number">6.7</span> Integer Division</a></li>
+  <li><a href="#integers-with-brackets" id="toc-integers-with-brackets" class="nav-link" data-scroll-target="#integers-with-brackets"><span class="header-section-number">6.8</span> Integers with Brackets</a></li>
   </ul>
 </nav>
     </div>
@@ -516,6 +517,26 @@ ul.task-list li input[type="checkbox"] {
 <p>For a staircase with a step height of 3, how many steps do we need to get to -15.</p>
 <p>Obviously, going forward will give you a positive number and in this case we need to take 5 backward steps or -5.</p>
 <p>Can you make projects for the same based on what you have learned?</p>
+</section>
+<section id="integers-with-brackets" class="level2" data-number="6.8">
+<h2 data-number="6.8" class="anchored" data-anchor-id="integers-with-brackets"><span class="header-section-number">6.8</span> Integers with Brackets</h2>
+<p>What is 2 - (3 - 5)?</p>
+<p>A bracket tells us to treat everything inside it as one number. So first we find what is inside the bracket, and then we subtract it.</p>
+<p><span class="red">3</span> - <span class="red">5</span> = <span class="black">-2</span></p>
+<p><span class="red">2</span> - (<span class="black">-2</span>) = <span class="red">2</span> + <span class="red">2</span> = <span class="red">4</span></p>
+<p>Let’s see this with tokens. The box around the tokens is the bracket.</p>
+<p><a href="https://mathegramming.web.app/try/integers/tokens-brackets-2-minus-3-minus-5"><img src="../images/integers/code-tokens-brackets-2-minus-3-minus-5.png" class="img-fluid" style="width:71.0%" alt="show integers 2 - (3 - 5) as tokens"></a></p>
+<p><video src="../images/integers/tokens-brackets-2-minus-3-minus-5.mp4" class="img-fluid" style="width:70.0%" controls=""><a href="../images/integers/tokens-brackets-2-minus-3-minus-5.mp4">Video</a></video></p>
+<p>Inside the box, the minus flips the <span class="red">5 red</span> tokens to <span class="black">5 black</span>. Now <span class="red">3 red</span> and <span class="black">3 black</span> are zero pairs, so <span class="black">2 black</span> tokens are left in the box. The minus in front of the box flips these <span class="black">2 black</span> tokens to <span class="red">2 red</span>. Together with the first <span class="red">2 red</span> tokens we have <span class="red">4 red</span> tokens, i.e.&nbsp;<span class="red">4</span>.</p>
+<p>Now let’s see the same on the number line.</p>
+<p><a href="https://mathegramming.web.app/try/integers/number-line-brackets-2-minus-3-minus-5"><img src="../images/integers/code-number-line-brackets-2-minus-3-minus-5.png" class="img-fluid" style="width:71.0%" alt="show integers 2 - (3 - 5) on the number line"></a></p>
+<p><video src="../images/integers/number-line-brackets-2-minus-3-minus-5.mp4" class="img-fluid" style="width:60.0%" controls=""><a href="../images/integers/number-line-brackets-2-minus-3-minus-5.mp4">Video</a></video></p>
+<p>The first arrow goes <span class="red">2</span> steps forward. The two arrows in the box are the numbers in the bracket, <span class="red">3</span> and <span class="black">-5</span>. The minus in front of the box turns both of them around. So <span class="red">3</span> now goes <span class="black">3 steps backward</span>, from 2 to -1, and <span class="black">-5</span> now goes <span class="red">5 steps forward</span>, from -1 to 4. We reach <span class="red">4</span> again.</p>
+<p>So a minus in front of a bracket flips <strong>every</strong> number inside it:</p>
+<p>2 - (3 - 5) = <span class="red">2</span> + <span class="black">(-3)</span> + <span class="red">5</span> = <span class="red">4</span></p>
+<p>A common mistake is to flip only the first number and write 2 - 3 - 5. This is <span class="black">-6</span> and not <span class="red">4</span>. Change the script to <code>2 - 3 - 5</code> and compare.</p>
+<p>What happens if there is a plus in front of the bracket? Try <code>2 + (3 - 5)</code> in the script. Does the plus flip the number in the bracket?</p>
+<p>Now make your own question with a bracket. Guess the answer first and then run the script to check.</p>
 
 
 </section>

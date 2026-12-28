@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-9ab1e802fcc5a5a6562897c68c24e72e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -223,7 +223,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/divisibility-lcm-gcd.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Divisibility, LCM and GCD</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Divisibility, LCM and HCF</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -343,7 +343,11 @@ window.Quarto = {
 <h3 data-number="4.1.1" class="anchored" data-anchor-id="addition"><span class="header-section-number">4.1.1</span> Addition</h3>
 <p><em>In the decimal system why do you add from right to left?</em></p>
 <p>When you bundle 10 ones you get a ten, if you bundle 10 tens you get a hundred and so on. When you add right to left you can account for the bundling as you add. You may call the bundling “carry” i.e.&nbsp;you carry the bundling into the next significant digit. This makes the addition efficient as only one round of additions is required.</p>
-<p>However, if you add from <em>left to right</em> you will need to add these carries again, but, it is not wrong. In fact, when need a <strong>quick estimate</strong> this is how people add. Take 664+373=1037. If you wanted to get a quick estimate of the result you see that the result is &gt; 600+300=900, then the next step gets you 60+70=130 so 1030 so far and then 4+3=7 so 1037. Each step lets you reduce the error, but you start with closer to the result rather than further from it. Have you ever used estimates to check if any big errors may have been made?</p>
+<p>Let’s see this with blocks for 664+373.</p>
+<p><a href="https://mathegramming.web.app/try/four-operations/add-664-plus-373-blocks"><img src="../images/four-operations/code-add-664-plus-373-blocks.png" class="img-fluid" style="width:72.0%" alt="show dienes 664 + 373"></a></p>
+<p><video src="../images/four-operations/add-664-plus-373-blocks.mp4" class="img-fluid" style="width:55.0%" controls=""><a href="../images/four-operations/add-664-plus-373-blocks.mp4">Video</a></video></p>
+<p>The <span class="orange">ones</span> give <span class="orange">4+3=7</span>, so there is nothing to bundle. The <span class="blue">tens</span> give <span class="blue">6+7=13 tens</span>. Ten of them are bundled into <span class="green">1 hundred</span> and <span class="blue">3 tens</span> stay. Now there are <span class="green">1+6+3=10 hundreds</span>, which are bundled into <span class="purple">1 thousand</span>. The result is <span class="purple">1</span><span class="green">0</span><span class="blue">3</span><span class="orange">7</span>.</p>
+<p>However, if you add from <em>left to right</em> you will need to add these carries again, but, it is not wrong. In fact, when we need a <strong>quick estimate</strong> this is how people add. Take 664+373=1037. If you wanted to get a quick estimate of the result you see that the result is &gt; <span class="green">600</span>+<span class="green">300</span>=<span class="green">900</span>, then the next step gets you <span class="blue">60</span>+<span class="blue">70</span>=130 so 1030 so far and then <span class="orange">4</span>+<span class="orange">3</span>=<span class="orange">7</span> so 1037. Each step lets you reduce the error, but you start with closer to the result rather than further from it. Have you ever used estimates to check if any big errors may have been made?</p>
 <p>Quickly check if the any of the following are very wrong:</p>
 <p>3278+4829=7107</p>
 <p>4398+ 332=4730</p>
@@ -355,6 +359,12 @@ window.Quarto = {
 <p>8352334+3423425=</p>
 <p>5434523+2342342=</p>
 <p>345345+2325256=</p>
+<p>Now try some random questions. The script asks 5 questions with 4-digit numbers. Start with the largest digit i.e.&nbsp;first add the <span class="purple">thousands</span>, then the <span class="green">hundreds</span> and stop there. Type your estimate. You don’t need the exact answer, the script accepts any estimate within 200 of it. If you are further away, it asks you to try again. Then it writes the exact answer next to your estimate.</p>
+<p><a href="https://mathegramming.web.app/try/four-operations/estimate-sums-5-questions"><img src="../images/four-operations/code-estimate-sums-5-questions.png" class="img-fluid" style="width:82.0%" alt="ask Estimate a + b until answer is a + b within 200"></a></p>
+<p><img src="../images/four-operations/estimate-sums-5-questions.png" class="img-fluid" style="width:65.0%"></p>
+<p>The questions are different each time you run it. Look at your 5 estimates. Were they above or below the exact answer? Why?</p>
+<p>If you add only the thousands and the hundreds, how far can you be from the exact answer? Is within 200 always enough?</p>
+<p>When this becomes easy, change the 200 to 20. Up to which digit do you need to add now?</p>
 <p>You can create projects for addition of two numbers showing the bundling process to a higher digit for the first few place values. The visualization should help you generalize the logic of bundling any digit and moving to the next higher place value digit.</p>
 </section>
 <section id="subtraction" class="level3" data-number="4.1.2">
@@ -362,7 +372,22 @@ window.Quarto = {
 <p>When subtracting too we subtract right to left. This is to ensure that if we didn’t have enough we will be able to unbundle as we go along. You might be calling this borrow.</p>
 <p>Are you able to do subtraction in your mind when there is unbundling involved?</p>
 <p>How do you do 73 - 57? Do you think of the first number as 60+13 and subtract 50+7 get 10+6=16?</p>
+<p>Here is the same with blocks.</p>
+<p><a href="https://mathegramming.web.app/try/four-operations/subtract-73-minus-57-blocks"><img src="../images/four-operations/code-subtract-73-minus-57-blocks.png" class="img-fluid" style="width:77.0%" alt="show dienes 73 - 57"></a></p>
+<p><video src="../images/four-operations/subtract-73-minus-57-blocks.mp4" class="img-fluid" style="width:40.0%" controls=""><a href="../images/four-operations/subtract-73-minus-57-blocks.mp4">Video</a></video></p>
+<p>There are only <span class="orange">3 ones</span> and we need to take away <span class="orange">7</span>. So <span class="blue">1 ten</span> is unbundled into <span class="orange">10 ones</span>. Now we have <span class="blue">6 tens</span> and <span class="orange">13 ones</span>. Take away <span class="orange">7 ones</span> and <span class="blue">5 tens</span>, and we have <span class="blue">1 ten</span> and <span class="orange">6 ones</span> i.e.&nbsp;<span class="blue">1</span><span class="orange">6</span>.</p>
 <p>Another way is to round 57 to the higher 10s i.e.&nbsp;60 subtract this and later add 3 to the result. When you subtract 60 from 73 to get 13, adding 3 gives 16. Use the method you find easier and faster when doing mental math.</p>
+<p><strong>Can we estimate a subtraction from left to right too?</strong></p>
+<p>Yes, we again start with the largest digit. Take 8352-4673:</p>
+<p><span class="purple">8000</span>-<span class="purple">4000</span> = <span class="purple">4000</span></p>
+<p><span class="green">300</span>-<span class="green">600</span> is 300 less than zero, so go back by 300: 4000-300 = 3700</p>
+<p><span class="blue">50</span>-<span class="blue">70</span> is 20 less than zero, so go back by 20: 3700-20 = 3680</p>
+<p><span class="orange">2</span>-<span class="orange">3</span> is 1 less than zero, so go back by 1: 3680-1 = 3679</p>
+<p>There was no need to unbundle. The first step already told us that the answer is around 4000 and each step brought us closer. (We will see more about numbers less than zero in the chapter on integers.)</p>
+<p>Try 5 random questions with 4-digit numbers. Subtract the <span class="purple">thousands</span> and then the <span class="green">hundreds</span>, and type your estimate.</p>
+<p><a href="https://mathegramming.web.app/try/four-operations/estimate-differences-5-questions"><img src="../images/four-operations/code-estimate-differences-5-questions.png" class="img-fluid" style="width:79.0%" alt="ask Estimate a - b until answer is a - b within 100"></a></p>
+<p><img src="../images/four-operations/estimate-differences-5-questions.png" class="img-fluid" style="width:62.0%"></p>
+<p>This time the script accepts an estimate only if it is within 100 of the exact answer, but in addition we allowed 200. Can you find out why 100 is enough here?</p>
 <p>You can create projects for subtraction of two numbers showing the unbundling process to a lower digit if you like. You can only visualize a few digits, but it should help you generalize that in any place value one digit from the higher place value will give 10 of the current.</p>
 </section>
 <section id="multiplication" class="level3" data-number="4.1.3">
