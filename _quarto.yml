@@ -6,7 +6,6 @@ project:
     - images/logo/mathegramming-logo-long.svg
     - images/logo/mathegramming-app-icon.svg
     - library/numbers.xml
-    - library/numbers.docx
 
 book:
   title: "Mathegramming"

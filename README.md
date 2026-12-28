@@ -69,7 +69,7 @@ The site address is <https://stemland-auroville.github.io/mathegramming/>, unles
 | `chapters/` | One file per chapter, plus the acknowledgements, project index, glossary and references |
 | `images/` | Figures, in one folder per chapter |
 | `scripts/` | The Snap! script behind each picture, in one folder per chapter |
-| `library/` | The latest Snap! numbers library (`numbers.xml`, now v41) and its guide (`numbers.docx`, now v40) |
+| `library/` | The latest Snap! numbers library (`numbers.xml`), now v41. Its guide is the [online help](https://stemland-auroville.github.io/mathegrammingapp/) |
 | `styles.css` | The Open button next to every script picture that links to the app |
 | `references.bib` | Bibliography |
 
@@ -77,7 +77,7 @@ The site address is <https://stemland-auroville.github.io/mathegramming/>, unles
 
 - Edit the `.qmd` files directly. They are now the working source of the book.
 - The original Word document belongs in `books/`, which git ignores.
-- When there is a new version of the numbers library, replace both files in `library/`, keep their names, and change the version number in the table above.
+- When there is a new version of the numbers library, replace `library/numbers.xml`, keep its name, and change the version number in the table above.
 - The project index is a fixed list. Update `chapters/project-index.qmd` when you add, change or remove a project link.
 - A project link with a QR code is written twice: a link for the web and a QR image for PDF. If the address changes, replace the QR image too.
 

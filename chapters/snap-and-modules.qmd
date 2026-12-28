@@ -51,7 +51,7 @@ If you have not used Scratch or Snap! before, start with the challenges on our w
 ::: {.callout-note}
 ## If you want to use only Snap!
 
-You can also work directly in [Snap!](https://snap.berkeley.edu/) from Berkeley. Download the latest library, [numbers.xml](../library/numbers.xml){download="numbers.xml"}, and its documentation, [numbers.docx](../library/numbers.docx){download="numbers.docx"}. In Snap! choose "Import..." in the file menu and pick numbers.xml.
+You can also work directly in [Snap!](https://snap.berkeley.edu/) from Berkeley. Download the latest library, [numbers.xml](../library/numbers.xml){download="numbers.xml"}. The [online help](https://stemland-auroville.github.io/mathegrammingapp/) explains its blocks. In Snap! choose "Import..." in the file menu and pick numbers.xml.
 
 This will be slower and less convenient than the app. You need to load the library again for every new project. When you save, Snap! saves the entire library (about 2 MB) along with your scripts in the project, so your file is bigger and takes longer to save, open and share.
 :::
