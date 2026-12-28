@@ -5,4 +5,6 @@ Projects and links given in the book, by chapter.
 ## The Mathegramming App {.unnumbered}
 
 - The Mathegramming App: [Open the app](https://mathegramming.web.app/)
+- The Mathegramming App for Android phones: [Install the app](https://drive.google.com/file/d/1hJa2xSDMSc61j8kkvlS0YH0g0wzmi9Sl/view)
+- Online help for the app: [Open the help](https://stemland-auroville.github.io/mathegrammingapp/)
 - Challenges to learn Snap!: [Open the link](https://www.auraauro.com/learn-snap/)

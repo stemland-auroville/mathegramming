@@ -69,7 +69,7 @@ The site address is <https://stemland-auroville.github.io/mathegramming/>, unles
 | `chapters/` | One file per chapter, plus the acknowledgements, project index, glossary and references |
 | `images/` | Figures, in one folder per chapter |
 | `scripts/` | The Snap! script behind each picture, in one folder per chapter |
-| `library/` | The latest Snap! numbers library (`numbers.xml`) and its guide (`numbers.docx`), now v40 |
+| `library/` | The latest Snap! numbers library (`numbers.xml`, now v41) and its guide (`numbers.docx`, now v40) |
 | `styles.css` | The Open button next to every script picture that links to the app |
 | `references.bib` | Bibliography |
 

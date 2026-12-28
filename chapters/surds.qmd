@@ -64,7 +64,7 @@ $1.4^{2} = 1.96$ (As $14^{2} = 196$)
 
 [![](../images/surds/code-square-1pt4-equals-1pt96-area.png){width="77%" fig-alt="draw number grid 1.4 x 1.4"}](https://mathegramming.web.app/try/surds/square-1pt4-equals-1pt96-area)
 
-![](../images/surds/square-1pt4-equals-1pt96-area.png){width="65%"}
+![](../images/surds/square-1pt4-equals-1pt96-area.png){width="76%"}
 
 $1.5^{2}$ crosses 2 and the length is between 1.4 and 1.5.
 

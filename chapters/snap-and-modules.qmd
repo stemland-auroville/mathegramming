@@ -15,7 +15,7 @@
 
 A visual programming language + visual environment is easy to learn (called a **low floor**) and you may have used Scratch and Snap!. Most schools in India introduce Scratch by the 6th Grade as part of their curriculum as per NEP 2020. You may have created a story with characters (sprites) on a background (like a stage) or an interactive game. In this book we need more, to deal with the complexity needed for a **high ceiling**.
 
-This book comes with its own app, the [Mathegramming App](https://mathegramming.web.app/). It is built on Snap!, a visual programming language from Berkeley. On a computer you can run it directly from the website. On a phone you can even install the Mathegramming phone-friendly app. The phone can also use the website, but it is less convenient. The blocks used in this book are already built into the app.
+This book comes with its own app, the [Mathegramming App](https://mathegramming.web.app/). It is built on Snap!, a visual programming language from Berkeley. On a computer you can run it directly from the website. On an Android phone you can even [install the phone-friendly Mathegramming App](https://drive.google.com/file/d/1hJa2xSDMSc61j8kkvlS0YH0g0wzmi9Sl/view). The phone can also use the website, but it is less convenient. The blocks used in this book are already built into the app.
 
 ::: {.callout-note}
 ## Note to adults
@@ -44,7 +44,7 @@ The blocks made for this book are in five groups:
 | **Decimals and percent** | show decimals on a scale or graph paper, fill a bar with percentages |
 | **Graphs and surds** | plot graphs, use drawing tools, show a visual proof |
 
-Click on a group to see its blocks. To know more about a block, drag it next to your script, right-click it and choose "Help".
+Click on a group to see its blocks. To know more about a block, drag it next to your script, right-click it and choose "Help". The [online help](https://stemland-auroville.github.io/mathegrammingapp/) explains the app and all its blocks.
 
 If you have not used Scratch or Snap! before, start with the challenges on our website: [learn-snap](https://www.auraauro.com/learn-snap/).
 
