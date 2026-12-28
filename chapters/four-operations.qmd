@@ -378,7 +378,7 @@ Let's get back to the Indian decimal system.
 
 ### Division
 
-Division is the complement of multiplication. We looked at multiplication as the area of a rectangle given the rows and columns (or length and breath). In division we are give the area and the row and we find out how many columns are there. Alternatively, we are given the area and columns and we look for the number or rows. The place value system makes division very efficient as well.
+Division is the complement of multiplication. We looked at multiplication as the area of a rectangle given the rows and columns (or length and breadth). In division we are give the area and the row and we find out how many columns are there. Alternatively, we are given the area and columns and we look for the number or rows. The place value system makes division very efficient as well.
 
 The division of numbers may not always give a whole number. In the process of division e.g. dividing by a single digit number, one of the issues I have observed is that at times some learners miss the place value of the digit being divided. There are also some simple shortcuts and understanding of divisibility rules that learners miss. Let's look at some of these.
 

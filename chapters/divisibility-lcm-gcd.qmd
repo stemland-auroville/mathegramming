@@ -1,7 +1,7 @@
 # Divisibility, LCM and HCF
 
 ```{=html}
-<style>.blue{color:#1978DC} .orange{color:#EB8200} .green{color:#1E961E} .purple{color:#6E3CBE} .amber{color:#AC8925} .grey{color:#616161} .black{color:#000;font-weight:700}</style>
+<style>.blue{color:#1978DC} .orange{color:#EB8200} .green{color:#1E961E} .purple{color:#6E3CBE} .amber{color:#AC8925} .grey{color:#616161} .black{color:#000;font-weight:700} .lowest-volume tbody tr:first-child>*{--bs-table-bg:#FFE3B8;--bs-table-bg-state:#FFE3B8;background-color:#FFE3B8}</style>
 ```
 
 ## Divisibility Rules
@@ -272,7 +272,19 @@ For addition and subtraction of fractions we need the fractions to be the same s
 
 ![](../images/divisibility-lcm-gcd/add-2by5-plus-1by3-cross-multiply.png){width="78%"}
 
-However, quite often there are common factors and knowing the smallest denominator allows numbers to stay small and allows easier calculations. The lowest common multiple (LCM) refers to the smallest (lowest) number that both numbers (common) have in their tables (multiple). The largest factor that was common is termed as the highest common factor (HCF).
+However, quite often there are common factors and knowing the smallest denominator allows numbers to stay small and allows easier calculations. The lowest common multiple (LCM) refers to the smallest (lowest) number that both numbers (common) have in their tables (multiple).
+
+Let's see the tables of 12 and 18 as rows of beads. Each group of beads in the first row has [12]{.orange} beads, and each group in the second row has [18]{.blue} beads. The end of each group is the next number in the table.
+
+[![](../images/divisibility-lcm-gcd/code-beads-common-multiples-12-and-18.png){width="70%" fig-alt="show common multiples 12, 18"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/beads-common-multiples-12-and-18)
+
+![](../images/divisibility-lcm-gcd/beads-common-multiples-12-and-18.png){width="72%"}
+
+The rows first end together at 36, after 3 groups of [12]{.orange} and 2 groups of [18]{.blue}. So 36 is the LCM of 12 and 18.
+
+If we keep adding beads, where will the rows end together the next time? Guess the LCM of two numbers of your own and then put them in the script to check.
+
+The largest factor that is common to both numbers is termed as the highest common factor (HCF).
 
 Explore the prime factor circles in Snap! with the block show factor circles. Take the numbers 12 and 18, and then try your own numbers.
 
@@ -316,17 +328,25 @@ Use the above method to solve the following. What kinds of fractions can you sho
 
 There are many other situations where HCF and LCM can be used where there can be common factors.
 
-1)  Common beat: If 4 people clap every 2, 3, 4, 5, 6 seconds. If they start together when will they all clap together. Then we see that the LCM of 60 is when they all clap together. The HCF of 1 indicates a beat that every one second there will be a clap and if the next beat is added we can add it anywhere.
+1)  Common beat: Three people clap, the first every [2 seconds]{.orange}, the second every [3 seconds]{.blue} and the third every [4 seconds]{.green}. If they start together when will they all clap together? Let each bead be 1 second. Each person claps at the end of each group of beads.
 
-2)  When tiling a floor the HCF between the length and breath indicates the largest square time that can be used to fit in the space without cutting or splicing making the layout look neat e.g. if the length is 100 ft and breath is 15 ft then a 5ft square tile is the largest time that will fit perfectly. There will be LCM/HCF = 300/5 = 60 tiles.
+    [![](../images/divisibility-lcm-gcd/code-beads-common-beat-2-3-4.png){width="70%" fig-alt="show common multiples 2, 3, 4"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/beads-common-beat-2-3-4)
 
-3)  A similar situation is when fencing a the HCF allows you to determining the maximum even distance all around the fence.
+    ![](../images/divisibility-lcm-gcd/beads-common-beat-2-3-4.png){width="61%"}
+
+    They all clap together after 12 seconds, which is the LCM of [2]{.orange}, [3]{.blue} and [4]{.green}.
+
+    Now if 5 people clap every 2, 3, 4, 5, 6 seconds, the LCM of 60 is when they all clap together. Put these numbers in the script to see it. The HCF of 1 means that the claps have no common beat longer than 1 second. If the HCF was 2, e.g. for 2, 4 and 6 seconds, then all the claps would fall on a beat of 2 seconds.
+
+2)  When tiling a floor the HCF between the length and breadth indicates the largest square tile that can be used to fit in the space without cutting or splicing making the layout look neat e.g. if the length is 100 ft and breadth is 15 ft then a 5ft square tile is the largest tile that will fit perfectly. There will be LCM/HCF = 300/5 = 60 tiles.
+
+3)  A similar situation is when fencing a field. The HCF of the sides allows you to determine the maximum even distance between the posts all around the fence.
 
 4)  When scheduling recurring events the LCM can help in ensuring a new recurring event does not clash with earlier recurring events.15 days and every tuesday. Then a weekly event will clash in LCM of 7 and 15 = 7x15=105 days. You can safely have the event for 3.5 months without clash and then change the day of the week to again avoid a clash for another 3.5 months.
 
 ## Visually understanding of LCM and HCF
 
-As we have seen before factorization is a process of showing a composite number as area into a rectangle length and breath. The HCF of two numbers is the common factor and can form a common length in which the numbers form the area linked with the length. Further, the LCM is the smallest volume cuboid created with the surface area of the two rectangles.
+As we have seen before factorization is a process of showing a composite number as area into a rectangle length and breadth. The HCF of two numbers is the common factor and can form a common length in which the numbers form the area linked with the length. Further, the LCM is the smallest volume cuboid created with the surface area of the two rectangles.
 
 Take the example of the two numbers 18 and 12. The HCF [6]{.green} conveys the [common height]{.green} and [18]{.blue} and [12]{.orange} signify the two areas shown of the cuboid. The LCM of 36 is the smallest volume with these two surface areas on two ides.
 
@@ -342,11 +362,28 @@ Let's take another example of two numbers 24, 36 representing the area of the tw
 
 ![](../images/divisibility-lcm-gcd/factor-circles-24-and-36.png){width="63%"}
 
-![](../images/divisibility-lcm-gcd/table-lcm-cuboid-volume-24-and-36.png){width="63%"}
+The height is a common factor of 24 and 36. The breadth is 24 ÷ height and the length is 36 ÷ height.
+
+::: {.lowest-volume}
+
+| Height (common factor) | Breadth (24 ÷ height) | Length (36 ÷ height) | Volume | Compared to the lowest |
+|:--:|:--:|:--:|:--:|:--:|
+| **12** | **2** | **3** | **72** | **lowest volume = LCM** |
+| 6 | 4 | 6 | 144 | 2 x 72 |
+| 4 | 6 | 9 | 216 | 3 x 72 |
+| 3 | 8 | 12 | 288 | 4 x 72 |
+| 2 | 12 | 18 | 432 | 6 x 72 |
+| 1 | 24 | 36 | 864 | 12 x 72 |
+
+: {tbl-colwidths="[22,20,20,14,24]"}
+
+:::
+
+The lowest volume is 72, the LCM of 24 and 36. We get it when the common height is the largest i.e. the HCF, 12. When the height is 2 times smaller, the breadth and the length are both 2 times larger, so the volume is 2 times larger.
 
 If we took the common height=2 (1/6 of the optimal)
 
-then the breath=12 (6x larger than optimal breath) and length=18 (6x larger than optimal length)
+then the breadth=12 (6x larger than optimal breadth) and length=18 (6x larger than optimal length)
 
 This gives a volume of 6x higher than the optimal volume (LCM).
 
