@@ -372,3 +372,39 @@ For a staircase with a step height of 3, how many steps do we need to get to -15
 Obviously, going forward will give you a positive number and in this case we need to take 5 backward steps or -5.
 
 Can you make projects for the same based on what you have learned?
+
+## Integers with Brackets
+
+What is 2 - (3 - 5)?
+
+A bracket tells us to treat everything inside it as one number. So first we find what is inside the bracket, and then we subtract it.
+
+[3]{.red} - [5]{.red} = [-2]{.black}
+
+[2]{.red} - ([-2]{.black}) = [2]{.red} + [2]{.red} = [4]{.red}
+
+Let's see this with tokens. The box around the tokens is the bracket.
+
+[![](../images/integers/code-tokens-brackets-2-minus-3-minus-5.png){width="71%" fig-alt="show integers 2 - (3 - 5) as tokens"}](https://mathegramming.web.app/try/integers/tokens-brackets-2-minus-3-minus-5)
+
+![](../images/integers/tokens-brackets-2-minus-3-minus-5.mp4){width="70%"}
+
+Inside the box, the minus flips the [5 red]{.red} tokens to [5 black]{.black}. Now [3 red]{.red} and [3 black]{.black} are zero pairs, so [2 black]{.black} tokens are left in the box. The minus in front of the box flips these [2 black]{.black} tokens to [2 red]{.red}. Together with the first [2 red]{.red} tokens we have [4 red]{.red} tokens, i.e. [4]{.red}.
+
+Now let's see the same on the number line.
+
+[![](../images/integers/code-number-line-brackets-2-minus-3-minus-5.png){width="71%" fig-alt="show integers 2 - (3 - 5) on the number line"}](https://mathegramming.web.app/try/integers/number-line-brackets-2-minus-3-minus-5)
+
+![](../images/integers/number-line-brackets-2-minus-3-minus-5.mp4){width="60%"}
+
+The first arrow goes [2]{.red} steps forward. The two arrows in the box are the numbers in the bracket, [3]{.red} and [-5]{.black}. The minus in front of the box turns both of them around. So [3]{.red} now goes [3 steps backward]{.black}, from 2 to -1, and [-5]{.black} now goes [5 steps forward]{.red}, from -1 to 4. We reach [4]{.red} again.
+
+So a minus in front of a bracket flips **every** number inside it:
+
+2 - (3 - 5) = [2]{.red} + [(-3)]{.black} + [5]{.red} = [4]{.red}
+
+A common mistake is to flip only the first number and write 2 - 3 - 5. This is [-6]{.black} and not [4]{.red}. Change the script to `2 - 3 - 5` and compare.
+
+What happens if there is a plus in front of the bracket? Try `2 + (3 - 5)` in the script. Does the plus flip the number in the bracket?
+
+Now make your own question with a bracket. Guess the answer first and then run the script to check.

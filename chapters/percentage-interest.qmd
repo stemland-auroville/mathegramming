@@ -46,6 +46,24 @@ There are a few ways to remember this. Half of 100 is 50 so $\frac{1}{2}$=50%. F
 
 Let's take a rope of some length, then divide it into 100 equal parts. The ratio of 1 piece to the whole rope is 1% of the rope, the ratio of 10 pieces to the whole rope is 10% of the rope, the ratio of 50 pieces to the whole rope is 50% of the rope.
 
+Another way to see a percentage is a square cut into 100 small squares, 10 rows of 10. The whole square is 100%, so each small square is 1% and each row is 10%.
+
+[![](../images/percentage-interest/code-hundred-square-25-percent.png){width="78%" fig-alt="fill bar as hundred square"}](https://mathegramming.web.app/try/percentage-interest/hundred-square-25-percent)
+
+![](../images/percentage-interest/hundred-square-25-percent.png){width="60%"}
+
+Here 25 squares are filled, i.e. 25%. This is 2 rows and a half. If you cut the big square into 4 equal parts, each part has 25 small squares, so $\frac{1}{4}$=25%.
+
+How many squares will $\frac{1}{8}$ fill? Change the 25 in the script to 12.5 and check with the table above.
+
+The whole square need not be 100. Let the whole square be 200. Then each small square is still 1%, but now it stands for 200/100 = 2.
+
+[![](../images/percentage-interest/code-hundred-square-65-percent-of-200.png){width="80%" fig-alt="fill bar as hundred square, 50, 10 and 5 percent of 200"}](https://mathegramming.web.app/try/percentage-interest/hundred-square-65-percent-of-200)
+
+![](../images/percentage-interest/hundred-square-65-percent-of-200.png){width="61%"}
+
+The blue part is 50% i.e. 5 rows, the yellow part is 10% i.e. 1 row and the green part is 5% i.e. half a row. Together 65 squares are filled. Each square is 2, so 65% of 200 is 65x2 = 130.
+
 Let's see a project in scratch where a few percentages of some number is given, using that the user has to achieve a given target number.
 
 [![](../images/percentage-interest/code-percent-game-398-start-0.png){width="76%" fig-alt="fill bar"}](https://mathegramming.web.app/try/percentage-interest/percent-game-398-start-0)

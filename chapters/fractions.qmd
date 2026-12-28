@@ -106,6 +106,36 @@ Change the fraction in the script to see the equivalent fractions of your own fr
 
 This is of course the idea of finding the smallest denominator that is a multiple of both the denominators. This is referred to as the least common multiple (LCM) of the denominators. Invariably, this requires factorization and the need to know divisibility rules.
 
+### Fractions as Bars and the Number Line
+
+We can also show a fraction as a part of a bar. Let the full bar be 1. If we place a number line of the same length below the bars, we can see where each fraction is on the number line.
+
+[![](../images/fractions/code-bars-1by2-2by4-3by4-on-number-line.png){width="75%" fig-alt="draw fraction 1/2, 2/4 and 3/4 as bars"}](https://mathegramming.web.app/try/fractions/bars-1by2-2by4-3by4-on-number-line)
+
+![](../images/fractions/bars-1by2-2by4-3by4-on-number-line.png){width="67%"}
+
+The filled part of each bar ends exactly at its place on the number line. The bars for ½ and 2/4 end at the same place. They are equivalent fractions, two names for the same number. The bar for ¾ ends further to the right so ¾ is bigger than ½.
+
+So a fraction is a number just like 0 and 1, and it has its own place in the gap between them.
+
+We can add fractions by placing the pieces one after the other.
+
+[![](../images/fractions/code-bars-add-1by2-plus-1by4.png){width="78%" fig-alt="draw fraction 1/2 + 1/4 as a bar"}](https://mathegramming.web.app/try/fractions/bars-add-1by2-plus-1by4)
+
+![](../images/fractions/bars-add-1by2-plus-1by4.png){width="67%"}
+
+The ½ piece ends at 2/4. The ¼ piece starts there and ends at ¾. So ½ + ¼ = 2/4 + ¼ = ¾.
+
+What about an improper fraction like 7/4? One bar is only 4/4, so we need a second bar.
+
+[![](../images/fractions/code-bar-7by4-on-number-line.png){width="74%" fig-alt="draw fraction 7/4 as a bar"}](https://mathegramming.web.app/try/fractions/bar-7by4-on-number-line)
+
+![](../images/fractions/bar-7by4-on-number-line.png){width="67%"}
+
+The 7 pieces of ¼ fill the first bar and 3 pieces of the second bar. They end at 1¾ on the number line. So 7/4 = 1¾.
+
+Change the fractions in the scripts. If you change the denominator, also change the number after `split into` in the number line, so that the marks match the pieces.
+
 ### Snap projects with fractions
 
 What kind of projects or games can you create with the above module? Perhaps, use the two modules to compare fractions e.g. ask a question and demonstrate if ¼ or ⅕ is bigger? Or ask a player guess which of the two fractions is larger? Or demonstrate why fraction addition is not the sum of numerators and denominators and what such an operation means? How about multiplication of a fraction with a whole number?

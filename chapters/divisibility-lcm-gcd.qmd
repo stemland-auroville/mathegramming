@@ -6,7 +6,7 @@
 
 ## Divisibility Rules
 
-Divisibility rules allow us to see patterns to determine if a number is divisible by smaller numbers. We will look at the divisibility of 2, 3, 4, 5, 7, 9, 10, 11 (Many look for the prime number divisibility, but this is not necessary for fractions).
+Divisibility rules allow us to see patterns to determine if a number is divisible by smaller numbers. We will look at the divisibility of 2, 3, 4, 5, 7, 8, 9, 10, 11 (Many look for the prime number divisibility, but this is not necessary for fractions).
 
 ### Divisibility Rule for 2, 5, 10
 
@@ -119,6 +119,33 @@ In 54, 58, 74,78 all the tens are odd, it has a remainder 2, when it is added wi
 74---\>2+4=6\
 78---\>2+8=10\
 Can you derive all the numbers that are divisible by 4 from 1 to 200?
+
+### Divisibility Rule for 8
+
+The rule for divisibility **by 8** is that the **number made by the last three digits is divisible by 8**.
+
+Why three digits?
+
+[1000]{.purple} = 8x125, so [thousands]{.purple} and all the higher places are divisible by 8 and need not be considered.
+
+When a [100]{.green} is divided by 8 it leaves a [remainder of 4]{.orange}, as 100 = 96+4.
+
+When a [10]{.blue} is divided by 8 it leaves a [remainder of 2]{.orange}, as 10 = 8+2.
+
+So we add 4 for each [hundred]{.green}, 2 for each [ten]{.blue} and the [ones]{.orange}. If this sum is divisible by 8 then the number is divisible by 8.
+
+Let's take 1136. It has [1 thousand]{.purple}, [1 hundred]{.green}, [3 tens]{.blue} and [6 ones]{.orange}.
+
+[![](../images/divisibility-lcm-gcd/code-divisibility-by-8-tiles.png){width="70%" fig-alt="show divisibility 1136"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/divisibility-by-8-tiles)
+
+![](../images/divisibility-lcm-gcd/divisibility-by-8-tiles.png){width="72%"}
+
+The [thousand]{.purple} leaves nothing. The [hundred]{.green} leaves [4]{.orange}, the [3 tens]{.blue} leave 3x2 = [6]{.orange} and there are [6]{.orange} [ones]{.orange}.\
+4+6+6 = 16 = 2x8, so 1136 is divisible by 8.
+
+Change the number in the script to 1132. The sum becomes 4+6+2 = 12 = 8+4, so 1132 leaves a remainder of 4 and is not divisible by 8. Is it divisible by 4?
+
+There is a pattern here. For 2 we look at the last digit, for 4 at the last two digits and for 8 at the last three digits. How many digits will we need for 16? Why?
 
 ### Divisibility Rule for 11 
 
