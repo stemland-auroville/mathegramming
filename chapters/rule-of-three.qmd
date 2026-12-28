@@ -142,7 +142,7 @@ Take another example, House A has 2 people and House B has 3 people. If 1 L of w
 
 ... and so on.
 
-We see that the water consumption is scaling each day you can state "The ratio of the water consumption of the houses is 2 is to 3". This is written as 2:3. The ":" is pronounced "**is to**". Ratio is generally represented as two coprime numbers after canceling the highest common denominator much like in a fraction where 8/12 will be reduced to its lowest form ⅔.
+We see that the water consumption is scaling each day you can state "The ratio of the water consumption of the houses is 2 is to 3". This is written as 2:3. The ":" is pronounced "**is to**". Ratio is generally represented as two coprime numbers after canceling the highest common factor (HCF) much like in a fraction where 8/12 will be reduced to its lowest form ⅔.
 
 Once a given ratio is known then if any one of the two quantities is known the other can be found. If say it is given that HouseA and HouseB consume 6L and 8L of water then 6:8=3:4. If at the end of a day the accumulated water used by HouseA is 42L, what would be the water in the second?
 

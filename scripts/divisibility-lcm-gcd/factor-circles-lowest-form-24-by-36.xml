@@ -1,0 +1,1 @@
+<script app="Snap! 12.4, https://snap.berkeley.edu" version="2"><custom-block s="show factor circles %s size %n show primes %b at %l clear stage %b"><l>24 ÷ 36</l><l>45</l><block s="reportBoolean"><l><bool>true</bool></l></block><l/><block s="reportBoolean"><l><bool>true</bool></l></block></custom-block></script>

@@ -55,7 +55,7 @@ The site address is <https://stemland-auroville.github.io/mathegramming/>, unles
 | | Dedication, Preface, Acknowledgements |
 | Getting started | What, when, why, how; The Mathegramming App |
 | Whole numbers | Number systems; The four operations; Squares, cubes and roots; Integers |
-| Parts of a whole | Fractions; Divisibility, LCM and GCD; Decimals |
+| Parts of a whole | Fractions; Divisibility, LCM and HCF; Decimals |
 | Relationships | Rule of three, ratio, proportion; Percentage and simple interest |
 | Beyond fractions | Surds |
 | | Project index, Glossary, References |

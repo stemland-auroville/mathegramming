@@ -1,4 +1,4 @@
-# Divisibility, LCM and GCD
+# Divisibility, LCM and HCF
 
 ```{=html}
 <style>.blue{color:#1978DC} .orange{color:#EB8200} .green{color:#1E961E} .purple{color:#6E3CBE} .amber{color:#AC8925} .grey{color:#616161} .black{color:#000;font-weight:700}</style>
@@ -264,7 +264,7 @@ Can you do this ?\
 336\
 228
 
-## Addition and Subtraction: LCM and GCD
+## Addition and Subtraction: LCM and HCF
 
 For addition and subtraction of fractions we need the fractions to be the same size. When the denominators are co-prime i.e. have no factors common the smallest such denominator is the product of the two. This is the common cross-multiplication (big X small x) technique many of us use.
 
@@ -272,7 +272,7 @@ For addition and subtraction of fractions we need the fractions to be the same s
 
 ![](../images/divisibility-lcm-gcd/add-2by5-plus-1by3-cross-multiply.png){width="78%"}
 
-However, quite often there are common factors and knowing the smallest denominator allows numbers to stay small and allows easier calculations. The lowest common multiple (LCM) refers to the smallest (lowest) number that both numbers (common) have in their tables (multiple). The largest factor that was common is termed as the greatest common divisor (GCD).
+However, quite often there are common factors and knowing the smallest denominator allows numbers to stay small and allows easier calculations. The lowest common multiple (LCM) refers to the smallest (lowest) number that both numbers (common) have in their tables (multiple). The largest factor that was common is termed as the highest common factor (HCF).
 
 Explore the prime factor circles in Snap! with the block show factor circles. Take the numbers 12 and 18, and then try your own numbers.
 
@@ -280,13 +280,13 @@ Explore the prime factor circles in Snap! with the block show factor circles. Ta
 
 ![](../images/divisibility-lcm-gcd/factor-circles-lcm-gcd-12-and-18.png){width="85%"}
 
-Here we can see that 6 is the GCD and the prime factors being left behind are [2]{.orange} and [3]{.blue}.
+Here we can see that 6 is the HCF and the prime factors being left behind are [2]{.orange} and [3]{.blue}.
 
 The LCM includes all the factors and a shorter way to think about it is to multiply 12 with the factor that was missed which is [3]{.blue} OR to multiply 18 with the factor that was missed [2]{.orange}.
 
 As all other factors are common the two results will always be the same. \[This can be a check to see if we made a mistake.\]
 
-For GCD, LCM you do not only need prime numbers, the largest number you can see divisible is fine. Similarly, you do not need to go down to 1 in factorization, just co-prime factors are enough.
+For HCF, LCM you do not only need prime numbers, the largest number you can see divisible is fine. Similarly, you do not need to go down to 1 in factorization, just co-prime factors are enough.
 
 Let's see how to use this knowledge in fraction addition with the two 12 and 18 in the denominator.
 
@@ -314,21 +314,21 @@ $$\frac{13}{18} - \frac{- 4}{15},\ \ \frac{- 8}{18} - \frac{13}{24},\ \frac{3}{4
 
 Use the above method to solve the following. What kinds of fractions can you show with a script in Snap!? You can go up to a denominator of 60.
 
-There are many other situations where GCD and LCM can be used where there can be common factors.
+There are many other situations where HCF and LCM can be used where there can be common factors.
 
-1)  Common beat: If 4 people clap every 2, 3, 4, 5, 6 seconds. If they start together when will they all clap together. Then we see that the LCM of 60 is when they all clap together. The GCD of 1 indicates a beat that every one second there will be a clap and if the next beat is added we can add it anywhere.
+1)  Common beat: If 4 people clap every 2, 3, 4, 5, 6 seconds. If they start together when will they all clap together. Then we see that the LCM of 60 is when they all clap together. The HCF of 1 indicates a beat that every one second there will be a clap and if the next beat is added we can add it anywhere.
 
-2)  When tiling a floor the GCD between the length and breath indicates the largest square time that can be used to fit in the space without cutting or splicing making the layout look neat e.g. if the length is 100 ft and breath is 15 ft then a 5ft square tile is the largest time that will fit perfectly. There will be LCM/GCD = 300/5 = 60 tiles.
+2)  When tiling a floor the HCF between the length and breath indicates the largest square time that can be used to fit in the space without cutting or splicing making the layout look neat e.g. if the length is 100 ft and breath is 15 ft then a 5ft square tile is the largest time that will fit perfectly. There will be LCM/HCF = 300/5 = 60 tiles.
 
-3)  A similar situation is when fencing a the GCD allows you to determining the maximum even distance all around the fence.
+3)  A similar situation is when fencing a the HCF allows you to determining the maximum even distance all around the fence.
 
 4)  When scheduling recurring events the LCM can help in ensuring a new recurring event does not clash with earlier recurring events.15 days and every tuesday. Then a weekly event will clash in LCM of 7 and 15 = 7x15=105 days. You can safely have the event for 3.5 months without clash and then change the day of the week to again avoid a clash for another 3.5 months.
 
-## Visually understanding of LCM and GCD
+## Visually understanding of LCM and HCF
 
-As we have seen before factorization is a process of showing a composite number as area into a rectangle length and breath. The GCD of two numbers is the common factor and can form a common length in which the numbers form the area linked with the length. Further, the LCM is the smallest volume cuboid created with the surface area of the two rectangles.
+As we have seen before factorization is a process of showing a composite number as area into a rectangle length and breath. The HCF of two numbers is the common factor and can form a common length in which the numbers form the area linked with the length. Further, the LCM is the smallest volume cuboid created with the surface area of the two rectangles.
 
-Take the example of the two numbers 18 and 12. The GCD [6]{.green} conveys the [common height]{.green} and [18]{.blue} and [12]{.orange} signify the two areas shown of the cuboid. The LCM of 36 is the smallest volume with these two surface areas on two ides.
+Take the example of the two numbers 18 and 12. The HCF [6]{.green} conveys the [common height]{.green} and [18]{.blue} and [12]{.orange} signify the two areas shown of the cuboid. The LCM of 36 is the smallest volume with these two surface areas on two ides.
 
 If instead of height 6 only was the common height was 3 then the two sides would double from [3]{.blue} and [2]{.orange} to be [6]{.blue} and [4]{.orange} and the volume would become 3x6x4 =36x2.
 
@@ -349,3 +349,27 @@ If we took the common height=2 (1/6 of the optimal)
 then the breath=12 (6x larger than optimal breath) and length=18 (6x larger than optimal length)
 
 This gives a volume of 6x higher than the optimal volume (LCM).
+
+## Lowest Form of a Fraction with Factor Circles
+
+A fraction does not change when we divide the numerator and the denominator by the same number. The number of pieces gets smaller, but each piece gets bigger. When there is no common factor left to divide by, the fraction is in its **lowest form**. It is the same fraction expressed with the largest pieces, and so with the smallest numbers.
+
+Factor circles show us which factors are common. Take 24/36.
+
+[![](../images/divisibility-lcm-gcd/code-factor-circles-lowest-form-24-by-36.png){width="74%" fig-alt="show factor circles 24 ÷ 36"}](https://mathegramming.web.app/try/divisibility-lcm-gcd/factor-circles-lowest-form-24-by-36)
+
+![](../images/divisibility-lcm-gcd/factor-circles-lowest-form-24-by-36.png){width="55%"}
+
+24 = [2]{.orange}x[2]{.orange}x[2]{.orange}x[3]{.blue} and 36 = [2]{.orange}x[2]{.orange}x[3]{.blue}x[3]{.blue}. Both circles have [2]{.orange}, [2]{.orange} and [3]{.blue}. These common parts cancel, so they are drawn lighter. Together they are [2]{.orange}x[2]{.orange}x[3]{.blue} = 12, which is the HCF of 24 and 36.
+
+What is left is [2]{.orange} on top and [3]{.blue} below. 2 and 3 have no common factor, so 24/36 = ⅔ in its lowest form. Instead of 24 small pieces of 1/36 we have just 2 large pieces of ⅓.
+
+You can also do this without the circles. Divide by any common factor you see and repeat till there is none left:
+
+24/36 = 12/18 = 6/9 = 2/3
+
+If you divide by the HCF you get there in one step: 24÷12 = 2 and 36÷12 = 3.
+
+Now try `30 ÷ 42` and `84 ÷ 90` in the script. Find the HCF and the lowest form yourself before you run it.
+
+What do you think happens with `8 ÷ 15`? Which parts will get lighter?
