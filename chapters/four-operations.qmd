@@ -22,7 +22,15 @@ There were eight basic operations that every child was expected to know: additio
 
 When you bundle 10 ones you get a ten, if you bundle 10 tens you get a hundred and so on. When you add right to left you can account for the bundling as you add. You may call the bundling "carry" i.e. you carry the bundling into the next significant digit. This makes the addition efficient as only one round of additions is required.
 
-However, if you add from *left to right* you will need to add these carries again, but, it is not wrong. In fact, when need a **quick estimate** this is how people add. Take 664+373=1037. If you wanted to get a quick estimate of the result you see that the result is \> 600+300=900, then the next step gets you 60+70=130 so 1030 so far and then 4+3=7 so 1037. Each step lets you reduce the error, but you start with closer to the result rather than further from it. Have you ever used estimates to check if any big errors may have been made?
+Let's see this with blocks for 664+373.
+
+[![](../images/four-operations/code-add-664-plus-373-blocks.png){width="72%" fig-alt="show dienes 664 + 373"}](https://mathegramming.web.app/try/four-operations/add-664-plus-373-blocks)
+
+![](../images/four-operations/add-664-plus-373-blocks.mp4){width="55%"}
+
+The [ones]{.orange} give [4+3=7]{.orange}, so there is nothing to bundle. The [tens]{.blue} give [6+7=13 tens]{.blue}. Ten of them are bundled into [1 hundred]{.green} and [3 tens]{.blue} stay. Now there are [1+6+3=10 hundreds]{.green}, which are bundled into [1 thousand]{.purple}. The result is [1]{.purple}[0]{.green}[3]{.blue}[7]{.orange}.
+
+However, if you add from *left to right* you will need to add these carries again, but, it is not wrong. In fact, when we need a **quick estimate** this is how people add. Take 664+373=1037. If you wanted to get a quick estimate of the result you see that the result is \> [600]{.green}+[300]{.green}=[900]{.green}, then the next step gets you [60]{.blue}+[70]{.blue}=130 so 1030 so far and then [4]{.orange}+[3]{.orange}=[7]{.orange} so 1037. Each step lets you reduce the error, but you start with closer to the result rather than further from it. Have you ever used estimates to check if any big errors may have been made?
 
 Quickly check if the any of the following are very wrong:
 
@@ -46,6 +54,18 @@ Get estimates for:
 
 345345+2325256=
 
+Now try some random questions. The script asks 5 questions with 4-digit numbers. Start with the largest digit i.e. first add the [thousands]{.purple}, then the [hundreds]{.green} and stop there. Type your estimate. You don't need the exact answer, the script accepts any estimate within 200 of it. If you are further away, it asks you to try again. Then it writes the exact answer next to your estimate.
+
+[![](../images/four-operations/code-estimate-sums-5-questions.png){width="82%" fig-alt="ask Estimate a + b until answer is a + b within 200"}](https://mathegramming.web.app/try/four-operations/estimate-sums-5-questions)
+
+![](../images/four-operations/estimate-sums-5-questions.png){width="65%"}
+
+The questions are different each time you run it. Look at your 5 estimates. Were they above or below the exact answer? Why?
+
+If you add only the thousands and the hundreds, how far can you be from the exact answer? Is within 200 always enough?
+
+When this becomes easy, change the 200 to 20. Up to which digit do you need to add now?
+
 You can create projects for addition of two numbers showing the bundling process to a higher digit for the first few place values. The visualization should help you generalize the logic of bundling any digit and moving to the next higher place value digit.
 
 ### Subtraction
@@ -56,7 +76,37 @@ Are you able to do subtraction in your mind when there is unbundling involved?
 
 How do you do 73 - 57? Do you think of the first number as 60+13 and subtract 50+7 get 10+6=16?
 
+Here is the same with blocks.
+
+[![](../images/four-operations/code-subtract-73-minus-57-blocks.png){width="77%" fig-alt="show dienes 73 - 57"}](https://mathegramming.web.app/try/four-operations/subtract-73-minus-57-blocks)
+
+![](../images/four-operations/subtract-73-minus-57-blocks.mp4){width="40%"}
+
+There are only [3 ones]{.orange} and we need to take away [7]{.orange}. So [1 ten]{.blue} is unbundled into [10 ones]{.orange}. Now we have [6 tens]{.blue} and [13 ones]{.orange}. Take away [7 ones]{.orange} and [5 tens]{.blue}, and we have [1 ten]{.blue} and [6 ones]{.orange} i.e. [1]{.blue}[6]{.orange}.
+
 Another way is to round 57 to the higher 10s i.e. 60 subtract this and later add 3 to the result. When you subtract 60 from 73 to get 13, adding 3 gives 16. Use the method you find easier and faster when doing mental math.
+
+**Can we estimate a subtraction from left to right too?**
+
+Yes, we again start with the largest digit. Take 8352-4673:
+
+[8000]{.purple}-[4000]{.purple} = [4000]{.purple}
+
+[300]{.green}-[600]{.green} is 300 less than zero, so go back by 300: 4000-300 = 3700
+
+[50]{.blue}-[70]{.blue} is 20 less than zero, so go back by 20: 3700-20 = 3680
+
+[2]{.orange}-[3]{.orange} is 1 less than zero, so go back by 1: 3680-1 = 3679
+
+There was no need to unbundle. The first step already told us that the answer is around 4000 and each step brought us closer. (We will see more about numbers less than zero in the chapter on integers.)
+
+Try 5 random questions with 4-digit numbers. Subtract the [thousands]{.purple} and then the [hundreds]{.green}, and type your estimate.
+
+[![](../images/four-operations/code-estimate-differences-5-questions.png){width="79%" fig-alt="ask Estimate a - b until answer is a - b within 100"}](https://mathegramming.web.app/try/four-operations/estimate-differences-5-questions)
+
+![](../images/four-operations/estimate-differences-5-questions.png){width="62%"}
+
+This time the script accepts an estimate only if it is within 100 of the exact answer, but in addition we allowed 200. Can you find out why 100 is enough here?
 
 You can create projects for subtraction of two numbers showing the unbundling process to a lower digit if you like. You can only visualize a few digits, but it should help you generalize that in any place value one digit from the higher place value will give 10 of the current.
 
