@@ -416,6 +416,30 @@ You can directly divide in place and write each digit on top of the correspondin
 \
 Can you do inplace division with numbers in the tables from 1-10? If not, can you see where you are confused and what script you can make in Snap! to help you remove the confusion?
 
+#### Division as an area
+
+We saw before that 23x46 is the area of a rectangle. Division is the same picture read backwards. We know the area and one side, and we look for the other side.
+
+Take 1058÷23. The area is 1058 and the width is 23. How high is the rectangle?
+
+[![](../images/four-operations/code-divide-1058-by-23-area.png){width="77%" fig-alt="draw number grid 1058/23"}](https://mathegramming.web.app/try/four-operations/divide-1058-by-23-area)
+
+![](../images/four-operations/divide-1058-by-23-area.png){width="70%"}
+
+Start with the largest digit i.e. the [tens]{.blue}. How many rows of 23 can we take, in [tens]{.blue}? 23x[40]{.blue} = 920 fits, but 23x[50]{.blue} = 1150 is more than 1058. So we take [40]{.blue} rows and 1058-920 = 138 is left.
+
+Now the [ones]{.orange}. How many rows of 23 are there in 138? 23x[6]{.orange} = 138, so we take [6]{.orange} more rows and nothing is left.
+
+The height is [40]{.blue}+[6]{.orange} = [4]{.blue}[6]{.orange}, so 1058÷23 = 46.
+
+Compare this with the picture of 23x46 in two-digit multiplication. It is the same rectangle, and the two numbers 920 and 138 are there too. In multiplication we add them to get 1058, in division we take them away from 1058. These are also the numbers you write below each other in long division.
+
+How do you find the [40]{.blue} quickly? Use an estimate. 23 is close to 20 and 20x50 = 1000, so the answer is around 50. As 23 is a little more than 20 the answer must be a little less.
+
+Now change the script to `1058/46`. Which side do we know now, and which one do we find?
+
+What if the rows do not fit exactly? Try `154/13`. 11 rows of 13 make 143 and 11 is left over, which is not enough for one more row. The script continues with parts of a row i.e. tenths and hundredths. We will see these in the chapter on decimals.
+
 #### Multiplication and its two division stories
 
 Indeed it is useful to note that every multiplication story has two division stories. Multiplication and its two division stories are used in most topics you learn in physics in school. Take a few:
