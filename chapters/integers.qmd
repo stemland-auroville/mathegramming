@@ -408,3 +408,25 @@ A common mistake is to flip only the first number and write 2 - 3 - 5. This is [
 What happens if there is a plus in front of the bracket? Try `2 + (3 - 5)` in the script. Does the plus flip the number in the bracket?
 
 Now make your own question with a bracket. Guess the answer first and then run the script to check.
+
+### Opening brackets on a balance
+
+You can check if a bracket is opened correctly with a balance. The side with the greater number goes down. If the two sides are equal, the balance is level.
+
+Here we open the brackets on the left side one at a time, from left to right. The right side does not change.
+
+[![](../images/integers/code-balance-open-brackets.png){width="76%" fig-alt="show balance 20-(8-3)+(6-2)"}](https://mathegramming.web.app/try/integers/balance-open-brackets)
+
+![](../images/integers/balance-open-brackets.mp4){width="60%"}
+
+The balance is level at every step, so every step is correct. The first bracket has a minus in front of it, so both the numbers inside are flipped. What happens to the numbers in the second bracket, which has a plus in front of it?
+
+Now let's put the common mistake on the balance, where only the first number in the bracket is flipped.
+
+[![](../images/integers/code-balance-mistake-20-minus-8-minus-3.png){width="63%" fig-alt="show balance 20-(8-3) and 20-8-3"}](https://mathegramming.web.app/try/integers/balance-mistake-20-minus-8-minus-3)
+
+![](../images/integers/balance-mistake-20-minus-8-minus-3.png){width="50%"}
+
+The left side goes down, so 20 - (8 - 3) is greater than 20 - 8 - 3. By how much? Can you correct the right side to make it level?
+
+Put -5 on one side and -2 on the other. Which side do you think will go down? Remember which of them you are better off with.

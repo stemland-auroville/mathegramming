@@ -318,9 +318,9 @@ This will give the current coordinates of the sprite, even when we drag the spri
 
 ### Roman numeral multiplication
 
-Let's pause and check on our Roman friends to compare how they did multiplication. It is said that the Romans accidentally found an algorithmic way of doing multiplication as a table (which they didn't understand as it implicitly used place value with binary).
+Let's pause and check on our Roman friends to compare how they did multiplication. We don't know how the Romans did multiplication, as no Roman text that explains it has been found. One way could have been repeated multiplication and division by 2. In Egypt people already multiplied by doubling around -1700 CE, long before the Romans.
 
-They halved one number repeatedly while doubling the other. Then deleted all the rows that are even in the first column and added all the rows that were odd in the first column. Lets see this with an example of 333x10=3330
+We halve one number repeatedly while doubling the other. Then we delete all the rows that are even in the first column and add all the rows that are odd in the first column. Let's see this with an example of 333x10=3330
 
 +-----------------------------------+-----------------------------------+
 | CCCXXXIII (333)                   | X (10)                            |
@@ -348,7 +348,7 @@ MMDLX+DCXL+LXXX+XL+X = MMMCCCXXX
 
 2560 +640 +80 +40+10 = 3330
 
-Since the first number is divided repeatedly we will get a smaller table is if we switch 10 as the first number and 333 as the second i.e. use 10x333.
+Since the first number is divided repeatedly we will get a smaller table if we switch 10 as the first number and 333 as the second i.e. use 10x333.
 
 +-----------------------------------+-----------------------------------+
 | ~~X (10)~~                        | ~~CCCXXXIII (333)~~               |
@@ -362,17 +362,21 @@ Since the first number is divided repeatedly we will get a smaller table is if w
 
 And adding all the rows that have the first number as odd i.e.
 
-MMDCLXIV+DCLXVI = MMCCCXXX
+MMDCLXIV+DCLXVI = MMMCCCXXX
 
 2664 +666 = 3330
 
-Multiply 65x53=3445 and compare the efficiency of multiplication between Roman numerals and the Indian decimal system. The **romanMultiTable** is a command block that uses the **romanMulti** (reporter that returns a table with decimal numbers shown below in brackets) and **deci2roman** (reporter that converts it into roman numerals) and creates a table of roman numeral multiplications.
+Isn't it cumbersome?
+
+Multiply 65x53=3445 and compare the efficiency of multiplication between Roman numerals and the Indian decimal system.
 
 [![](../images/four-operations/code-roman-multiplication-65x53.png){width="64%" fig-alt="write math roman 65x53"}](https://mathegramming.web.app/try/four-operations/roman-multiplication-65x53)
 
 ![](../images/four-operations/roman-multiplication-65x53.png){width="59%"}
 
-How would you do division with the Roman numerals? Don't worry, Romans didn't know how to do it either. Without division how would you do fractions or decimals? Yes, Romans didn't have a good grasp of fractions (other than twelfths for currency). In roman numerals how would you write the value of $\pi$ or $\sqrt{2}$?
+How would you do division with the Roman numerals? It is not clear if the Romans did division, but they may have done repeated subtraction with the abacus. Without division how would you do fractions or decimals? Yes, Romans didn't have a good grasp of fractions (other than twelfths for currency). In roman numerals how would you write the value of $\pi$ or $\sqrt{2}$?
+
+How do you think this multiplication method works? Why do we halve one number and double the other, and why do we remove the rows that are even? Try it with small numbers that you can check, like 5x3 and 6x3, and discuss it with your friends. We will come back to this question in @sec-binary.
 
 Let's get back to the Indian decimal system.
 

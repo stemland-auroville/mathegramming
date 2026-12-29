@@ -1,0 +1,213 @@
+# Binary: numbers with only 0 and 1 {#sec-binary}
+
+Let us start with a puzzle.
+
+## Puzzle: the shopkeeper's weights
+
+A shopkeeper has a balance. The object goes on one side and the weights go on the other side. The shopkeeper wants to weigh every whole number from 1 kg to 15 kg, but the weights are heavy to carry. What is the smallest number of weights that will do it, and which weights are the lightest set?
+
+Try it before you read further. You can cut pieces of paper and write the weights on them.
+
+**Hint:** To weigh 1 kg you need a 1 kg weight. For 2 kg you can add another 1 kg weight or a 2 kg weight. Which one lets you weigh more?
+
+You can test your weights with a game. The script chooses an object from 1 kg to 15 kg. Type the weights that you want to use from your set, each only once. If the balance is not level, try again.
+
+[![](../images/binary/code-weights-game.png){width="70%" fig-alt="weights game with show balance"}](https://mathegramming.web.app/try/binary/weights-game)
+
+![](../images/binary/weights-game.png){width="50%"}
+
+Here 5 kg and 3 kg are too light for an object of 13 kg. Play it many times. Can your weights balance every object?
+
+::: {.callout-tip collapse="true" title="See the answer"}
+Four weights are enough: 1 kg, 2 kg, 4 kg and 8 kg.
+
+| Object (kg) | 8 kg | 4 kg | 2 kg | 1 kg |
+|:--:|:--:|:--:|:--:|:--:|
+| 1 |  |  |  | 1 |
+| 2 |  |  | 2 |  |
+| 3 |  |  | 2 | 1 |
+| 4 |  | 4 |  |  |
+| 5 |  | 4 |  | 1 |
+| 6 |  | 4 | 2 |  |
+| 7 |  | 4 | 2 | 1 |
+| 8 | 8 |  |  |  |
+| 9 | 8 |  |  | 1 |
+| 10 | 8 |  | 2 |  |
+| 11 | 8 |  | 2 | 1 |
+| 12 | 8 | 4 |  |  |
+| 13 | 8 | 4 |  | 1 |
+| 14 | 8 | 4 | 2 |  |
+| 15 | 8 | 4 | 2 | 1 |
+
+What do you notice about the weights 1, 2, 4 and 8?
+
+Can we do it with 3 weights? Each weight is either used or not used, so there are 2x2x2 = 8 ways to use 3 weights. One of these is to use no weight at all, so we can weigh only 7 different objects. 3 weights are not enough.
+
+Can the set be lighter? To weigh 15 kg the weights together must be at least 15 kg, and 1+2+4+8 is exactly 15.
+:::
+
+If you add one more weight, which one should it be? Up to how many kg can you weigh now?
+
+## The most used number system
+
+We looked at Roman numerals, which are probably the least used number system in the world today. So in all fairness we should also look at the most used. It is used not by humans, but by all computers: **binary**. It has only two symbols, 0 and 1.
+
+Today we often hear that someone is a "left-brained" person who is good at logic and mathematics, or a "right-brained" person who is good at art and poetry. In the past people were expected to perfect both. In ancient India mathematics was itself written as poetry. The *Aryabhatiya* of Aryabhata (499 CE) and the *Lilavati* of Bhaskara II (1150 CE) are poems, with rules, examples and puzzles in verse.
+
+Around -300 CE Pingala studied the rhythm of poems in his *Chandahshastra*. A sound in a poem is either short (*laghu*) or long (*guru*). With only these two he could write the rhythm of any line, and he gave rules to number all the rhythms. If we write 1 for one and 0 for the other we get binary numbers.
+
+Do you have to choose between being a poet and being a mathematician?
+
+## What is the next number?
+
+In the decimal system we have ten symbols, 0 to 9. After 9 we have no more symbols, so ten ones become 1 ten and we write 10.
+
+In binary we have only two symbols, 0 and 1. So we run out of symbols much sooner! Two of a kind become 1 of the next place.
+
+- 0, and then 1.
+
+- Add 1 more. Two ones become 1 two, so we write 10. This is not ten, it is 1 two and 0 ones.
+
+- Add 1 more. This is 11, 1 two and 1 one, which is three.
+
+- Add 1 more. Two ones become a two. Now there are 2 twos, so they become 1 four. We write 100.
+
+This gives a simple rule for the next number. Start from the right. Change each 1 to 0 till you reach a 0, and change that 0 to 1. For example, after 0111 comes 1000. It is the same as what happens in decimal when 0999 becomes 1000.
+
+[![](../images/binary/code-next-binary-number-0111.png){width="64%" fig-alt="write math binnext 0111"}](https://mathegramming.web.app/try/binary/next-binary-number-0111)
+
+![](../images/binary/next-binary-number-0111.png){width="16%"}
+
+Here are the first 16 numbers:
+
+| Decimal | Binary | Decimal | Binary |
+|:--:|:--:|:--:|:--:|
+| 0 | 0000 | 8 | 1000 |
+| 1 | 0001 | 9 | 1001 |
+| 2 | 0010 | 10 | 1010 |
+| 3 | 0011 | 11 | 1011 |
+| 4 | 0100 | 12 | 1100 |
+| 5 | 0101 | 13 | 1101 |
+| 6 | 0110 | 14 | 1110 |
+| 7 | 0111 | 15 | 1111 |
+
+Look at the ones place as you go down the list. It goes 0, 1, 0, 1. How does the twos place change? And the fours place?
+
+**Do:** What comes after 1111? And after that?
+
+## Binary is also a place value system
+
+The decimal system is a place value system with the base of 10. Each place is 10 times the place on its right: 1, 10, 100, 1000. So 345 is 3 hundreds, 4 tens and 5 ones.
+
+Binary is also a place value system, but with the base of 2. Each place is 2 times the place on its right: 1, 2, 4, 8, 16, 32. So 1101 is 1 eight, 1 four, 0 twos and 1 one.
+
+**From binary to decimal:** add the places that have a 1. So 1101 is 8+4+1 = 13.
+
+[![](../images/binary/code-binary-1101-to-decimal.png){width="64%" fig-alt="write math bin2dec 1101"}](https://mathegramming.web.app/try/binary/binary-1101-to-decimal)
+
+![](../images/binary/binary-1101-to-decimal.png){width="26%"}
+
+**From decimal to binary:** divide by 2 again and again, and write the remainder each time. For 13:
+
+[![](../images/binary/code-decimal-13-to-binary.png){width="63%" fig-alt="write math dec2bin 13"}](https://mathegramming.web.app/try/binary/decimal-13-to-binary)
+
+![](../images/binary/decimal-13-to-binary.png){width="45%"}
+
+Each division is bundling in twos. 13 ones make 6 twos and 1 one is left over. 6 twos make 3 fours and nothing is left over. 3 fours make 1 eight and 1 four is left over. The ones come first, so read the remainders from the bottom to the top: 1101.
+
+So 13 is 1101 in binary. It is the same number. Only the way we bundle it is different.
+
+What is 10 in binary? What is 1011 in decimal?
+
+Now go back to the shopkeeper's weights. 1, 2, 4 and 8 are the places of binary! Each weight is either on the balance (1) or not (0). For 13 kg we use 8, 4 and 1 but not 2, which is 1101. Can you find the weights for 11 kg from its binary number?
+
+## The four operations in binary
+
+Since binary is a place value system, everything we did with decimal numbers in the last chapter works here too. We only have to remember that we bundle in twos and not in tens.
+
+### Addition
+
+There are very few facts to remember:
+
+0+0 = 0, 0+1 = 1, 1+1 = 10 and 1+1+1 = 11.
+
+When there are two of a kind they become 1 of the next place, so we carry 1. Let us add 1011 (11) and 110 (6).
+
+| | 16s | 8s | 4s | 2s | 1s | |
+|:--|:--:|:--:|:--:|:--:|:--:|:--|
+| Carry |   | 1 | 1 | 1 |   |  |
+|  |   | 1 | 0 | 1 | 1 | 11 |
+| + |   |   | 1 | 1 | 0 | 6 |
+| **Sum** | 1 | 0 | 0 | 0 | 1 | **17** |
+
+Check it: 10001 is 16+1 = 17, and 11+6 = 17.
+
+### Subtraction
+
+If there is not enough in a place, open a bundle from the next place. In decimal a ten opens into 10 ones. In binary a two opens into 2 ones, and a four opens into 2 twos. Let us take away 110 (6) from 1101 (13).
+
+- Ones: 1-0 = 1.
+
+- Twos: we can't take 1 from 0. Open the four into 2 twos, and 2-1 = 1.
+
+- Fours: we have opened the only four, so there are 0 left. Open the eight into 2 fours, and 2-1 = 1.
+
+- Eights: nothing is left.
+
+| | 8s | 4s | 2s | 1s | |
+|:--|:--:|:--:|:--:|:--:|:--|
+|  | 1 | 1 | 0 | 1 | 13 |
+| - |   | 1 | 1 | 0 | 6 |
+| **Difference** | 0 | 1 | 1 | 1 | **7** |
+
+### Multiplication
+
+In decimal you need multiplication tables up to 10. In binary the whole table is 0x0 = 0, 0x1 = 0, 1x0 = 0 and 1x1 = 1!
+
+In decimal, multiplying by 10 moves each digit to the next place. In binary, multiplying by 2 does the same. So 1101 (13) becomes 11010 (26) and then 110100 (52).
+
+To multiply, look at each digit of one number. If it is 1, write the other number, moved to that place. If it is 0, there is nothing to add. Let us do 1101x101, which is 13x5.
+
+| | 64s | 32s | 16s | 8s | 4s | 2s | 1s | |
+|:--|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--|
+| Ones digit is 1 |   |   |   | 1 | 1 | 0 | 1 | 13x1 = 13 |
+| Twos digit is 0 |   |   |   |   |   |   |   | nothing to add |
+| Fours digit is 1 |   | 1 | 1 | 0 | 1 | 0 | 0 | 13x4 = 52 |
+| **Product** | 1 | 0 | 0 | 0 | 0 | 0 | 1 | **65** |
+
+So multiplication in binary is only moving and adding. This is why it is so easy to make a machine that can do it.
+
+### Division
+
+In decimal we have to find how many times the divisor fits, and it can be anything from 0 to 9. In binary it either fits (1) or it does not fit (0). Let us divide 10001 (17) by 101 (5), one place at a time from the left.
+
+- 101 does not fit in 1, 10 or 100.
+
+- 101 fits in 1000. Write 1. 1000-101 = 11 is left.
+
+- Bring down the last 1 to get 111. 101 fits. Write 1. 111-101 = 10 is left.
+
+The quotient is 11 (3) and the remainder is 10 (2). Check it: 5x3+2 = 17.
+
+**Do:** Try these in binary, and check your answers in decimal: 111+101, 1010-11, 110x11 and 1111÷11.
+
+## Why does the Roman multiplication work?
+
+Did you find out why the Roman multiplication works? Let us look at 10x333 again. We halve 10 and double 333.
+
+| Halve | Odd or even | Digit | Double | |
+|:--:|:--:|:--:|:--:|:--|
+| 10 | even | 0 | 333 | remove |
+| 5 | odd | 1 | 666 | keep |
+| 2 | even | 0 | 1332 | remove |
+| 1 | odd | 1 | 2664 | keep |
+
+Halving 10 and looking at whether it is odd or even is how we changed a decimal number to binary. An odd number has a remainder of 1 when divided by 2, and an even number has a remainder of 0. Read from the bottom to the top, 10 is 1010 in binary, which is 8+2.
+
+Doubling 333 gives 1, 2, 4 and 8 times 333. In binary, this is moving 333 to the next place each time.
+
+We keep the rows where the digit is 1 and remove the rows where it is 0. So 10x333 is 8x333+2x333 = 2664+666 = 3330.
+
+This is the same as multiplication in binary: for each digit move the other number by one place, and add it if the digit is 1. If the Romans did use this method, they accidentally discovered binary without understanding it! They were using a place value system hidden inside an additive one.
+
+Can you explain to a friend why it does not matter which of the two numbers you halve? Which one would you choose to halve, and why?

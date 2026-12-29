@@ -29,6 +29,12 @@
 *shunya*
 :   Zero.
 
+*laghu*
+:   A short (light) sound in a poem. See @sec-binary.
+
+*guru*
+:   A long (heavy) sound in a poem.
+
 ## Tamil terms {.unnumbered}
 
 பணம்

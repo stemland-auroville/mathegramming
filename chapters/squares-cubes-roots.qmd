@@ -38,6 +38,80 @@ We will later explore how this method works when we encounter algebra. We will t
 
 You can of course make a project out of it that lets people practice with squares and if they get it incorrect you can show the result.
 
+## Patterns and Arithmetic Progressions
+
+Mathematics is also about finding patterns. What comes next in each of these?
+
+- 1, 2, 3, 4, 5, ...
+
+- 5, 10, 15, 20, ...
+
+- 3, 7, 11, 15, ...
+
+- 1, 3, 5, 7, 9, ...
+
+- 1, 2, 4, 8, 16, ...
+
+- 1, 4, 9, 16, 25, ...
+
+How did you find the next number? You probably looked at how much each number grows from the one before it.
+
+In the first four patterns we add the **same number** each time. We add 1, 5, 4 and 2. Such a pattern is called an **arithmetic progression (AP)**. The number we add is called the difference, and each number in the pattern is called a term.
+
+The last two are patterns too, but not APs, as the number we add keeps changing. Look at how much the last one grows each time: 3, 5, 7, 9. Have you seen these numbers before? We will come back to them.
+
+In school APs are generally held back for the older grades. But the principle can be studied by anyone. All you need is addition and the area of a rectangle.
+
+### Adding the terms of an AP
+
+How much is 1+2+3+4+5+6+7+8+9+10? You can add them one by one, but there is a pattern that gives the answer much faster. Draw each number as a bar, so that the AP looks like a staircase.
+
+[![](../images/squares-cubes-roots/code-ap-sum-1-to-10.png){width="75%" fig-alt="show AP sum of AP first 1 difference 1 terms 10"}](https://mathegramming.web.app/try/squares-cubes-roots/ap-sum-1-to-10)
+
+![](../images/squares-cubes-roots/ap-sum-1-to-10.mp4){width="62%"}
+
+Take a copy of the staircase, turn it upside down and place it on top of the first one. The two together make a rectangle. Every column has the same height: 1+10, 2+9, 3+8 are all 11.
+
+The rectangle has 10 columns and is 11 high, so its area is 10x11 = 110. But we used the staircase two times, so the sum is half of it, 110÷2 = 55.
+
+This works for any AP. When one staircase goes up by the difference, the upside down one comes down by the same difference, so the height stays the same. In words:
+
+**Sum = number of terms x (first term + last term) ÷ 2**
+
+The video writes n for the number of terms.
+
+Can you now find 1+2+3+...+100 in your mind? Change the number of terms in the script to 100 to check.
+
+What is the sum of 3+7+11+15+19+23? The first term is 3, the difference is 4 and there are 6 terms. Work it out, and then put these numbers in the script.
+
+If you leave the boxes for first, difference and terms empty, the script makes a random AP for you. Look at the first picture and find the sum before the script shows it.
+
+### Odd numbers make squares
+
+Now let's add the odd numbers. This is an AP with the first term 1 and the difference 2.
+
+[![](../images/squares-cubes-roots/code-ap-sum-odd-numbers-1-to-11.png){width="74%" fig-alt="show AP sum of AP first 1 difference 2 terms 6"}](https://mathegramming.web.app/try/squares-cubes-roots/ap-sum-odd-numbers-1-to-11)
+
+![](../images/squares-cubes-roots/ap-sum-odd-numbers-1-to-11.mp4){width="58%"}
+
+There are 6 terms and the first and the last add up to 12, so the sum is 6x12÷2 = 36. This is 6x6, the square of 6!
+
+Is this just luck? Try with fewer odd numbers:
+
+1 = 1x1 = 1
+
+1+3 = 2x2 = 4
+
+1+3+5 = 3x3 = 9
+
+1+3+5+7 = 4x4 = 16
+
+The sum of the first few odd numbers is always the square of how many you added. You can see why with the 6 bars. Let the tall bars give to the short ones. 11 gives 5 to 1, and both become 6. 9 gives 3 to 3, and both become 6. 7 gives 1 to 5, and both become 6. Now there are 6 bars, each 6 high, which is a square with a side of 6.
+
+This also explains the last pattern at the start, 1, 4, 9, 16, 25. These are the squares, and to go from one square to the next we add the next odd number. What is the square of 10? What do you add to it to get the square of 11?
+
+You can make a project that shows the first few numbers of a pattern and asks for the next one. Can you find a pattern that is difficult for others to guess?
+
 ## Squareroot of perfect squares
 
 A square root is the side of a square for which the area is given i.e. square root of 64 is 8. This is written as $\sqrt{64} = 8$.

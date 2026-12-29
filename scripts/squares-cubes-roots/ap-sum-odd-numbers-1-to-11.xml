@@ -1,0 +1,1 @@
+<script app="Snap! 12.4, https://snap.berkeley.edu" version="2"><custom-block s="show AP sum %l step %s pause %n secs at %l clear stage %b"><custom-block s="AP first %s difference %s terms %s of %s"><l>1</l><l>2</l><l>6</l><l>whole numbers</l></custom-block><l>auto</l><l>2</l><l/><block s="reportBoolean"><l><bool>true</bool></l></block></custom-block></script>

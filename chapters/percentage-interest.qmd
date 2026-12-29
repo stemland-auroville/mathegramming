@@ -102,4 +102,4 @@ Let's see a project from scratch. The amount with interest is visualized as a re
 
 ![](../images/percentage-interest/simple-interest-guess-rate.png){width="75%"}
 
-The above picture shows the principal amount as an orange line and the amount with interest as blue bars. We can see that every year the same amount is added. By observing the picture the rate can be guessed from the given range, here 5% to 20%.
+The above picture shows the principal amount as an orange line and the amount with interest as blue bars. We can see that every year the same amount is added. So the amounts make an arithmetic progression, as we saw with patterns in the chapter on squares, cubes and roots. By observing the picture the rate can be guessed from the given range, here 5% to 20%.

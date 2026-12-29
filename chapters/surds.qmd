@@ -180,6 +180,8 @@ Which means $(a + 1)^{2} - a^{2} = 2a + 1 \approx 2a$
 
 i.e. the gap between any two consecutive numbers $a$+1 and $a$ square is $\approx 2a$.
 
+The exact gap $2a + 1$ is always an odd number. This is the pattern we saw in the chapter on squares, cubes and roots: to go from one square to the next we add the next odd number.
+
 Let us get back to our example of 245, we know 225\<245\<256 so the result of the squareroot is a length that is $15 < \sqrt{245}\  < 16$ . We can then write:
 
 $\sqrt{245} = \sqrt{15^{2} + 20}$ =15+$s$

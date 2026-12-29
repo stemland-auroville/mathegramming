@@ -26,6 +26,7 @@ book:
       chapters:
         - chapters/number-systems.qmd
         - chapters/four-operations.qmd
+        - chapters/binary.qmd
         - chapters/squares-cubes-roots.qmd
         - chapters/integers.qmd
     - part: "Parts of a whole"
