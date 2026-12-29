@@ -36,7 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../chapters/squares-cubes-roots.html" rel="next">
+<link href="../chapters/binary.html" rel="next">
 <link href="../chapters/number-systems.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -196,14 +196,20 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../chapters/binary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Binary: numbers with only 0 and 1</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../chapters/squares-cubes-roots.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Squares, cubes and roots</span></span></a>
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Squares, cubes and roots</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/integers.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Integers</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Integers</span></span></a>
   </div>
 </li>
       </ul>
@@ -217,19 +223,19 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/fractions.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Fractions</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Fractions</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/divisibility-lcm-gcd.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Divisibility, LCM and HCF</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Divisibility, LCM and HCF</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/decimals.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Decimals (less than 1)</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Decimals (less than 1)</span></span></a>
   </div>
 </li>
       </ul>
@@ -243,13 +249,13 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/rule-of-three.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Rule of three, ratio, proportion</span></span></a>
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Rule of three, ratio, proportion</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/percentage-interest.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Percentage and simple interest</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Percentage and simple interest</span></span></a>
   </div>
 </li>
       </ul>
@@ -263,7 +269,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/surds.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Surds (karna)</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Surds (karna)</span></span></a>
   </div>
 </li>
       </ul>
@@ -516,8 +522,8 @@ window.Quarto = {
 </section>
 <section id="roman-numeral-multiplication" class="level3" data-number="4.1.6">
 <h3 data-number="4.1.6" class="anchored" data-anchor-id="roman-numeral-multiplication"><span class="header-section-number">4.1.6</span> Roman numeral multiplication</h3>
-<p>Let’s pause and check on our Roman friends to compare how they did multiplication. It is said that the Romans accidentally found an algorithmic way of doing multiplication as a table (which they didn’t understand as it implicitly used place value with binary).</p>
-<p>They halved one number repeatedly while doubling the other. Then deleted all the rows that are even in the first column and added all the rows that were odd in the first column. Lets see this with an example of 333x10=3330</p>
+<p>Let’s pause and check on our Roman friends to compare how they did multiplication. We don’t know how the Romans did multiplication, as no Roman text that explains it has been found. One way could have been repeated multiplication and division by 2. In Egypt people already multiplied by doubling around -1700 CE, long before the Romans.</p>
+<p>We halve one number repeatedly while doubling the other. Then we delete all the rows that are even in the first column and add all the rows that are odd in the first column. Let’s see this with an example of 333x10=3330</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -565,7 +571,7 @@ window.Quarto = {
 <p>And adding the right side of all the rows that have the left side as odd i.e.</p>
 <p>MMDLX+DCXL+LXXX+XL+X = MMMCCCXXX</p>
 <p>2560 +640 +80 +40+10 = 3330</p>
-<p>Since the first number is divided repeatedly we will get a smaller table is if we switch 10 as the first number and 333 as the second i.e.&nbsp;use 10x333.</p>
+<p>Since the first number is divided repeatedly we will get a smaller table if we switch 10 as the first number and 333 as the second i.e.&nbsp;use 10x333.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -591,17 +597,19 @@ window.Quarto = {
 </tbody>
 </table>
 <p>And adding all the rows that have the first number as odd i.e.</p>
-<p>MMDCLXIV+DCLXVI = MMCCCXXX</p>
+<p>MMDCLXIV+DCLXVI = MMMCCCXXX</p>
 <p>2664 +666 = 3330</p>
-<p>Multiply 65x53=3445 and compare the efficiency of multiplication between Roman numerals and the Indian decimal system. The <strong>romanMultiTable</strong> is a command block that uses the <strong>romanMulti</strong> (reporter that returns a table with decimal numbers shown below in brackets) and <strong>deci2roman</strong> (reporter that converts it into roman numerals) and creates a table of roman numeral multiplications.</p>
+<p>Isn’t it cumbersome?</p>
+<p>Multiply 65x53=3445 and compare the efficiency of multiplication between Roman numerals and the Indian decimal system.</p>
 <p><a href="https://mathegramming.web.app/try/four-operations/roman-multiplication-65x53"><img src="../images/four-operations/code-roman-multiplication-65x53.png" class="img-fluid" style="width:64.0%" alt="write math roman 65x53"></a></p>
 <p><img src="../images/four-operations/roman-multiplication-65x53.png" class="img-fluid" style="width:59.0%"></p>
-<p>How would you do division with the Roman numerals? Don’t worry, Romans didn’t know how to do it either. Without division how would you do fractions or decimals? Yes, Romans didn’t have a good grasp of fractions (other than twelfths for currency). In roman numerals how would you write the value of <span class="math inline">\(\pi\)</span> or <span class="math inline">\(\sqrt{2}\)</span>?</p>
+<p>How would you do division with the Roman numerals? It is not clear if the Romans did division, but they may have done repeated subtraction with the abacus. Without division how would you do fractions or decimals? Yes, Romans didn’t have a good grasp of fractions (other than twelfths for currency). In roman numerals how would you write the value of <span class="math inline">\(\pi\)</span> or <span class="math inline">\(\sqrt{2}\)</span>?</p>
+<p>How do you think this multiplication method works? Why do we halve one number and double the other, and why do we remove the rows that are even? Try it with small numbers that you can check, like 5x3 and 6x3, and discuss it with your friends. We will come back to this question in <a href="binary.html" class="quarto-xref"><span>Chapter 5</span></a>.</p>
 <p>Let’s get back to the Indian decimal system.</p>
 </section>
 <section id="division" class="level3" data-number="4.1.7">
 <h3 data-number="4.1.7" class="anchored" data-anchor-id="division"><span class="header-section-number">4.1.7</span> Division</h3>
-<p>Division is the complement of multiplication. We looked at multiplication as the area of a rectangle given the rows and columns (or length and breath). In division we are give the area and the row and we find out how many columns are there. Alternatively, we are given the area and columns and we look for the number or rows. The place value system makes division very efficient as well.</p>
+<p>Division is the complement of multiplication. We looked at multiplication as the area of a rectangle given the rows and columns (or length and breadth). In division we are give the area and the row and we find out how many columns are there. Alternatively, we are given the area and columns and we look for the number or rows. The place value system makes division very efficient as well.</p>
 <p>The division of numbers may not always give a whole number. In the process of division e.g.&nbsp;dividing by a single digit number, one of the issues I have observed is that at times some learners miss the place value of the digit being divided. There are also some simple shortcuts and understanding of divisibility rules that learners miss. Let’s look at some of these.</p>
 <p>Long division and retaining the place value of the digits. Take a simple example:</p>
 <p><a href="https://mathegramming.web.app/try/four-operations/long-division-1210-by-2"><img src="../images/four-operations/code-long-division-1210-by-2.png" class="img-fluid" style="width:60.0%" alt="write math 1210/2"></a></p>
@@ -621,8 +629,22 @@ window.Quarto = {
 <p><span class="orange">10 ones</span> give <span class="orange">5 ones</span> each.<br>
 <br>
 Can you do inplace division with numbers in the tables from 1-10? If not, can you see where you are confused and what script you can make in Snap! to help you remove the confusion?</p>
-<section id="multiplication-and-its-two-division-stories" class="level4" data-number="4.1.7.1">
-<h4 data-number="4.1.7.1" class="anchored" data-anchor-id="multiplication-and-its-two-division-stories"><span class="header-section-number">4.1.7.1</span> Multiplication and its two division stories</h4>
+<section id="division-as-an-area" class="level4" data-number="4.1.7.1">
+<h4 data-number="4.1.7.1" class="anchored" data-anchor-id="division-as-an-area"><span class="header-section-number">4.1.7.1</span> Division as an area</h4>
+<p>We saw before that 23x46 is the area of a rectangle. Division is the same picture read backwards. We know the area and one side, and we look for the other side.</p>
+<p>Take 1058÷23. The area is 1058 and the width is 23. How high is the rectangle?</p>
+<p><a href="https://mathegramming.web.app/try/four-operations/divide-1058-by-23-area"><img src="../images/four-operations/code-divide-1058-by-23-area.png" class="img-fluid" style="width:77.0%" alt="draw number grid 1058/23"></a></p>
+<p><img src="../images/four-operations/divide-1058-by-23-area.png" class="img-fluid" style="width:70.0%"></p>
+<p>Start with the largest digit i.e.&nbsp;the <span class="blue">tens</span>. How many rows of 23 can we take, in <span class="blue">tens</span>? 23x<span class="blue">40</span> = 920 fits, but 23x<span class="blue">50</span> = 1150 is more than 1058. So we take <span class="blue">40</span> rows and 1058-920 = 138 is left.</p>
+<p>Now the <span class="orange">ones</span>. How many rows of 23 are there in 138? 23x<span class="orange">6</span> = 138, so we take <span class="orange">6</span> more rows and nothing is left.</p>
+<p>The height is <span class="blue">40</span>+<span class="orange">6</span> = <span class="blue">4</span><span class="orange">6</span>, so 1058÷23 = 46.</p>
+<p>Compare this with the picture of 23x46 in two-digit multiplication. It is the same rectangle, and the two numbers 920 and 138 are there too. In multiplication we add them to get 1058, in division we take them away from 1058. These are also the numbers you write below each other in long division.</p>
+<p>How do you find the <span class="blue">40</span> quickly? Use an estimate. 23 is close to 20 and 20x50 = 1000, so the answer is around 50. As 23 is a little more than 20 the answer must be a little less.</p>
+<p>Now change the script to <code>1058/46</code>. Which side do we know now, and which one do we find?</p>
+<p>What if the rows do not fit exactly? Try <code>154/13</code>. 11 rows of 13 make 143 and 11 is left over, which is not enough for one more row. The script continues with parts of a row i.e.&nbsp;tenths and hundredths. We will see these in the chapter on decimals.</p>
+</section>
+<section id="multiplication-and-its-two-division-stories" class="level4" data-number="4.1.7.2">
+<h4 data-number="4.1.7.2" class="anchored" data-anchor-id="multiplication-and-its-two-division-stories"><span class="header-section-number">4.1.7.2</span> Multiplication and its two division stories</h4>
 <p>Indeed it is useful to note that every multiplication story has two division stories. Multiplication and its two division stories are used in most topics you learn in physics in school. Take a few:</p>
 <ol type="1">
 <li><p>Speed (km/h) x time (h) = distance (km)</p></li>
@@ -1180,8 +1202,8 @@ Can you do inplace division with numbers in the tables from 1-10? If not, can yo
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../chapters/squares-cubes-roots.html" class="pagination-link" aria-label="Squares, cubes and roots">
-        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Squares, cubes and roots</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../chapters/binary.html" class="pagination-link" aria-label="Binary: numbers with only 0 and 1">
+        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Binary: numbers with only 0 and 1</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
